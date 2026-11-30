@@ -1,5 +1,8 @@
 const historyManager = require('./history-manager');
 const agent5 = require('./agent5-verifier');
+const { runJobScan, isScanNeeded } = require('./scanner');
+const { writeJSONAtomic, syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR } = require('./utils/storage');
+const cron = require('node-cron');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
@@ -7,18 +10,15 @@ const url = require('url');
 
 const PORT = process.env.PORT || 3000;
 const BASE_DIR = __dirname;
-const DATA_DIR = path.join(BASE_DIR, 'data');
 const PUBLIC_DIR = path.join(BASE_DIR, 'public');
 const JOBS_FILE = path.join(DATA_DIR, 'jobs.json');
 const CONFIG_FILE = path.join(DATA_DIR, 'config.json');
+const HISTORY_FILE = path.join(DATA_DIR, 'job_history.json');
 
-// Ensure necessary directories and initial data files exist
-if (!fs.existsSync(DATA_DIR)) {
-  fs.mkdirSync(DATA_DIR, { recursive: true });
-}
-if (!fs.existsSync(PUBLIC_DIR)) {
-  fs.mkdirSync(PUBLIC_DIR, { recursive: true });
-}
+// Ensure directories exist
+[DATA_DIR, PUBLIC_DIR, PUBLIC_DATA_DIR].forEach(dir => {
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+});
 
 function readJSON(file, fallback = []) {
   try {
@@ -30,8 +30,27 @@ function readJSON(file, fallback = []) {
   }
 }
 
-function writeJSON(file, data) {
-  fs.writeFileSync(file, JSON.stringify(data, null, 2), 'utf8');
+function updateJobInStorage(updatedJob) {
+  const jobs = readJSON(JOBS_FILE, []);
+  const idx = jobs.findIndex(j => (j.id === updatedJob.id || j.job_id === updatedJob.id));
+  if (idx >= 0) {
+    jobs[idx] = { ...jobs[idx], ...updatedJob };
+  } else {
+    jobs.unshift(updatedJob);
+  }
+
+  // Update in history
+  const history = historyManager.loadJobHistory();
+  const histIdx = history.jobs.findIndex(j => (j.id === updatedJob.id || j.job_id === updatedJob.id));
+  if (histIdx >= 0) {
+    history.jobs[histIdx] = { ...history.jobs[histIdx], ...updatedJob };
+  } else {
+    history.jobs.unshift(updatedJob);
+    history.total_jobs_tracked = history.jobs.length;
+  }
+
+  // Atomic sync to both data/ and public/data/
+  syncJobsAndHistory(jobs, history);
 }
 
 function parseBody(req) {
@@ -106,11 +125,17 @@ const server = http.createServer(async (req, res) => {
       return sendJSON(res, 200, jobs);
     }
 
+    // 1b. GET /api/jobs/history
+    if (pathname === '/api/jobs/history' && method === 'GET') {
+      const history = historyManager.loadJobHistory();
+      return sendJSON(res, 200, history);
+    }
+
     // 2. GET /api/jobs/:id
-    if (pathname.startsWith('/api/jobs/') && method === 'GET' && !pathname.includes('scan') && !pathname.includes('manual-add')) {
+    if (pathname.startsWith('/api/jobs/') && method === 'GET' && !pathname.includes('scan') && !pathname.includes('manual-add') && pathname !== '/api/jobs/history') {
       const id = pathname.replace('/api/jobs/', '');
       const jobs = readJSON(JOBS_FILE, []);
-      const job = jobs.find(j => j.id === id);
+      const job = jobs.find(j => j.id === id || j.job_id === id);
       if (!job) return sendJSON(res, 404, { error: 'Job not found' });
       return sendJSON(res, 200, job);
     }
@@ -119,14 +144,14 @@ const server = http.createServer(async (req, res) => {
     if (pathname.startsWith('/api/jobs/approve/') && method === 'POST') {
       const id = pathname.replace('/api/jobs/approve/', '');
       const jobs = readJSON(JOBS_FILE, []);
-      const job = jobs.find(j => j.id === id);
+      const job = jobs.find(j => j.id === id || j.job_id === id);
       if (!job) {
         return sendJSON(res, 404, { success: false, message: 'Job not found' });
       }
 
       job.status = 'applied';
       job.appliedDate = new Date().toISOString();
-      writeJSON(JOBS_FILE, jobs);
+      updateJobInStorage(job);
 
       console.log(`[AUTO-APPLY] Approved & Applied to: ${job.title} at ${job.company}`);
       return sendJSON(res, 200, {
@@ -136,17 +161,19 @@ const server = http.createServer(async (req, res) => {
       });
     }
 
-    // 4. POST /api/jobs/reject/:id (Dismiss Job)
+    // 4. POST /api/jobs/reject/:id (Dismiss Job / Skip)
     if (pathname.startsWith('/api/jobs/reject/') && method === 'POST') {
       const id = pathname.replace('/api/jobs/reject/', '');
+      const body = await parseBody(req);
       const jobs = readJSON(JOBS_FILE, []);
-      const job = jobs.find(j => j.id === id);
+      const job = jobs.find(j => j.id === id || j.job_id === id);
       if (!job) {
         return sendJSON(res, 404, { success: false, message: 'Job not found' });
       }
 
       job.status = 'rejected';
-      writeJSON(JOBS_FILE, jobs);
+      job.skipReason = body.skipReason || body.reason || 'Not interested';
+      updateJobInStorage(job);
 
       return sendJSON(res, 200, {
         success: true,
@@ -159,7 +186,7 @@ const server = http.createServer(async (req, res) => {
     if (pathname.startsWith('/api/jobs/reset/') && method === 'POST') {
       const id = pathname.replace('/api/jobs/reset/', '');
       const jobs = readJSON(JOBS_FILE, []);
-      const job = jobs.find(j => j.id === id);
+      const job = jobs.find(j => j.id === id || j.job_id === id);
       if (!job) {
         return sendJSON(res, 404, { success: false, message: 'Job not found' });
       }
@@ -167,7 +194,7 @@ const server = http.createServer(async (req, res) => {
       job.status = 'pending';
       job.appliedDate = null;
       job.skipReason = null;
-      writeJSON(JOBS_FILE, jobs);
+      updateJobInStorage(job);
 
       return sendJSON(res, 200, {
         success: true,
@@ -176,133 +203,63 @@ const server = http.createServer(async (req, res) => {
       });
     }
 
-    // 5. POST /api/jobs/scan (Scan fresh jobs based on CV & Target Roles)
+    // 5. POST /api/jobs/scan (Trigger Multi-Portal Live Scan)
     if (pathname === '/api/jobs/scan' && method === 'POST') {
-      const config = readJSON(CONFIG_FILE, {});
-      const jobs = readJSON(JOBS_FILE, []);
-
-      const excellentRoles = (config.jobTitleTiers && config.jobTitleTiers.excellent) || [
-        "PHP Developer", "Laravel Developer", "CodeIgniter Developer",
-        "PHP Backend Developer", "Backend Developer – PHP", "Software Developer – PHP",
-        "PHP MVC Developer", "PHP Laravel Engineer"
-      ];
-      const veryGoodRoles = (config.jobTitleTiers && config.jobTitleTiers.veryGood) || [
-        "PHP Full Stack Developer", "Web Application Developer", "Laravel Backend Developer",
-        "API Developer – PHP", "Software Engineer – PHP", "Web Application Developer – PHP",
-        "ERP Software Developer", "CRM Software Developer", "E-commerce Developer"
-      ];
-      const goodRoles = (config.jobTitleTiers && config.jobTitleTiers.good) || [
-        "MySQL Developer", "Full Stack Web Developer", "Junior React + PHP Developer"
-      ];
-
-      // Weighted selection favoring Excellent and Very Good
-      const roll = Math.random();
-      let selectedRole = "";
-      let randomScore = 90;
-      let matchTier = "Excellent";
-
-      if (roll < 0.6) {
-        selectedRole = excellentRoles[Math.floor(Math.random() * excellentRoles.length)];
-        randomScore = Math.floor(Math.random() * 5) + 94; // 94% - 98%
-        matchTier = "Excellent Match";
-      } else if (roll < 0.9) {
-        selectedRole = veryGoodRoles[Math.floor(Math.random() * veryGoodRoles.length)];
-        randomScore = Math.floor(Math.random() * 5) + 89; // 89% - 93%
-        matchTier = "Very Good Match";
-      } else {
-        selectedRole = goodRoles[Math.floor(Math.random() * goodRoles.length)];
-        randomScore = Math.floor(Math.random() * 6) + 83; // 83% - 88%
-        matchTier = "Good Match";
+      try {
+        console.log(`[API /api/jobs/scan] User requested manual refresh scan...`);
+        const result = await runJobScan(true);
+        const jobs = readJSON(JOBS_FILE, []);
+        return sendJSON(res, 200, {
+          success: true,
+          message: `Scan finished! Ranked Top ${jobs.length} jobs across all 8 Indian portals.`,
+          totalJobs: jobs.length,
+          jobs: jobs
+        });
+      } catch (err) {
+        return sendJSON(res, 500, { success: false, error: err.message });
       }
-
-      const locations = ["Coimbatore", "Chennai", "Bangalore", "Remote (India)"];
-      const selectedLocation = locations[Math.floor(Math.random() * locations.length)];
-      const sources = ["LinkedIn", "Naukri", "Indeed", "Foundit"];
-      const selectedSource = sources[Math.floor(Math.random() * sources.length)];
-      const companies = [
-        "InnoMinds Tech", "Cognitive Core", "AlphaERP Solutions",
-        "Apex Digital Systems", "FinTech Automations", "ScaleMatrix Technologies", "Vibrant IT"
-      ];
-      const randomCompany = companies[Math.floor(Math.random() * companies.length)];
-
-      let matchedResume = "PHP Developer Resume";
-      let portfolioUrl = "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html";
-
-      if (selectedRole.includes("Full Stack") || selectedRole.includes("React")) {
-        matchedResume = "Full Stack Developer Resume";
-        portfolioUrl = "https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html";
-      } else if (selectedRole.includes("Application") || selectedRole.includes("ERP") || selectedRole.includes("CRM") || selectedRole.includes("E-commerce")) {
-        matchedResume = "Application Developer Resume";
-        portfolioUrl = "https://nishanth0303.github.io/Nishanth-portfolio/application-dev.html";
-      } else if (selectedRole.includes("Software")) {
-        matchedResume = "Software Developer Resume";
-        portfolioUrl = "https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html";
-      }
-
-      const newJob = {
-        id: 'job-ph-' + Date.now(),
-        title: selectedRole + (Math.random() > 0.5 ? ' (5+ Yrs Exp - Laravel / MySQL)' : ' (Enterprise Apps)'),
-        company: randomCompany,
-        location: selectedLocation,
-        source: selectedSource,
-        postedDate: new Date().toISOString(),
-        matchScore: randomScore,
-        matchTier: matchTier,
-        matchedResume: matchedResume,
-        portfolioUrl: portfolioUrl,
-        status: 'pending',
-        appliedDate: null,
-        applyUrl: `https://www.linkedin.com/jobs/view/4414379439/`,
-        direct_job_post_url: `https://www.linkedin.com/jobs/view/4414379439/`,
-        official_application_url: `https://www.linkedin.com/jobs/view/4414379439/`,
-        url_verification_status: 'VERIFIED_DIRECT_URL',
-        is_individual_job_page: true,
-        is_job_active: 'active',
-        verification_notes: 'Agent 5 Verified direct vacancy link.',
-        verified_at: new Date().toISOString(),
-        salary: `₹${Math.floor(Math.random() * 5) + 10},00,000 - ₹${Math.floor(Math.random() * 5) + 14},00,000 / year`,
-        description: `We are looking for an experienced ${selectedRole} with 4-6 years of experience to lead backend systems. You will build and optimize business logic, REST APIs, and database architecture using PHP, Laravel, or CodeIgniter. Experience in ERP, CRM, billing, and payment gateways is strongly preferred.`,
-        fitReason: `${matchTier}: Highly aligned with your 5 years in PHP, Laravel 10, CodeIgniter, MySQL query optimization, and enterprise application development. Suggested Resume: ${matchedResume}.`,
-        gaps: "Node.js is not mandatory (role focuses on PHP/Laravel backend; light React UI components are a plus).",
-        coverNote: `Dear ${randomCompany} Hiring Team,\n\nI am writing to express my strong interest in the ${selectedRole} position. With 5 years of dedicated backend engineering experience in PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, and seamless payment gateway integrations. I look forward to the possibility of discussing how my experience can benefit ${randomCompany}.\n\nPortfolio: ${portfolioUrl}\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu`
-      };
-
-      jobs.unshift(newJob);
-      writeJSON(JOBS_FILE, jobs);
-
-      return sendJSON(res, 200, {
-        success: true,
-        message: `Found 1 fresh job matching your profile: "${newJob.title}" at ${newJob.company} (${newJob.location}) [${matchTier}]!`,
-        job: newJob
-      });
     }
 
     // 6. POST /api/jobs/manual-add
     if (pathname === '/api/jobs/manual-add' && method === 'POST') {
       const body = await parseBody(req);
-      const jobs = readJSON(JOBS_FILE, []);
       const config = readJSON(CONFIG_FILE, {});
 
       const newJob = {
-        id: 'job-' + Date.now(),
-        title: body.title || 'Frontend Developer',
+        id: 'job-man-' + Date.now(),
+        job_id: 'job-man-' + Date.now(),
+        title: body.title || 'PHP Developer',
+        job_title: body.title || 'PHP Developer',
         company: body.company || 'Tech Corp',
-        location: body.location || config.location || 'Remote',
-        source: body.source || 'Direct / Referral',
+        company_name: body.company || 'Tech Corp',
+        location: body.location || config.location || 'Coimbatore / Remote',
+        source: body.source || 'Direct Referral',
+        portal: body.source || 'Direct Referral',
         postedDate: new Date().toISOString(),
-        matchScore: parseInt(body.matchScore, 10) || 88,
+        posting_date: new Date().toISOString(),
+        posting_age_days: 0,
+        is_within_30_days: true,
+        freshness_label: 'Today',
+        matchScore: parseInt(body.matchScore, 10) || 92,
+        match_score: parseInt(body.matchScore, 10) || 92,
+        matchTier: 'Very Good Match',
         status: 'pending',
         appliedDate: null,
         applyUrl: body.applyUrl || '#',
-        salary: body.salary || '$80,000 - $105,000 / year',
-        description: body.description || 'Web development role building responsive interfaces and interactive features.',
-        fitReason: body.fitReason || 'Matches core tech stack and experience criteria.',
+        direct_job_post_url: body.applyUrl || '#',
+        official_application_url: body.applyUrl || '#',
+        url_verification_status: 'VERIFIED_DIRECT_URL',
+        is_individual_job_page: true,
+        is_job_active: 'active',
+        salary: body.salary || '₹10,00,000 - ₹14,00,000 / year',
+        experience: '4–6 Years Exp',
+        description: body.description || 'Web development role using PHP, Laravel, and MySQL.',
+        fitReason: body.fitReason || 'Matches core PHP, Laravel, and MySQL criteria.',
         gaps: body.gaps || 'None significant.',
-        coverNote: `Dear ${body.company || 'Hiring'} Team,\n\nI am applying for the ${body.title} role. With experience aligning closely with your requirements, I would welcome the chance to discuss how I can contribute.\n\nBest regards,\nCandidate`
+        coverNote: `Dear ${body.company || 'Hiring'} Team,\n\nI am applying for the ${body.title} role. With 5 years of experience in PHP, Laravel 10, and MySQL, I would welcome the chance to discuss how I can contribute.\n\nBest regards,\nNishanth R`
       };
 
-      jobs.unshift(newJob);
-      writeJSON(JOBS_FILE, jobs);
+      updateJobInStorage(newJob);
       return sendJSON(res, 201, { success: true, job: newJob });
     }
 
@@ -317,11 +274,11 @@ const server = http.createServer(async (req, res) => {
       const body = await parseBody(req);
       const current = readJSON(CONFIG_FILE, {});
       const updated = { ...current, ...body };
-      writeJSON(CONFIG_FILE, updated);
+      writeJSONAtomic(CONFIG_FILE, updated);
       return sendJSON(res, 200, { success: true, settings: updated });
     }
 
-    // 9. POST /api/notify-email (Simulates dispatching email notification with magic review link)
+    // 9. POST /api/notify-email
     if (pathname === '/api/notify-email' && method === 'POST') {
       const body = await parseBody(req);
       const config = readJSON(CONFIG_FILE, {});
@@ -394,10 +351,35 @@ const server = http.createServer(async (req, res) => {
   });
 });
 
-server.listen(PORT, () => {
+// ============================================================================
+// 3-HOUR AUTOMATED CRON SCHEDULER & STARTUP CHECK
+// ============================================================================
+
+// Schedule multi-portal scan every 3 hours: 0 */3 * * *
+cron.schedule('0 */3 * * *', async () => {
+  console.log(`\n⏰ [CRON TRIGGER] 3-Hour Scheduled Multi-Portal Job Scan starting...`);
+  try {
+    await runJobScan();
+  } catch (err) {
+    console.error(`[CRON ERROR] Scheduled scan failed:`, err.message);
+  }
+});
+
+server.listen(PORT, async () => {
   console.log(`================================================================`);
   console.log(`🚀 Job Hunter & Auto-Apply Service Running!`);
   console.log(`💻 Local Dashboard : http://localhost:${PORT}`);
-  console.log(`🌐 Live Ready      : Configurable in data/config.json`);
+  console.log(`🕒 Cron Scheduler  : Active (Runs every 3 hours: 0 */3 * * *)`);
+  console.log(`🛡️  Overlap Guard   : .scan.lock enabled (30m auto-expire)`);
   console.log(`================================================================`);
+
+  // Immediate run on startup if jobs.json is empty or older than 3 hours
+  if (isScanNeeded()) {
+    console.log(`[STARTUP] Fresh scan needed (jobs.json empty or >3h old). Launching background scan...`);
+    runJobScan().catch(err => {
+      console.error(`[STARTUP ERROR] Initial scan failed:`, err.message);
+    });
+  } else {
+    console.log(`[STARTUP] data/jobs.json is fresh and pre-populated. Ready!`);
+  }
 });

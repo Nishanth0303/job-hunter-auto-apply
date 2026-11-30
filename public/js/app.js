@@ -123,14 +123,22 @@ async function loadJobs() {
     }
 
     if (!jobsData || jobsData.length === 0) {
-      const res = await fetch(`data/jobs.json?v=${Date.now()}`);
-      jobsData = await res.json();
+      let res = await fetch(`data/jobs.json?v=${Date.now()}`).catch(() => null);
+      if (!res || !res.ok) {
+        res = await fetch(`public/data/jobs.json?v=${Date.now()}`).catch(() => null);
+      }
+      if (res && res.ok) {
+        jobsData = await res.json();
+      }
     }
 
     if (!historyData) {
       try {
-        const resHist = await fetch(`data/job_history.json?v=${Date.now()}`);
-        if (resHist.ok) historyData = await resHist.json();
+        let resHist = await fetch(`data/job_history.json?v=${Date.now()}`).catch(() => null);
+        if (!resHist || !resHist.ok) {
+          resHist = await fetch(`public/data/job_history.json?v=${Date.now()}`).catch(() => null);
+        }
+        if (resHist && resHist.ok) historyData = await resHist.json();
       } catch (e) {}
     }
 
@@ -321,7 +329,7 @@ function applyFiltersAndRender() {
   const yesterday = new Date(now.getTime() - 24 * 60 * 60 * 1000);
   const yesterdayStr = yesterday.toISOString().split('T')[0];
 
-  if (activeDateFilter === 'top20') {
+  if (activeDateFilter === 'top20' || activeDateFilter === 'top50') {
     // Current Top 20 eligible jobs (strictly <= 30 days old)
     basePool = allJobs;
   } else if (activeDateFilter === 'today') {

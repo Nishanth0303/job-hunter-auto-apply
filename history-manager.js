@@ -3,24 +3,21 @@
  * 
  * Enforces:
  * 1. Strict 30-day posting date filter. Excludes jobs older than 30 days from Top 20.
- * 2. Permanent JSON storage in `data/job_history.json` so yesterday's and older jobs are NEVER lost.
- * 3. Robust deduplication by job_id, canonical URL, and company+title.
- * 4. Preservation of user application statuses (Pending, Applied, Skipped) across scans.
- * 5. Selection of Top 20 best eligible matching jobs for current dashboard view.
+ * 2. Permanent JSON storage in `data/job_history.json` and `public/data/job_history.json`.
+ * 3. Robust deduplication by canonical URL, job_id, and company+title.
+ * 4. Idempotency: Preservation of user application statuses (Pending, Applied, Interview, Skipped) and notes.
+ * 5. Selection and ranking of Top 20 best eligible matching jobs for the live dashboard.
+ * 6. Atomic file writes to prevent data corruption.
  */
 
 const fs = require('fs');
 const path = require('path');
 const agent5 = require('./agent5-verifier');
+const { calculatePostingFreshness } = require('./utils/date-parser');
+const { writeJSONAtomic, syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR, HISTORY_SNAPSHOTS_DIR } = require('./utils/storage');
 
-const DATA_DIR = path.join(__dirname, 'data');
 const HISTORY_FILE = path.join(DATA_DIR, 'job_history.json');
 const JOBS_FILE = path.join(DATA_DIR, 'jobs.json');
-const HISTORY_SNAPSHOTS_DIR = path.join(DATA_DIR, 'history');
-
-// Ensure directories exist
-if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
-if (!fs.existsSync(HISTORY_SNAPSHOTS_DIR)) fs.mkdirSync(HISTORY_SNAPSHOTS_DIR, { recursive: true });
 
 function readJSON(file, fallback = {}) {
   try {
@@ -29,10 +26,6 @@ function readJSON(file, fallback = {}) {
   } catch (err) {
     return fallback;
   }
-}
-
-function writeJSON(file, data) {
-  fs.writeFileSync(file, JSON.stringify(data, null, 2), 'utf8');
 }
 
 /**
@@ -75,52 +68,10 @@ function getJobDeduplicationKeys(job) {
 }
 
 /**
- * Computes the posting freshness in days relative to reference date (default 2026-11-12)
- */
-function calculatePostingFreshness(postingDateStr, refDateStr = '2026-11-12') {
-  if (!postingDateStr || postingDateStr === 'UNKNOWN') {
-    return {
-      posting_date: 'UNKNOWN',
-      posting_age_days: null,
-      is_within_30_days: false,
-      freshness_label: 'Date Unknown'
-    };
-  }
-
-  const postingTime = new Date(postingDateStr).getTime();
-  const refTime = new Date(refDateStr).getTime();
-
-  if (isNaN(postingTime)) {
-    return {
-      posting_date: 'UNKNOWN',
-      posting_age_days: null,
-      is_within_30_days: false,
-      freshness_label: 'Date Unknown'
-    };
-  }
-
-  const diffMs = refTime - postingTime;
-  const ageDays = Math.max(0, Math.floor(diffMs / (1000 * 60 * 60 * 24)));
-  const isWithin30 = ageDays <= 30;
-
-  let freshnessLabel = `${ageDays}d ago`;
-  if (ageDays === 0) freshnessLabel = 'Today';
-  else if (ageDays === 1) freshnessLabel = 'Yesterday';
-  else if (ageDays > 30) freshnessLabel = `${Math.round(ageDays / 30)}mo ago (>30d old)`;
-
-  return {
-    posting_date: new Date(postingTime).toISOString(),
-    posting_age_days: ageDays,
-    is_within_30_days: isWithin30,
-    freshness_label: freshnessLabel
-  };
-}
-
-/**
  * Normalizes a job record to guarantee bidirectional field availability
  */
-function normalizeJobObject(j, scanDate = '2026-11-12') {
-  const freshness = calculatePostingFreshness(j.posting_date || j.postedDate, scanDate);
+function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]) {
+  const freshness = calculatePostingFreshness(j.posting_date || j.postedDate || 'Today', scanDate);
   const title = j.job_title || j.title || 'PHP Developer';
   const company = j.company || j.company_name || 'Technology Company';
   const portal = j.portal || j.source || 'General';
@@ -161,7 +112,7 @@ function normalizeJobObject(j, scanDate = '2026-11-12') {
     match_score: matchScore,
     matchScore: matchScore,
     matchTier: j.matchTier || (matchScore >= 94 ? 'Excellent' : 'Very Good'),
-    matchedResume: j.matchedResume || 'PHP Developer Resume',
+    matchedResume: j.matchedResume || 'PHP / Laravel / CodeIgniter Resume',
     portfolioUrl: j.portfolioUrl || 'https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html',
     salary: j.salary || 'Competitive',
     experience: j.experience || '4–6 Years Exp',
@@ -182,11 +133,12 @@ function normalizeJobObject(j, scanDate = '2026-11-12') {
  * Initializes or loads the master job_history.json
  */
 function loadJobHistory() {
+  const today = new Date().toISOString().split('T')[0];
   let historyData = readJSON(HISTORY_FILE, null);
 
   if (!historyData || !Array.isArray(historyData.jobs) || historyData.jobs.length === 0) {
     historyData = {
-      last_scan_date: "2026-11-12",
+      last_scan_date: today,
       total_jobs_tracked: 0,
       jobs: []
     };
@@ -194,23 +146,24 @@ function loadJobHistory() {
     const existing = readJSON(JOBS_FILE, []);
     if (Array.isArray(existing) && existing.length > 0) {
       existing.forEach(j => {
-        historyData.jobs.push(normalizeJobObject(j, "2026-11-12"));
+        historyData.jobs.push(normalizeJobObject(j, today));
       });
       historyData.total_jobs_tracked = historyData.jobs.length;
-      writeJSON(HISTORY_FILE, historyData);
+      syncJobsAndHistory(existing, historyData, today);
     }
   } else {
-    // Ensure all records in history have normalized bidirectional fields
-    historyData.jobs = historyData.jobs.map(j => normalizeJobObject(j, historyData.last_scan_date || '2026-11-12'));
+    // Ensure all records in history have normalized fields
+    historyData.jobs = historyData.jobs.map(j => normalizeJobObject(j, historyData.last_scan_date || today));
   }
 
   return historyData;
 }
 
 /**
- * Merges a list of newly discovered / refreshed vacancies into the persistent history.
+ * Merges newly discovered / refreshed vacancies into persistent history.
+ * Enforces idempotency and status preservation.
  */
-function recordDailyScan(discoveredJobs, scanDate = '2026-11-12') {
+function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().split('T')[0]) {
   const history = loadJobHistory();
   history.last_scan_date = scanDate;
 
@@ -230,7 +183,7 @@ function recordDailyScan(discoveredJobs, scanDate = '2026-11-12') {
 
     // 2. Freshness calculation
     const rawPostDate = rawJob.posting_date || rawJob.postedDate;
-    const freshness = calculatePostingFreshness(rawPostDate, scanDate);
+    const freshness = calculatePostingFreshness(rawPostDate || 'Today', scanDate);
 
     // Check duplicate
     const incomingKeys = getJobDeduplicationKeys(rawJob);
@@ -262,7 +215,7 @@ function recordDailyScan(discoveredJobs, scanDate = '2026-11-12') {
       existing.is_individual_job_page = agent5Record.is_individual_job_page;
       existing.verification_notes = agent5Record.verification_notes;
 
-      // Status is PRESERVED (do not reset if user marked Applied or Skipped)
+      // IDEMPOTENCY: Status is PRESERVED (Applied, Interview, Skipped, etc. are NEVER overwritten by scan)
       if (rawJob.userUpdatedStatus) {
         existing.status = rawJob.status;
         existing.appliedDate = rawJob.appliedDate;
@@ -296,43 +249,35 @@ function recordDailyScan(discoveredJobs, scanDate = '2026-11-12') {
 
   history.total_jobs_tracked = history.jobs.length;
 
-  // 3. Save permanent job_history.json
-  writeJSON(HISTORY_FILE, history);
-
-  // 4. Calculate Top 50 Best Matches (Strictly posted within last 30 days & verified)
+  // Filter for eligible jobs strictly posted within last 30 days & verified
   const eligibleJobs = history.jobs.filter(j => {
-    // Must be verified by Agent 5 (No search pages, no missing jobs)
     const isValidUrl = j.url_verification_status === 'VERIFIED_DIRECT_URL' || j.url_verification_status === 'VERIFIED_REDIRECT';
-    // Must be posted within last 30 days
     const isFresh = j.is_within_30_days === true;
     return isValidUrl && isFresh;
   });
 
   // Sort eligible jobs by relevance: matchScore desc, then fresher posting age
   eligibleJobs.sort((a, b) => {
-    if (b.match_score !== a.match_score) {
-      return (b.match_score || b.matchScore || 0) - (a.match_score || a.matchScore || 0);
+    const scoreA = a.match_score || a.matchScore || 0;
+    const scoreB = b.match_score || b.matchScore || 0;
+    if (scoreB !== scoreA) {
+      return scoreB - scoreA;
     }
     return (a.posting_age_days || 0) - (b.posting_age_days || 0);
   });
 
-  // Pick up to Top 50
-  const top50 = eligibleJobs.slice(0, 50).map((job, idx) => ({
+  // Pick Top 20 best matches
+  const top20 = eligibleJobs.slice(0, 20).map((job, idx) => ({
     ...job,
     rank: idx + 1
   }));
 
-  // 5. Save to data/jobs.json
-  writeJSON(JOBS_FILE, top50);
-
-  // 6. Save daily snapshot in data/history/YYYY-MM-DD.json
-  const dailySnapshotFile = path.join(HISTORY_SNAPSHOTS_DIR, `${scanDate}.json`);
-  writeJSON(dailySnapshotFile, top50);
+  // Save atomically to BOTH data/ and public/data/
+  syncJobsAndHistory(top20, history, scanDate);
 
   return {
-    top50Jobs: top50,
-    top20Jobs: top50,
-    topJobs: top50,
+    top20Jobs: top20,
+    top50Jobs: top20, // backward compatibility
     totalTracked: history.total_jobs_tracked,
     newlyAdded,
     updatedExisting,

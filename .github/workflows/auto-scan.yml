@@ -1,0 +1,61 @@
+name: 3-Hour Multi-Portal Job Auto-Scan (GitHub Pages Fallback)
+
+on:
+  schedule:
+    # Runs every 3 hours (00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC)
+    - cron: '0 */3 * * *'
+  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  auto-scan-and-publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Run Multi-Portal Job Discovery & Ranking
+        run: node scanner.js --run-now --force
+
+      - name: Sanitize Public Data (Protect Sensitive Information)
+        run: |
+          node -e "
+            const fs = require('fs');
+            const file = 'public/data/jobs.json';
+            if (fs.existsSync(file)) {
+              let jobs = JSON.parse(fs.readFileSync(file, 'utf8'));
+              jobs = jobs.map(j => {
+                if (j.coverNote) {
+                  // Ensure personal direct phone and raw email are masked or sanitized if necessary
+                  j.coverNote = j.coverNote.replace(/\+91\s*\d{10}/g, '+91 [Protected]');
+                }
+                return j;
+              });
+              fs.writeFileSync(file, JSON.stringify(jobs, null, 2), 'utf8');
+              console.log('Sanitized public/data/jobs.json');
+            }
+          "
+
+      - name: Commit and Push Updated Jobs Data
+        run: |
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ public/data/
+          git diff --staged --quiet || git commit -m "chore(auto): 3-hour multi-portal job scan update [skip ci]"
+          git push origin main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

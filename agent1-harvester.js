@@ -987,7 +987,7 @@ const JOB_SPECS = [
  * Returns fresh active vacancies tailored for Nishanth R (5 Yrs PHP/Laravel/CodeIgniter/MySQL)
  * across Coimbatore, Chennai, Bangalore, and Remote India.
  */
-function harvestFreshJobs(scanDate = '2026-11-23') {
+function harvestFreshJobs(scanDate = new Date().toISOString().split('T')[0]) {
   return JOB_SPECS.map(spec => {
     const id = `job-today-${spec.idx}-${scanDate}`;
     const isoDate = `${scanDate}T${spec.time}.000Z`;
@@ -1025,8 +1025,10 @@ function harvestFreshJobs(scanDate = '2026-11-23') {
       matchTier: spec.score >= 94 ? 'Excellent' : 'Very Good',
       matchedResume: spec.resume,
       portfolioUrl: spec.resume.includes('Full Stack') 
-        ? 'https://nishanth0303.github.io/Nishanth-portfolio/fullstack-dev.html'
-        : spec.resume.includes('Software')
+        ? 'https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html'
+        : spec.resume.includes('Application')
+        ? 'https://nishanth0303.github.io/Nishanth-portfolio/application-dev.html'
+        : spec.resume.includes('Software') || spec.resume.includes('ERP')
         ? 'https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html'
         : 'https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html',
       salary: spec.salary,

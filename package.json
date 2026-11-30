@@ -5,6 +5,7 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "scan": "node scanner.js --run-now",
     "track": "node cron-tracker.js",
     "track:now": "node cron-tracker.js --run-now"
   },
@@ -19,5 +20,8 @@
     "codeigniter"
   ],
   "author": "Nishanth R",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "node-cron": "^4.6.0"
+  }
 }

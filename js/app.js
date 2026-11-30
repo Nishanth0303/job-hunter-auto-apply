@@ -2,7 +2,7 @@
 let allJobs = []; // Current Top 50 eligible jobs (<= 30 days)
 let historicalJobs = []; // Permanent master history from job_history.json
 let currentFilter = 'all'; // Status filter: 'all', 'pending', 'applied', 'rejected'
-let activeDateFilter = 'top50'; // Freshness/History filter: 'top50', 'today', 'yesterday', 'last7days', 'last30days', 'history'
+let activeDateFilter = 'top20'; // Freshness/History filter: 'top50', 'today', 'yesterday', 'last7days', 'last30days', 'history'
 let currentJob = null;
 let reviewModal = null;
 let settingsModal = null;
@@ -123,14 +123,22 @@ async function loadJobs() {
     }
 
     if (!jobsData || jobsData.length === 0) {
-      const res = await fetch(`data/jobs.json?v=${Date.now()}`);
-      jobsData = await res.json();
+      let res = await fetch(`data/jobs.json?v=${Date.now()}`).catch(() => null);
+      if (!res || !res.ok) {
+        res = await fetch(`public/data/jobs.json?v=${Date.now()}`).catch(() => null);
+      }
+      if (res && res.ok) {
+        jobsData = await res.json();
+      }
     }
 
     if (!historyData) {
       try {
-        const resHist = await fetch(`data/job_history.json?v=${Date.now()}`);
-        if (resHist.ok) historyData = await resHist.json();
+        let resHist = await fetch(`data/job_history.json?v=${Date.now()}`).catch(() => null);
+        if (!resHist || !resHist.ok) {
+          resHist = await fetch(`public/data/job_history.json?v=${Date.now()}`).catch(() => null);
+        }
+        if (resHist && resHist.ok) historyData = await resHist.json();
       } catch (e) {}
     }
 
@@ -868,13 +876,13 @@ async function scanNewJobs() {
       }
     }
 
-    showToast('Refreshed Top 50 ranked jobs across all 8 Indian portals!');
+    showToast('Refreshed Top 20 ranked jobs across all 8 Indian portals!');
     await loadJobs();
   } catch (err) {
     alert('Scan error: ' + err.message);
   } finally {
     btn.disabled = false;
-    btn.innerHTML = '<i class="bi bi-search me-2"></i>Scan Top 50 Jobs';
+    btn.innerHTML = '<i class="bi bi-search me-2"></i>Scan Top 20 Jobs';
   }
 }
 
