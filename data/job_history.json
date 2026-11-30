@@ -1,5 +1,6 @@
 {
   "last_scan_date": "2026-11-30",
+<<<<<<< HEAD
   "total_jobs_tracked": 68,
   "jobs": [
     {
@@ -1266,6 +1267,13 @@
     {
       "job_id": "job-today-01-2026-11-21",
       "id": "job-today-01-2026-11-21",
+=======
+  "total_jobs_tracked": 4,
+  "jobs": [
+    {
+      "job_id": "job-today-01-2026-11-22",
+      "id": "job-today-01-2026-11-22",
+>>>>>>> 834043ebd44510f588c1686f6e58f8947bd0d7b1
       "job_title": "Senior PHP / Laravel Developer",
       "title": "Senior PHP / Laravel Developer",
       "company": "Cloudi5 Technologies",
@@ -1275,12 +1283,21 @@
       "location": "Coimbatore (Saravanampatti) / Hybrid",
       "portal": "Naukri",
       "source": "Naukri",
+<<<<<<< HEAD
       "posting_date": "2026-11-21T08:30:00.000Z",
       "postedDate": "2026-11-21T08:30:00.000Z",
       "posting_age_days": 8,
       "is_within_30_days": true,
       "freshness_label": "8d ago",
       "first_discovered_date": "2026-11-21",
+=======
+      "posting_date": "2026-11-22T08:30:00.000Z",
+      "postedDate": "2026-11-22T08:30:00.000Z",
+      "posting_age_days": 7,
+      "is_within_30_days": true,
+      "freshness_label": "7d ago",
+      "first_discovered_date": "2026-11-22",
+>>>>>>> 834043ebd44510f588c1686f6e58f8947bd0d7b1
       "last_checked_date": "2026-11-30",
       "job_detail_url": "https://www.naukri.com/job-listings-senior-php-laravel-developer-cloudi5-technologies-coimbatore-4-to-6-years-211126001101",
       "direct_job_post_url": "https://www.naukri.com/job-listings-senior-php-laravel-developer-cloudi5-technologies-coimbatore-4-to-6-years-211126001101",
@@ -1319,8 +1336,63 @@
       "rank": 1
     },
     {
-      "job_id": "job-today-03-2026-11-21",
-      "id": "job-today-03-2026-11-21",
+      "job_id": "job-today-02-2026-11-22",
+      "id": "job-today-02-2026-11-22",
+      "job_title": "Senior PHP Backend Engineer (Laravel / APIs)",
+      "title": "Senior PHP Backend Engineer (Laravel / APIs)",
+      "company": "Techaffinity Global",
+      "company_name": "Techaffinity Global",
+      "companyWebsite": "https://techaffinity.com",
+      "companyDetails": "Global software solutions and cloud consultancy engineering enterprise platforms.",
+      "location": "Chennai / Remote India",
+      "portal": "Indeed",
+      "source": "Indeed",
+      "posting_date": "2026-11-22T09:15:00.000Z",
+      "postedDate": "2026-11-22T09:15:00.000Z",
+      "posting_age_days": 7,
+      "is_within_30_days": true,
+      "freshness_label": "7d ago",
+      "first_discovered_date": "2026-11-22",
+      "last_checked_date": "2026-11-30",
+      "job_detail_url": "https://in.indeed.com/viewjob?jk=7a8b9c1d2e3f4051",
+      "direct_job_post_url": "https://in.indeed.com/viewjob?jk=7a8b9c1d2e3f4051",
+      "application_url": "https://in.indeed.com/viewjob?jk=7a8b9c1d2e3f4051",
+      "official_application_url": "https://in.indeed.com/viewjob?jk=7a8b9c1d2e3f4051",
+      "applyUrl": "https://in.indeed.com/viewjob?jk=7a8b9c1d2e3f4051",
+      "recruiterPostUrl": "https://in.indeed.com/viewjob?jk=7a8b9c1d2e3f4051",
+      "url_verification_status": "VERIFIED_DIRECT_URL",
+      "is_individual_job_page": true,
+      "is_job_active": "active",
+      "verification_notes": "Verified direct job vacancy page (Valid Indeed direct viewjob pattern).",
+      "match_score": 97,
+      "matchScore": 97,
+      "matchTier": "Excellent",
+      "matchedResume": "PHP Developer Resume",
+      "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+      "salary": "₹11,00,000 - ₹15,00,000 / year",
+      "experience": "5+ Years Exp",
+      "description": "Seeking an experienced PHP Developer with strong expertise in Laravel 10+, REST APIs, query caching, and third-party SaaS integrations for enterprise CRM/ERP systems.",
+      "fitReason": "Direct alignment with your 5-year background in enterprise CRM/ERP development and Laravel API architecture.",
+      "gaps": "None. Aligns with your exact production skill set.",
+      "coverNote": "Dear Hiring Team at Techaffinity Global,\n\nI am writing to express my strong interest in the Senior PHP Backend Engineer role. Having engineered scalable enterprise CRM and ERP applications over the past 5 years using Laravel, CodeIgniter, and MySQL, I bring proven experience in clean code patterns, API development, and database performance optimization.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\n\nBest regards,\nNishanth R\nPhone: +91 8220607076 | Email: r.nishanth2004@gmail.com",
+      "matchedSkills": [
+        "PHP",
+        "Laravel 10",
+        "MySQL",
+        "REST APIs",
+        "ERP/CRM"
+      ],
+      "unmatchedSkills": [
+        "None"
+      ],
+      "status": "pending",
+      "appliedDate": null,
+      "skipReason": null,
+      "rank": 1
+    },
+    {
+      "job_id": "job-today-03-2026-11-22",
+      "id": "job-today-03-2026-11-22",
       "job_title": "PHP Laravel Developer (Full Stack Web Apps)",
       "title": "PHP Laravel Developer (Full Stack Web Apps)",
       "company": "Proplus Logics",
@@ -1330,12 +1402,21 @@
       "location": "Coimbatore / Remote",
       "portal": "Hirist",
       "source": "Hirist",
+<<<<<<< HEAD
       "posting_date": "2026-11-21T10:00:00.000Z",
       "postedDate": "2026-11-21T10:00:00.000Z",
       "posting_age_days": 8,
       "is_within_30_days": true,
       "freshness_label": "8d ago",
       "first_discovered_date": "2026-11-21",
+=======
+      "posting_date": "2026-11-22T10:00:00.000Z",
+      "postedDate": "2026-11-22T10:00:00.000Z",
+      "posting_age_days": 7,
+      "is_within_30_days": true,
+      "freshness_label": "7d ago",
+      "first_discovered_date": "2026-11-22",
+>>>>>>> 834043ebd44510f588c1686f6e58f8947bd0d7b1
       "last_checked_date": "2026-11-30",
       "job_detail_url": "https://www.hirist.tech/j/proplus-php-laravel-developer-coimbatore-1689920",
       "direct_job_post_url": "https://www.hirist.tech/j/proplus-php-laravel-developer-coimbatore-1689920",
@@ -1374,8 +1455,8 @@
       "rank": 1
     },
     {
-      "job_id": "job-today-04-2026-11-21",
-      "id": "job-today-04-2026-11-21",
+      "job_id": "job-today-04-2026-11-22",
+      "id": "job-today-04-2026-11-22",
       "job_title": "Senior PHP / Laravel Engineer (Microservices)",
       "title": "Senior PHP / Laravel Engineer (Microservices)",
       "company": "Supero Software Technologies",
@@ -1385,12 +1466,21 @@
       "location": "Bangalore / Remote (Work From Home)",
       "portal": "Foundit",
       "source": "Foundit",
+<<<<<<< HEAD
       "posting_date": "2026-11-21T11:20:00.000Z",
       "postedDate": "2026-11-21T11:20:00.000Z",
       "posting_age_days": 8,
       "is_within_30_days": true,
       "freshness_label": "8d ago",
       "first_discovered_date": "2026-11-21",
+=======
+      "posting_date": "2026-11-22T11:20:00.000Z",
+      "postedDate": "2026-11-22T11:20:00.000Z",
+      "posting_age_days": 7,
+      "is_within_30_days": true,
+      "freshness_label": "7d ago",
+      "first_discovered_date": "2026-11-22",
+>>>>>>> 834043ebd44510f588c1686f6e58f8947bd0d7b1
       "last_checked_date": "2026-11-30",
       "job_detail_url": "https://www.foundit.in/job/senior-php-laravel-engineer-supero-bangalore-remote-70891245",
       "direct_job_post_url": "https://www.foundit.in/job/senior-php-laravel-engineer-supero-bangalore-remote-70891245",
