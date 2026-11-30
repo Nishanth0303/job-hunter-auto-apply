@@ -30,12 +30,12 @@ jobs:
         run: |
           node cron-tracker.js --run-now
 
-      - name: Commit Updated Top 20 Jobs & Daily History
+      - name: Commit Updated Top 50 Jobs & Daily History
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore(auto): daily top 20 ranked jobs updated [skip ci]"
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore(auto): 3-hour top 50 ranked jobs updated [skip ci]"
           git push origin main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

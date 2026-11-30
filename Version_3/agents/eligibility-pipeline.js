@@ -160,14 +160,15 @@ function processEligibilityPipeline(jobsList, scanDateStr = '2026-11-13') {
     return (a.posting_age_days || 0) - (b.posting_age_days || 0);
   });
 
-  // Pick up to 20 best (never pad with ineligible jobs!)
-  const top20 = eligibleJobs.slice(0, 20).map((job, idx) => ({
+  // Pick up to 50 best (never pad with ineligible jobs!)
+  const top50 = eligibleJobs.slice(0, 50).map((job, idx) => ({
     ...job,
     rank: idx + 1
   }));
 
   return {
-    top20,
+    top50,
+    top20: top50,
     eligibleCount: eligibleJobs.length,
     archivedCount: archivedJobs.length,
     totalProcessed: jobsList.length,

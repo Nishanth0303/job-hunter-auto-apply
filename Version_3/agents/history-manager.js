@@ -245,18 +245,21 @@ function recordDailyScan(discoveredJobs = [], scanDate = '2026-11-13') {
   // 1. Save Master History
   atomicWriteJSON(HISTORY_FILE, history);
 
-  // 2. Run Eligibility Pipeline on all historical jobs to select active Top 20
+  // 2. Run Eligibility Pipeline on all historical jobs to select active Top 50
   const pipelineResult = eligibilityPipeline.processEligibilityPipeline(history.jobs, scanDate);
+  const activeTopJobs = pipelineResult.top50 || pipelineResult.top20;
 
-  // 3. Save active Top 20
-  atomicWriteJSON(JOBS_FILE, pipelineResult.top20);
+  // 3. Save active Top 50
+  atomicWriteJSON(JOBS_FILE, activeTopJobs);
 
   // 4. Save Daily Snapshot in data/history/YYYY-MM-DD.json
   const dailySnapshotPath = path.join(HISTORY_SNAPSHOTS_DIR, `${scanDate}.json`);
-  atomicWriteJSON(dailySnapshotPath, pipelineResult.top20);
+  atomicWriteJSON(dailySnapshotPath, activeTopJobs);
 
   return {
-    top20Jobs: pipelineResult.top20,
+    top50Jobs: activeTopJobs,
+    top20Jobs: activeTopJobs,
+    topJobs: activeTopJobs,
     totalTracked: history.total_jobs_tracked,
     newlyAdded,
     updatedExisting,

@@ -62,7 +62,7 @@ function scanPortals(config) {
   // 2. Merge newly discovered jobs with historical jobs, enforcing 30-day gate & preserving statuses
   const allCandidates = [...freshJobs, ...history.jobs];
   const result = historyManager.recordDailyScan(allCandidates, ist.dateStr);
-  return result.top20Jobs;
+  return result.top50Jobs || result.top20Jobs;
 }
 
 // Email Dispatch Simulator / Notification Logger
@@ -97,7 +97,7 @@ function runMorningDigest() {
   writeJSON(dailySnapshot, jobs);
 
   const top3 = jobs.slice(0, 3).map(j => `  #${j.rank} [${j.matchScore}%] ${j.title} at ${j.company} (${j.source}) - ${j.location}`).join('\n');
-  const subject = `🌅 6:00 AM Morning Job Hunt Digest: Top 20 Ranked Jobs for Nishanth R (${ist.dateStr})`;
+  const subject = `🌅 6:00 AM Morning Job Hunt Digest: Top 50 Ranked Jobs for Nishanth R (${ist.dateStr})`;
   const body = `Good Morning Nishanth!\n\nHere is your daily Top 20 ranked job matches for Coimbatore, Chennai, Bangalore, and Remote India:\n\nTOP PICKS TODAY:\n${top3}\n\n... plus 17 more high-match opportunities ranked in your dashboard!\n\nReview & 1-Click Auto-Apply directly here:\n${config.gitPagesUrl || 'https://nishanth0303.github.io/job-hunter-auto-apply'}`;
 
   dispatchEmailAlert('6:00 AM MORNING DIGEST', subject, body, config);
@@ -107,7 +107,7 @@ function runMorningDigest() {
 function runThreeHourTracker() {
   const config = readJSON(CONFIG_FILE);
   const ist = getISTDate();
-  console.log(`[3-HOUR TRACKER] Tracking fresh job posts in Coimbatore / Chennai / Bangalore / Remote...`);
+  console.log(`[3-HOUR TRACKER] Tracking fresh job posts in Coimbatore / Chennai / Bangalore / Remote across all 8 portals (Top 50 Ranking)...`);
 
   const jobs = scanPortals(config);
   writeJSON(JOBS_FILE, jobs);

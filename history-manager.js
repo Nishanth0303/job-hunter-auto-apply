@@ -299,7 +299,7 @@ function recordDailyScan(discoveredJobs, scanDate = '2026-11-12') {
   // 3. Save permanent job_history.json
   writeJSON(HISTORY_FILE, history);
 
-  // 4. Calculate Top 20 Best Matches (Strictly posted within last 30 days & verified)
+  // 4. Calculate Top 50 Best Matches (Strictly posted within last 30 days & verified)
   const eligibleJobs = history.jobs.filter(j => {
     // Must be verified by Agent 5 (No search pages, no missing jobs)
     const isValidUrl = j.url_verification_status === 'VERIFIED_DIRECT_URL' || j.url_verification_status === 'VERIFIED_REDIRECT';
@@ -316,21 +316,23 @@ function recordDailyScan(discoveredJobs, scanDate = '2026-11-12') {
     return (a.posting_age_days || 0) - (b.posting_age_days || 0);
   });
 
-  // Pick up to Top 20
-  const top20 = eligibleJobs.slice(0, 20).map((job, idx) => ({
+  // Pick up to Top 50
+  const top50 = eligibleJobs.slice(0, 50).map((job, idx) => ({
     ...job,
     rank: idx + 1
   }));
 
   // 5. Save to data/jobs.json
-  writeJSON(JOBS_FILE, top20);
+  writeJSON(JOBS_FILE, top50);
 
   // 6. Save daily snapshot in data/history/YYYY-MM-DD.json
   const dailySnapshotFile = path.join(HISTORY_SNAPSHOTS_DIR, `${scanDate}.json`);
-  writeJSON(dailySnapshotFile, top20);
+  writeJSON(dailySnapshotFile, top50);
 
   return {
-    top20Jobs: top20,
+    top50Jobs: top50,
+    top20Jobs: top50,
+    topJobs: top50,
     totalTracked: history.total_jobs_tracked,
     newlyAdded,
     updatedExisting,

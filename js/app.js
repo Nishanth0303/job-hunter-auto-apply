@@ -1,8 +1,8 @@
 // State
-let allJobs = []; // Current Top 20 eligible jobs (<= 30 days)
+let allJobs = []; // Current Top 50 eligible jobs (<= 30 days)
 let historicalJobs = []; // Permanent master history from job_history.json
 let currentFilter = 'all'; // Status filter: 'all', 'pending', 'applied', 'rejected'
-let activeDateFilter = 'top20'; // Freshness/History filter: 'top20', 'today', 'yesterday', 'last7days', 'last30days', 'history'
+let activeDateFilter = 'top50'; // Freshness/History filter: 'top50', 'today', 'yesterday', 'last7days', 'last30days', 'history'
 let currentJob = null;
 let reviewModal = null;
 let settingsModal = null;
@@ -276,7 +276,7 @@ function renderDailyReportData() {
 
   const reasonsContainer = document.getElementById('skipReasonsBreakdown');
   if (skipped.length === 0) {
-    reasonsContainer.innerHTML = '<span class="text-muted">No skipped jobs recorded yet today. All 20 jobs are active and ready for review.</span>';
+    reasonsContainer.innerHTML = '<span class="text-muted">No skipped jobs recorded yet today. All 50 jobs are active and ready for review.</span>';
     return;
   }
 
@@ -321,7 +321,7 @@ function applyFiltersAndRender() {
   const yesterday = new Date(now.getTime() - 24 * 60 * 60 * 1000);
   const yesterdayStr = yesterday.toISOString().split('T')[0];
 
-  if (activeDateFilter === 'top20') {
+  if (activeDateFilter === 'top50' || activeDateFilter === 'top20') {
     // Current Top 20 eligible jobs (strictly <= 30 days old)
     basePool = allJobs;
   } else if (activeDateFilter === 'today') {
@@ -868,13 +868,13 @@ async function scanNewJobs() {
       }
     }
 
-    showToast('Refreshed Top 20 ranked jobs across Naukri, LinkedIn, Instahyre, Cutshort & Foundit!');
+    showToast('Refreshed Top 50 ranked jobs across all 8 Indian portals!');
     await loadJobs();
   } catch (err) {
     alert('Scan error: ' + err.message);
   } finally {
     btn.disabled = false;
-    btn.innerHTML = '<i class="bi bi-search me-2"></i>Scan Top 20 Jobs';
+    btn.innerHTML = '<i class="bi bi-search me-2"></i>Scan Top 50 Jobs';
   }
 }
 
