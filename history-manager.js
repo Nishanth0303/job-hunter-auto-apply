@@ -6,13 +6,14 @@
  * 2. Permanent JSON storage in `data/job_history.json` and `public/data/job_history.json`.
  * 3. Robust deduplication by canonical URL, job_id, and company+title.
  * 4. Idempotency: Preservation of user application statuses (Pending, Applied, Interview, Skipped) and notes.
- * 5. Selection and ranking of Top 20 best eligible matching jobs for the live dashboard.
- * 6. Atomic file writes to prevent data corruption.
+ * 5. Rejection audit log storage for invalid, dead, or expired job URLs.
+ * 6. Selection and ranking of Top 20 verified eligible matching jobs for the live dashboard.
+ * 7. Atomic file writes to prevent data corruption.
  */
 
 const fs = require('fs');
 const path = require('path');
-const agent5 = require('./agent5-verifier');
+const agent5 = require('./agents/url-verifier-agent');
 const { calculatePostingFreshness } = require('./utils/date-parser');
 const { writeJSONAtomic, syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR, HISTORY_SNAPSHOTS_DIR } = require('./utils/storage');
 
@@ -55,7 +56,7 @@ function getJobDeduplicationKeys(job) {
   if (jobId) {
     keys.push(`id:${jobId.toString().toLowerCase().trim()}`);
   }
-  const directUrl = job.job_detail_url || job.direct_job_post_url || job.applyUrl;
+  const directUrl = job.verifiedUrl || job.job_detail_url || job.direct_job_post_url || job.applyUrl;
   if (directUrl && directUrl !== '#') {
     keys.push(`url:${normalizeUrl(directUrl)}`);
   }
@@ -76,9 +77,10 @@ function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]
   const company = j.company || j.company_name || 'Technology Company';
   const portal = j.portal || j.source || 'General';
   const jobId = j.job_id || j.id || `job-${Date.now()}-${Math.floor(Math.random() * 1000)}`;
-  const directUrl = j.job_detail_url || j.direct_job_post_url || j.applyUrl || '#';
-  const appUrl = j.application_url || j.official_application_url || directUrl;
+  const directUrl = j.verifiedUrl || j.job_detail_url || j.direct_job_post_url || j.applyUrl || '#';
+  const appUrl = j.official_application_url || directUrl;
   const matchScore = j.match_score || j.matchScore || 90;
+  const fallbackSearchUrl = j.fallbackSearchUrl || agent5.generateFallbackSearchUrl(portal, title, company);
 
   return {
     job_id: jobId,
@@ -101,9 +103,11 @@ function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]
     last_checked_date: j.last_checked_date || scanDate,
     job_detail_url: directUrl,
     direct_job_post_url: directUrl,
+    verifiedUrl: directUrl,
     application_url: appUrl,
     official_application_url: appUrl,
     applyUrl: appUrl,
+    fallbackSearchUrl: fallbackSearchUrl,
     recruiterPostUrl: j.recruiterPostUrl || '',
     url_verification_status: j.url_verification_status || 'VERIFIED_DIRECT_URL',
     is_individual_job_page: j.is_individual_job_page !== false,
@@ -125,6 +129,7 @@ function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]
     status: j.status || 'pending',
     appliedDate: j.appliedDate || null,
     skipReason: j.skipReason || null,
+    rejectReason: j.rejectReason || null,
     rank: j.rank || 1
   };
 }
@@ -140,6 +145,7 @@ function loadJobHistory() {
     historyData = {
       last_scan_date: today,
       total_jobs_tracked: 0,
+      rejected_audit_log: [],
       jobs: []
     };
 
@@ -152,6 +158,9 @@ function loadJobHistory() {
       syncJobsAndHistory(existing, historyData, today);
     }
   } else {
+    if (!Array.isArray(historyData.rejected_audit_log)) {
+      historyData.rejected_audit_log = [];
+    }
     // Ensure all records in history have normalized fields
     historyData.jobs = historyData.jobs.map(j => normalizeJobObject(j, historyData.last_scan_date || today));
   }
@@ -162,12 +171,42 @@ function loadJobHistory() {
 /**
  * Merges newly discovered / refreshed vacancies into persistent history.
  * Enforces idempotency and status preservation.
+ * Captures rejected jobs in history.rejected_audit_log.
  */
-function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().split('T')[0]) {
+function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().split('T')[0], rejectedJobs = []) {
   const history = loadJobHistory();
   history.last_scan_date = scanDate;
 
-  // Build lookup index of existing jobs in history
+  // 1. Audit log rejected jobs
+  if (!Array.isArray(history.rejected_audit_log)) {
+    history.rejected_audit_log = [];
+  }
+
+  for (const rej of rejectedJobs) {
+    const rawUrl = rej.url || rej.applyUrl || rej.originalUrl || '';
+    const normUrl = normalizeUrl(rawUrl);
+    const exists = history.rejected_audit_log.some(r => normalizeUrl(r.originalUrl) === normUrl && normUrl !== '');
+
+    if (!exists) {
+      history.rejected_audit_log.unshift({
+        id: rej.id || `rej-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        title: rej.title || rej.job_title || 'Unknown Role',
+        company: rej.company || rej.company_name || 'Unknown Company',
+        portal: rej.portal || rej.source || 'General',
+        originalUrl: rawUrl,
+        status: rej.url_verification_status || 'REJECTED',
+        rejectReason: rej.rejectReason || 'Failed verification',
+        checkedAt: rej.checkedAt || new Date().toISOString()
+      });
+    }
+  }
+
+  // Cap rejected log at 200 entries
+  if (history.rejected_audit_log.length > 200) {
+    history.rejected_audit_log = history.rejected_audit_log.slice(0, 200);
+  }
+
+  // 2. Build lookup index of existing jobs in history
   const keyToJobIndex = new Map();
   history.jobs.forEach((job, index) => {
     const keys = getJobDeduplicationKeys(job);
@@ -178,12 +217,12 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
   let updatedExisting = 0;
 
   for (const rawJob of discoveredJobs) {
-    // 1. Run Agent 5 Verification
-    const agent5Record = agent5.verifyJobVacancy(rawJob);
-
-    // 2. Freshness calculation
+    // Freshness calculation
     const rawPostDate = rawJob.posting_date || rawJob.postedDate;
     const freshness = calculatePostingFreshness(rawPostDate || 'Today', scanDate);
+
+    const verifiedUrl = rawJob.verifiedUrl || rawJob.direct_job_post_url || rawJob.applyUrl;
+    const fallbackSearchUrl = rawJob.fallbackSearchUrl || agent5.generateFallbackSearchUrl(rawJob.portal || rawJob.source, rawJob.title, rawJob.company);
 
     // Check duplicate
     const incomingKeys = getJobDeduplicationKeys(rawJob);
@@ -206,14 +245,16 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
       existing.freshness_label = freshness.freshness_label;
 
       // Update URL fields
-      existing.job_detail_url = agent5Record.direct_job_post_url || existing.job_detail_url;
-      existing.direct_job_post_url = agent5Record.direct_job_post_url || existing.direct_job_post_url;
-      existing.application_url = agent5Record.official_application_url || existing.application_url;
-      existing.official_application_url = agent5Record.official_application_url || existing.official_application_url;
-      existing.applyUrl = existing.application_url || existing.job_detail_url;
-      existing.url_verification_status = agent5Record.url_verification_status;
-      existing.is_individual_job_page = agent5Record.is_individual_job_page;
-      existing.verification_notes = agent5Record.verification_notes;
+      existing.job_detail_url = verifiedUrl || existing.job_detail_url;
+      existing.direct_job_post_url = verifiedUrl || existing.direct_job_post_url;
+      existing.verifiedUrl = verifiedUrl || existing.verifiedUrl;
+      existing.application_url = verifiedUrl || existing.application_url;
+      existing.official_application_url = verifiedUrl || existing.official_application_url;
+      existing.applyUrl = verifiedUrl || existing.applyUrl;
+      existing.fallbackSearchUrl = fallbackSearchUrl || existing.fallbackSearchUrl;
+      existing.url_verification_status = rawJob.url_verification_status || existing.url_verification_status || 'VERIFIED_DIRECT_URL';
+      existing.is_individual_job_page = true;
+      existing.verification_notes = rawJob.verification_notes || existing.verification_notes;
 
       // IDEMPOTENCY: Status is PRESERVED (Applied, Interview, Skipped, etc. are NEVER overwritten by scan)
       if (rawJob.userUpdatedStatus) {
@@ -229,15 +270,17 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
         ...rawJob,
         first_discovered_date: scanDate,
         last_checked_date: scanDate,
-        direct_job_post_url: agent5Record.direct_job_post_url,
-        job_detail_url: agent5Record.direct_job_post_url,
-        official_application_url: agent5Record.official_application_url,
-        application_url: agent5Record.official_application_url,
-        applyUrl: agent5Record.official_application_url || agent5Record.direct_job_post_url,
-        url_verification_status: agent5Record.url_verification_status,
-        is_individual_job_page: agent5Record.is_individual_job_page,
-        is_job_active: agent5Record.is_job_active,
-        verification_notes: agent5Record.verification_notes
+        verifiedUrl: verifiedUrl,
+        direct_job_post_url: verifiedUrl,
+        job_detail_url: verifiedUrl,
+        official_application_url: verifiedUrl,
+        application_url: verifiedUrl,
+        applyUrl: verifiedUrl,
+        fallbackSearchUrl: fallbackSearchUrl,
+        url_verification_status: rawJob.url_verification_status || 'VERIFIED_DIRECT_URL',
+        is_individual_job_page: true,
+        is_job_active: rawJob.is_job_active || 'active',
+        verification_notes: rawJob.verification_notes || 'Agent 5: Verified direct vacancy URL.'
       }, scanDate);
 
       const newIndex = history.jobs.push(newJobRecord) - 1;
@@ -249,11 +292,14 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
 
   history.total_jobs_tracked = history.jobs.length;
 
-  // Filter for eligible jobs strictly posted within last 30 days & verified
+  // Filter for eligible jobs: strictly posted within last 30 days & verified direct URL or allowed redirect
   const eligibleJobs = history.jobs.filter(j => {
-    const isValidUrl = j.url_verification_status === 'VERIFIED_DIRECT_URL' || j.url_verification_status === 'VERIFIED_REDIRECT';
+    const isValidUrl = j.url_verification_status === 'VERIFIED_DIRECT_URL' || 
+                       j.url_verification_status === 'VERIFIED_REDIRECT' ||
+                       j.url_verification_status === 'ACCESS_BLOCKED';
     const isFresh = j.is_within_30_days === true;
-    return isValidUrl && isFresh;
+    const isNotRejected = !j.rejectReason;
+    return isValidUrl && isFresh && isNotRejected;
   });
 
   // Sort eligible jobs by relevance: matchScore desc, then fresher posting age
@@ -277,8 +323,9 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
 
   return {
     top20Jobs: top20,
-    top50Jobs: top20, // backward compatibility
+    top50Jobs: top20,
     totalTracked: history.total_jobs_tracked,
+    totalRejectedLogged: history.rejected_audit_log.length,
     newlyAdded,
     updatedExisting,
     totalEligible30Days: eligibleJobs.length

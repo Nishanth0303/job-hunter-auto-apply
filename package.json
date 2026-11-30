@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "scan": "node scanner.js --run-now",
+    "test:urls": "node scripts/test-url-agent.js",
     "track": "node cron-tracker.js",
     "track:now": "node cron-tracker.js --run-now"
   },

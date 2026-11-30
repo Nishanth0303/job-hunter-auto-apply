@@ -1,8 +1,10 @@
 /**
  * Autonomous Job Scan Engine with Overlap Lock & 3-Hour Scheduler
+ * Integrated with Agent 5: Direct Vacancy URL & Redirect Verifier
  * 
  * Capabilities:
  * - Discovers live vacancies across all 8 Indian tech portals
+ * - Passes all candidates through Agent 5 URL & Redirect Verifier
  * - .scan.lock file guard with 30-minute auto-expiration
  * - Idempotent history tracking (never overwrites user status or notes)
  * - Atomic persistence to both data/ and public/data/
@@ -12,6 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const { discoverAndRankJobs } = require('./connectors/portal-connectors');
 const agent1 = require('./agent1-harvester');
+const agent5 = require('./agents/url-verifier-agent');
 const historyManager = require('./history-manager');
 const { syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR } = require('./utils/storage');
 
@@ -96,10 +99,10 @@ function isScanNeeded() {
 }
 
 /**
- * Executes a full scan across all 8 portals, verifies direct URLs,
+ * Executes a full scan across all 8 portals, verifies direct URLs through Agent 5,
  * parses dates, filters <= 30 days, scores & ranks Top 20, and persists atomically.
  */
-async function runJobScan(force = false) {
+async function runJobScan(force = false, options = {}) {
   if (!force && !acquireLock()) {
     return { success: false, reason: 'LOCKED', message: 'Scan already in progress' };
   }
@@ -107,7 +110,7 @@ async function runJobScan(force = false) {
   const startTime = Date.now();
   const scanDate = new Date().toISOString().split('T')[0];
   console.log(`\n========================================================================`);
-  console.log(`🚀 [SCAN START] Multi-Portal Job Discovery for Nishanth R (${scanDate})`);
+  console.log(`🚀 [SCAN START] Multi-Portal Job Discovery with Agent 5 Verification (${scanDate})`);
   console.log(`⏰ Timestamp: ${new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })} IST`);
   console.log(`========================================================================`);
 
@@ -118,22 +121,37 @@ async function runJobScan(force = false) {
     // 2. Also harvest curated local tech vacancies from Agent 1
     const agent1Jobs = agent1.harvestFreshJobs(scanDate);
 
-    // 3. Combine candidates
-    const allCandidates = [...portalResult.allEligible, ...agent1Jobs];
-    console.log(`[SCAN AGGREGATOR] Merging ${allCandidates.length} total vacancy candidates into persistent history...`);
+    // 3. Combine candidate pool
+    const rawCandidates = [...portalResult.allEligible, ...agent1Jobs];
+    console.log(`[SCAN AGGREGATOR] Verifying ${rawCandidates.length} candidate URLs through Agent 5...`);
 
-    // 4. Record and rank in history (idempotent, preserving applied/skipped statuses)
-    const scanSummary = historyManager.recordDailyScan(allCandidates, scanDate);
+    // 4. Verify candidate URLs through Agent 5 with controlled concurrency
+    const verification = await agent5.verifyJobsBatch(rawCandidates, {
+      concurrency: options.concurrency || 3,
+      delayMs: options.delayMs || 300,
+      skipLiveCheck: options.skipLiveCheck || false
+    });
+
+    console.log(`[SCAN AGGREGATOR] Agent 5 Approved: ${verification.verifiedJobs.length} | Rejected: ${verification.rejectedJobs.length}`);
+
+    // 5. Record and rank in history (idempotent, preserving applied/skipped statuses; logs rejected)
+    const scanSummary = historyManager.recordDailyScan(
+      verification.verifiedJobs,
+      scanDate,
+      verification.rejectedJobs
+    );
 
     const elapsedSec = Math.round((Date.now() - startTime) / 100) / 10;
     console.log(`✅ [SCAN COMPLETE] Successfully updated Top ${scanSummary.top20Jobs.length} Ranked Jobs in ${elapsedSec}s!`);
     console.log(`📊 Tracked in Master History: ${scanSummary.totalTracked} jobs`);
+    console.log(`🛡️  Rejected URLs Logged to Audit: ${scanSummary.totalRejectedLogged || 0}`);
     console.log(`🆕 Newly Discovered: ${scanSummary.newlyAdded} | Existing Refreshed: ${scanSummary.updatedExisting}`);
 
     return {
       success: true,
       top20Jobs: scanSummary.top20Jobs,
       totalTracked: scanSummary.totalTracked,
+      totalRejectedLogged: scanSummary.totalRejectedLogged || 0,
       newlyAdded: scanSummary.newlyAdded,
       updatedExisting: scanSummary.updatedExisting,
       scanDate,

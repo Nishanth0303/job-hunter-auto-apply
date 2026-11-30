@@ -498,13 +498,13 @@ function renderTable(jobs) {
             </button>
             ${isPending ? `
               <button class="btn btn-success fw-semibold" onclick="startPortalApply('${job.id}')" title="Open Exact Post & Auto-Apply">
-                <i class="bi bi-box-arrow-up-right me-1"></i>Apply
-              </button>
+      <i class="bi bi-box-arrow-up-right me-1"></i>Apply Now
+    </button>
               <button class="btn btn-outline-danger" onclick="promptSkipReason('${job.id}')" title="Not Willing to Apply">
                 <i class="bi bi-x-lg"></i>
               </button>
             ` : `
-              <a href="${job.applyUrl}" target="_blank" class="btn btn-outline-success" title="Open Exact Job Post Page">
+              <a href="${job.verifiedUrl || job.applyUrl}" target="_blank" class="btn btn-outline-success" title="Open Exact Job Post Page">
                 <i class="bi bi-box-arrow-up-right"></i>
               </a>
               <button class="btn btn-outline-secondary" onclick="resetJobStatus('${job.id}')" title="Reset back to Pending Review">
@@ -762,7 +762,7 @@ async function startPortalApply(id) {
   } catch (err) {}
 
   // 2. Open exact direct vacancy post / application page in new tab
-  const targetApplyUrl = job.official_application_url || job.direct_job_post_url || job.applyUrl;
+  const targetApplyUrl = job.verifiedUrl || job.official_application_url || job.direct_job_post_url || job.applyUrl;
   if (targetApplyUrl && targetApplyUrl !== '#') {
     window.open(targetApplyUrl, '_blank');
   }
