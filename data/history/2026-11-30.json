@@ -71,8 +71,13 @@
     "location": "Coimbatore (Saravanampatti) / Hybrid",
     "portal": "Naukri",
     "source": "Naukri",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -121,6 +126,130 @@
     "rank": 2
   },
   {
+<<<<<<< HEAD
+=======
+    "job_id": "job-linkedin-mx2xhqfo-5s06",
+    "id": "job-linkedin-mx2xhqfo-5s06",
+    "job_title": "Senior Backend Engineer (PHP / Laravel / MySQL)",
+    "title": "Senior Backend Engineer (PHP / Laravel / MySQL)",
+    "company": "Razorpay",
+    "company_name": "Razorpay",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Remote (India)",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4089123456",
+    "application_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4089123456",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Razorpay%20Senior%20Backend%20Engineer%20(PHP%20%2F%20Laravel%20%2F%20MySQL)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Portal blocked automated request (HTTP 429). Manual browser visit required.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "ERP / Billing / Backend Systems Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html",
+    "salary": "₹14,00,000 - ₹20,00,000 / year",
+    "experience": "4–6 Years Exp",
+    "description": "Design and deploy robust payment gateway integrations, high-throughput REST APIs, and financial accounting ledgers using modern PHP, Laravel 10, and MySQL.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: ERP / Billing / Backend Systems Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Razorpay Team,\n\nI am writing to express my strong interest in the Senior Backend Engineer (PHP / Laravel / MySQL) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "REST API",
+      "Payment Gateway",
+      "ERP"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "CRM",
+      "React.js"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 3
+  },
+  {
+    "job_id": "job-linkedin-mx2xhqfo-yucb",
+    "id": "job-linkedin-mx2xhqfo-yucb",
+    "job_title": "Full Stack Engineer (PHP Laravel + React.js)",
+    "title": "Full Stack Engineer (PHP Laravel + React.js)",
+    "company": "Postman",
+    "company_name": "Postman",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Remote (India)",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-30T14:10:58.356Z",
+    "postedDate": "2026-11-30T14:10:58.356Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4093456789",
+    "application_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4093456789",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Postman%20Full%20Stack%20Engineer%20(PHP%20Laravel%20%2B%20React.js)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Portal blocked automated request (HTTP 429). Manual browser visit required.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP + React / Full Stack Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html",
+    "salary": "₹15,00,000 - ₹22,00,000 / year",
+    "experience": "4–6 Years Exp",
+    "description": "Engineer full stack developer tooling connecting high-speed PHP Laravel API backends with reactive React.js UI dashboards.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: PHP + React / Full Stack Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Postman Team,\n\nI am writing to express my strong interest in the Full Stack Engineer (PHP Laravel + React.js) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "REST API",
+      "React.js"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "Payment Gateway",
+      "ERP"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 4
+  },
+  {
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "job_id": "job-instahyre-mx2xhqfo-ynv5",
     "id": "job-instahyre-mx2xhqfo-ynv5",
     "job_title": "Senior Software Engineer - PHP & Laravel",
@@ -132,8 +261,13 @@
     "location": "Chennai / Remote",
     "portal": "Instahyre",
     "source": "Instahyre",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -150,7 +284,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -192,8 +330,13 @@
     "location": "Chennai (Siruseri) / Hybrid",
     "portal": "Foundit",
     "source": "Foundit",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -210,7 +353,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -253,8 +400,13 @@
     "location": "Coimbatore, Tamil Nadu",
     "portal": "Foundit",
     "source": "Foundit",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -271,7 +423,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -332,7 +488,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): HTTP 401 returned without job confirmation.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 401). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -374,13 +534,19 @@
     "location": "Remote / Bangalore",
     "portal": "Hirist",
     "source": "Hirist",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
     "first_discovered_date": "2026-11-30",
     "last_checked_date": "2026-11-30",
+<<<<<<< HEAD
     "job_detail_url": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "direct_job_post_url": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "verifiedUrl": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
@@ -388,6 +554,15 @@
     "official_application_url": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "applyUrl": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=PHP%20Developer%20Laravel%20MySQL",
+=======
+    "job_detail_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "direct_job_post_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "verifiedUrl": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "application_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "official_application_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "applyUrl": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=PHP%20Developer%20-%20Laravel%20%26%20MySQL",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "recruiterPostUrl": "",
     "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
@@ -434,13 +609,19 @@
     "location": "Bangalore, Karnataka",
     "portal": "Hirist",
     "source": "Hirist",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
     "first_discovered_date": "2026-11-30",
     "last_checked_date": "2026-11-30",
+<<<<<<< HEAD
     "job_detail_url": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "direct_job_post_url": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "verifiedUrl": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
@@ -448,6 +629,15 @@
     "official_application_url": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "applyUrl": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Lead%20Backend%20Engineer%20Laravel%2010%20MySQL",
+=======
+    "job_detail_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "direct_job_post_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "verifiedUrl": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "application_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "official_application_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "applyUrl": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Lead%20Backend%20Engineer%20-%20Laravel%2010%20%26%20MySQL",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "recruiterPostUrl": "",
     "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
@@ -600,7 +790,72 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
+<<<<<<< HEAD
     "rank": 10
+=======
+    "rank": 12
+  },
+  {
+    "job_id": "job-linkedin-mx2xhqfo-wy1x",
+    "id": "job-linkedin-mx2xhqfo-wy1x",
+    "job_title": "Senior Application Developer (PHP / Laravel / CodeIgniter)",
+    "title": "Senior Application Developer (PHP / Laravel / CodeIgniter)",
+    "company": "Paytm",
+    "company_name": "Paytm",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Remote (India)",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-29T14:11:16.883Z",
+    "postedDate": "2026-11-29T14:11:16.883Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4095678901",
+    "application_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4095678901",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Paytm%20Senior%20Application%20Developer%20(PHP%20%2F%20Laravel%20%2F%20CodeIgniter)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Portal blocked automated request (HTTP 429). Manual browser visit required.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "ERP / Billing / Backend Systems Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html",
+    "salary": "₹14,50,000 - ₹20,00,000 / year",
+    "experience": "5 Years Exp",
+    "description": "Manage high-volume merchant transaction engines and merchant dashboard APIs using Laravel, CodeIgniter, and MySQL query optimization.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: ERP / Billing / Backend Systems Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Paytm Team,\n\nI am writing to express my strong interest in the Senior Application Developer (PHP / Laravel / CodeIgniter) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "CodeIgniter",
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "unmatchedSkills": [
+      "ERP",
+      "CRM",
+      "React.js"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 13
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
   },
   {
     "job_id": "job-cutshort-mx2xhqfo-2gky",
@@ -753,7 +1008,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -856,13 +1115,19 @@
     "location": "Bangalore / Remote",
     "portal": "Hirist",
     "source": "Hirist",
+<<<<<<< HEAD
     "posting_date": "2026-11-27T08:55:59.321Z",
     "postedDate": "2026-11-27T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-27T21:49:37.542Z",
+    "postedDate": "2026-11-27T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 2,
     "is_within_30_days": true,
     "freshness_label": "2d ago",
     "first_discovered_date": "2026-11-30",
     "last_checked_date": "2026-11-30",
+<<<<<<< HEAD
     "job_detail_url": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "direct_job_post_url": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "verifiedUrl": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
@@ -870,6 +1135,15 @@
     "official_application_url": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "applyUrl": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Senior%20Software%20Engineer%20PHP%20Laravel%20React",
+=======
+    "job_detail_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "direct_job_post_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "verifiedUrl": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "application_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "official_application_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "applyUrl": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Senior%20Software%20Engineer%20(PHP%2C%20Laravel%2C%20React)",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "recruiterPostUrl": "",
     "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
@@ -916,8 +1190,13 @@
     "location": "Chennai, Tamil Nadu",
     "portal": "Instahyre",
     "source": "Instahyre",
+<<<<<<< HEAD
     "posting_date": "2026-11-26T08:55:59.321Z",
     "postedDate": "2026-11-26T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-26T21:49:37.542Z",
+    "postedDate": "2026-11-26T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 3,
     "is_within_30_days": true,
     "freshness_label": "3d ago",
@@ -934,7 +1213,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",

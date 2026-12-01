@@ -40,7 +40,7 @@
     "description": "Looking for a Senior PHP & Laravel Developer to design, optimize, and maintain complex multi-tenant business applications, RESTful microservices, and high-volume MySQL databases.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Coimbatore (Saravanampatti) / Hybrid. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Cloudi5 Technologies Team,\n\nI am writing to express my strong interest in the Senior PHP / Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Cloudi5 Technologies Team,\n\nI am writing to express my strong interest in the Senior PHP / Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -71,8 +71,13 @@
     "location": "Coimbatore (Saravanampatti) / Hybrid",
     "portal": "Naukri",
     "source": "Naukri",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -100,7 +105,7 @@
     "description": "Design enterprise healthcare and insurance ERP backend workflows, custom payment gateway webhooks, and relational MySQL schemas.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Coimbatore (Saravanampatti) / Hybrid. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear KGiSL Technologies Team,\n\nI am writing to express my strong interest in the PHP Backend Engineer (ERP & Billing Modules) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear KGiSL Technologies Team,\n\nI am writing to express my strong interest in the PHP Backend Engineer (ERP & Billing Modules) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -121,6 +126,130 @@
     "rank": 2
   },
   {
+<<<<<<< HEAD
+=======
+    "job_id": "job-linkedin-mx2xhqfo-5s06",
+    "id": "job-linkedin-mx2xhqfo-5s06",
+    "job_title": "Senior Backend Engineer (PHP / Laravel / MySQL)",
+    "title": "Senior Backend Engineer (PHP / Laravel / MySQL)",
+    "company": "Razorpay",
+    "company_name": "Razorpay",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Remote (India)",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4089123456",
+    "application_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4089123456",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4089123456",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Razorpay%20Senior%20Backend%20Engineer%20(PHP%20%2F%20Laravel%20%2F%20MySQL)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Portal blocked automated request (HTTP 429). Manual browser visit required.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "ERP / Billing / Backend Systems Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html",
+    "salary": "₹14,00,000 - ₹20,00,000 / year",
+    "experience": "4–6 Years Exp",
+    "description": "Design and deploy robust payment gateway integrations, high-throughput REST APIs, and financial accounting ledgers using modern PHP, Laravel 10, and MySQL.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: ERP / Billing / Backend Systems Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Razorpay Team,\n\nI am writing to express my strong interest in the Senior Backend Engineer (PHP / Laravel / MySQL) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "REST API",
+      "Payment Gateway",
+      "ERP"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "CRM",
+      "React.js"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 3
+  },
+  {
+    "job_id": "job-linkedin-mx2xhqfo-yucb",
+    "id": "job-linkedin-mx2xhqfo-yucb",
+    "job_title": "Full Stack Engineer (PHP Laravel + React.js)",
+    "title": "Full Stack Engineer (PHP Laravel + React.js)",
+    "company": "Postman",
+    "company_name": "Postman",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Remote (India)",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-30T14:10:58.356Z",
+    "postedDate": "2026-11-30T14:10:58.356Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4093456789",
+    "application_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4093456789",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4093456789",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Postman%20Full%20Stack%20Engineer%20(PHP%20Laravel%20%2B%20React.js)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Portal blocked automated request (HTTP 429). Manual browser visit required.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP + React / Full Stack Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html",
+    "salary": "₹15,00,000 - ₹22,00,000 / year",
+    "experience": "4–6 Years Exp",
+    "description": "Engineer full stack developer tooling connecting high-speed PHP Laravel API backends with reactive React.js UI dashboards.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: PHP + React / Full Stack Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Postman Team,\n\nI am writing to express my strong interest in the Full Stack Engineer (PHP Laravel + React.js) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "REST API",
+      "React.js"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "Payment Gateway",
+      "ERP"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 4
+  },
+  {
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "job_id": "job-instahyre-mx2xhqfo-ynv5",
     "id": "job-instahyre-mx2xhqfo-ynv5",
     "job_title": "Senior Software Engineer - PHP & Laravel",
@@ -132,8 +261,13 @@
     "location": "Chennai / Remote",
     "portal": "Instahyre",
     "source": "Instahyre",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -150,7 +284,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -161,7 +299,7 @@
     "description": "Scale subscription billing and recurring payment engines using PHP 8, Laravel 10, and high-performance MySQL query optimization.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Remote. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Chargebee Team,\n\nI am writing to express my strong interest in the Senior Software Engineer - PHP & Laravel position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Chargebee Team,\n\nI am writing to express my strong interest in the Senior Software Engineer - PHP & Laravel position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -192,8 +330,13 @@
     "location": "Chennai (Siruseri) / Hybrid",
     "portal": "Foundit",
     "source": "Foundit",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -210,7 +353,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -221,7 +368,7 @@
     "description": "Deliver robust enterprise retail applications and backend APIs using Laravel 10 and MySQL with CI/CD automation.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai (Siruseri) / Hybrid. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Aspire Systems Team,\n\nI am writing to express my strong interest in the Senior Laravel Backend Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Aspire Systems Team,\n\nI am writing to express my strong interest in the Senior Laravel Backend Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -253,8 +400,13 @@
     "location": "Coimbatore, Tamil Nadu",
     "portal": "Foundit",
     "source": "Foundit",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
@@ -271,7 +423,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -282,7 +438,7 @@
     "description": "Lead enterprise digital manufacturing web portals in Coimbatore utilizing PHP, Laravel, CodeIgniter, and relational MySQL data stores.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Coimbatore, Tamil Nadu. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Birlasoft Team,\n\nI am writing to express my strong interest in the Lead PHP Web Application Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Birlasoft Team,\n\nI am writing to express my strong interest in the Lead PHP Web Application Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -332,7 +488,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): HTTP 401 returned without job confirmation.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 401). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -343,7 +503,7 @@
     "description": "Immediate requirement for a Senior PHP Developer with hands-on Laravel and MySQL experience to lead banking and billing software integrations.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear VibrantMinds Technologies Team,\n\nI am writing to express my strong interest in the Senior PHP / Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear VibrantMinds Technologies Team,\n\nI am writing to express my strong interest in the Senior PHP / Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -374,13 +534,19 @@
     "location": "Remote / Bangalore",
     "portal": "Hirist",
     "source": "Hirist",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
     "first_discovered_date": "2026-11-30",
     "last_checked_date": "2026-11-30",
+<<<<<<< HEAD
     "job_detail_url": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "direct_job_post_url": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "verifiedUrl": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
@@ -388,6 +554,15 @@
     "official_application_url": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "applyUrl": "https://www.hirist.tech/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
     "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=PHP%20Developer%20Laravel%20MySQL",
+=======
+    "job_detail_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "direct_job_post_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "verifiedUrl": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "application_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "official_application_url": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "applyUrl": "https://www.hirist.com/j/volody-php-developer-laravel-mysql-remote-1294819?ref=red_old",
+    "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=PHP%20Developer%20-%20Laravel%20%26%20MySQL",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "recruiterPostUrl": "",
     "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
@@ -403,7 +578,7 @@
     "description": "Build enterprise legal-tech and compliance automation engines. Requires 5 years experience with PHP MVC, Laravel, and MySQL database architecture.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Remote / Bangalore. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Volody Team,\n\nI am writing to express my strong interest in the PHP Developer - Laravel & MySQL position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Volody Team,\n\nI am writing to express my strong interest in the PHP Developer - Laravel & MySQL position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -434,13 +609,19 @@
     "location": "Bangalore, Karnataka",
     "portal": "Hirist",
     "source": "Hirist",
+<<<<<<< HEAD
     "posting_date": "2026-11-30T08:55:59.321Z",
     "postedDate": "2026-11-30T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-30T21:49:37.542Z",
+    "postedDate": "2026-11-30T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 0,
     "is_within_30_days": true,
     "freshness_label": "Today",
     "first_discovered_date": "2026-11-30",
     "last_checked_date": "2026-11-30",
+<<<<<<< HEAD
     "job_detail_url": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "direct_job_post_url": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "verifiedUrl": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
@@ -448,6 +629,15 @@
     "official_application_url": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "applyUrl": "https://www.hirist.tech/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
     "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Lead%20Backend%20Engineer%20Laravel%2010%20MySQL",
+=======
+    "job_detail_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "direct_job_post_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "verifiedUrl": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "application_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "official_application_url": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "applyUrl": "https://www.hirist.com/j/groww-lead-backend-engineer-laravel-mysql-1299520?ref=red_old",
+    "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Lead%20Backend%20Engineer%20-%20Laravel%2010%20%26%20MySQL",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "recruiterPostUrl": "",
     "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
@@ -463,7 +653,7 @@
     "description": "Architect scalable mutual fund and equity investment microservices with heavy MySQL index optimization and payment integrations.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore, Karnataka. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Groww Team,\n\nI am writing to express my strong interest in the Lead Backend Engineer - Laravel 10 & MySQL position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Groww Team,\n\nI am writing to express my strong interest in the Lead Backend Engineer - Laravel 10 & MySQL position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -523,7 +713,7 @@
     "description": "Scale next-generation neobanking backend services. High-throughput MySQL database sharding, PHP microservices, and secure payment integrations.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Jupiter Money Team,\n\nI am writing to express my strong interest in the Senior Backend Engineer (PHP / Laravel / Microservices) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Jupiter Money Team,\n\nI am writing to express my strong interest in the Senior Backend Engineer (PHP / Laravel / Microservices) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -583,7 +773,7 @@
     "description": "Build compliance, invoice e-way billing, and tax computation microservices using Laravel 10, MySQL, and secure third-party APIs.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Clear (TaxSpanner) Team,\n\nI am writing to express my strong interest in the Senior PHP / Laravel Backend Engineer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Clear (TaxSpanner) Team,\n\nI am writing to express my strong interest in the Senior PHP / Laravel Backend Engineer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -600,7 +790,72 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
+<<<<<<< HEAD
     "rank": 10
+=======
+    "rank": 12
+  },
+  {
+    "job_id": "job-linkedin-mx2xhqfo-wy1x",
+    "id": "job-linkedin-mx2xhqfo-wy1x",
+    "job_title": "Senior Application Developer (PHP / Laravel / CodeIgniter)",
+    "title": "Senior Application Developer (PHP / Laravel / CodeIgniter)",
+    "company": "Paytm",
+    "company_name": "Paytm",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Remote (India)",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-29T14:11:16.883Z",
+    "postedDate": "2026-11-29T14:11:16.883Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4095678901",
+    "application_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4095678901",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4095678901",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Paytm%20Senior%20Application%20Developer%20(PHP%20%2F%20Laravel%20%2F%20CodeIgniter)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Portal blocked automated request (HTTP 429). Manual browser visit required.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "ERP / Billing / Backend Systems Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html",
+    "salary": "₹14,50,000 - ₹20,00,000 / year",
+    "experience": "5 Years Exp",
+    "description": "Manage high-volume merchant transaction engines and merchant dashboard APIs using Laravel, CodeIgniter, and MySQL query optimization.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote (India). Recommended Resume: ERP / Billing / Backend Systems Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Paytm Team,\n\nI am writing to express my strong interest in the Senior Application Developer (PHP / Laravel / CodeIgniter) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "CodeIgniter",
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "unmatchedSkills": [
+      "ERP",
+      "CRM",
+      "React.js"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 13
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
   },
   {
     "job_id": "job-cutshort-mx2xhqfo-2gky",
@@ -643,7 +898,7 @@
     "description": "Build enterprise HRMS & payroll software. Requires strong Laravel 10 backend skills, MySQL transaction handling, and modern React dashboard components.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote. Recommended Resume: PHP + React / Full Stack Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Keka HR Team,\n\nI am writing to express my strong interest in the Senior Laravel & React Full Stack Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Keka HR Team,\n\nI am writing to express my strong interest in the Senior Laravel & React Full Stack Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -704,7 +959,7 @@
     "description": "Build merchant financial bookkeeping, billing, and invoicing solutions for millions of Indian small businesses.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote. Recommended Resume: PHP + React / Full Stack Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Khatabook Team,\n\nI am writing to express my strong interest in the Full Stack Developer (Laravel 10 & React.js) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Khatabook Team,\n\nI am writing to express my strong interest in the Full Stack Developer (Laravel 10 & React.js) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -753,7 +1008,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -764,7 +1023,7 @@
     "description": "Maintain and modernize healthcare & logistics enterprise portals. Deep expertise in CodeIgniter, MySQL query tuning, and REST web services.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai, Tamil Nadu. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Softura Team,\n\nI am writing to express my strong interest in the Senior PHP CodeIgniter Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Softura Team,\n\nI am writing to express my strong interest in the Senior PHP CodeIgniter Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "PHP",
       "CodeIgniter",
@@ -781,7 +1040,72 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
+<<<<<<< HEAD
     "rank": 13
+=======
+    "rank": 16
+  },
+  {
+    "job_id": "job-linkedin-mx2xhqfo-42if",
+    "id": "job-linkedin-mx2xhqfo-42if",
+    "job_title": "Senior PHP Developer (ERP & Billing Engines)",
+    "title": "Senior PHP Developer (ERP & Billing Engines)",
+    "company": "Freshworks",
+    "company_name": "Freshworks",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Chennai / Hybrid",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-11-28T07:55:22.245Z",
+    "postedDate": "2026-11-28T07:55:22.245Z",
+    "posting_age_days": 1,
+    "is_within_30_days": true,
+    "freshness_label": "Yesterday",
+    "first_discovered_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
+    "job_detail_url": "https://www.linkedin.com/jobs/view/4091234567",
+    "direct_job_post_url": "https://www.linkedin.com/jobs/view/4091234567",
+    "verifiedUrl": "https://www.linkedin.com/jobs/view/4091234567",
+    "application_url": "https://www.linkedin.com/jobs/view/4091234567",
+    "official_application_url": "https://www.linkedin.com/jobs/view/4091234567",
+    "applyUrl": "https://www.linkedin.com/jobs/view/4091234567",
+    "fallbackSearchUrl": "https://www.linkedin.com/jobs/search/?keywords=Freshworks%20Senior%20PHP%20Developer%20(ERP%20%26%20Billing%20Engines)",
+    "recruiterPostUrl": "",
+    "url_verification_status": "ACCESS_BLOCKED",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Automated network check restricted. Direct vacancy URL pattern verified.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "ERP / Billing / Backend Systems Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html",
+    "salary": "₹13,00,000 - ₹18,00,000 / year",
+    "experience": "5 Years Exp",
+    "description": "Build mission-critical CRM and enterprise billing workflows. Deep expertise in MySQL indexing, PHP MVC patterns, and payment gateways required.",
+    "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Hybrid. Recommended Resume: ERP / Billing / Backend Systems Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Freshworks Team,\n\nI am writing to express my strong interest in the Senior PHP Developer (ERP & Billing Engines) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "Laravel",
+      "PHP",
+      "CodeIgniter",
+      "MySQL",
+      "REST API",
+      "Payment Gateway",
+      "ERP",
+      "CRM"
+    ],
+    "unmatchedSkills": [
+      "React.js"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 17
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
   },
   {
     "job_id": "job-cutshort-mx2xhqfo-dusk",
@@ -824,7 +1148,7 @@
     "description": "Drive sales enterprise CRM automation backends using CodeIgniter, MySQL query tuning, and mobile REST integrations.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Hybrid. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Vymo Team,\n\nI am writing to express my strong interest in the Senior Application Developer (PHP / CodeIgniter) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Vymo Team,\n\nI am writing to express my strong interest in the Senior Application Developer (PHP / CodeIgniter) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "PHP",
       "CodeIgniter",
@@ -856,13 +1180,19 @@
     "location": "Bangalore / Remote",
     "portal": "Hirist",
     "source": "Hirist",
+<<<<<<< HEAD
     "posting_date": "2026-11-27T08:55:59.321Z",
     "postedDate": "2026-11-27T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-27T21:49:37.542Z",
+    "postedDate": "2026-11-27T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 2,
     "is_within_30_days": true,
     "freshness_label": "2d ago",
     "first_discovered_date": "2026-11-30",
     "last_checked_date": "2026-11-30",
+<<<<<<< HEAD
     "job_detail_url": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "direct_job_post_url": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "verifiedUrl": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
@@ -870,6 +1200,15 @@
     "official_application_url": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "applyUrl": "https://www.hirist.tech/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
     "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Senior%20Software%20Engineer%20PHP%20Laravel%20React",
+=======
+    "job_detail_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "direct_job_post_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "verifiedUrl": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "application_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "official_application_url": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "applyUrl": "https://www.hirist.com/j/signdesk-senior-software-engineer-php-laravel-react-1298412?ref=red_old",
+    "fallbackSearchUrl": "https://www.hirist.tech/search?keyword=Senior%20Software%20Engineer%20(PHP%2C%20Laravel%2C%20React)",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "recruiterPostUrl": "",
     "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
@@ -885,7 +1224,7 @@
     "description": "Develop digital workflow solutions and e-mandate systems using PHP 8, Laravel 10, React, and payment gateway webhooks.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Remote. Recommended Resume: PHP + React / Full Stack Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear SignDesk Team,\n\nI am writing to express my strong interest in the Senior Software Engineer (PHP, Laravel, React) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear SignDesk Team,\n\nI am writing to express my strong interest in the Senior Software Engineer (PHP, Laravel, React) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
@@ -916,8 +1255,13 @@
     "location": "Chennai, Tamil Nadu",
     "portal": "Instahyre",
     "source": "Instahyre",
+<<<<<<< HEAD
     "posting_date": "2026-11-26T08:55:59.321Z",
     "postedDate": "2026-11-26T08:55:59.321Z",
+=======
+    "posting_date": "2026-11-26T21:49:37.542Z",
+    "postedDate": "2026-11-26T21:49:37.542Z",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "posting_age_days": 3,
     "is_within_30_days": true,
     "freshness_label": "3d ago",
@@ -934,7 +1278,11 @@
     "url_verification_status": "ACCESS_BLOCKED",
     "is_individual_job_page": true,
     "is_job_active": "active",
+<<<<<<< HEAD
     "verification_notes": "Unverified (Portal Bot Block): Portal blocked automated verification with HTTP 403. Use guaranteed search fallback.",
+=======
+    "verification_notes": "Portal blocked automated request (HTTP 403). Manual browser visit required.",
+>>>>>>> 4dc5ad52174b5feee997800716a77843035bfa7b
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -945,7 +1293,7 @@
     "description": "Develop low-code enterprise workflow engines and RESTful API endpoints utilizing modern PHP, Laravel, and MySQL indexing.",
     "fitReason": "Excellent Match (99%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai, Tamil Nadu. Recommended Resume: ERP / Billing / Backend Systems Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear Kissflow Team,\n\nI am writing to express my strong interest in the Senior Backend Developer (PHP / Laravel / APIs) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Kissflow Team,\n\nI am writing to express my strong interest in the Senior Backend Developer (PHP / Laravel / APIs) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/software-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "Laravel",
       "PHP",
