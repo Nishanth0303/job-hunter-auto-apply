@@ -15,7 +15,8 @@ const { discoverRealJobUrls } = require('../agents/discovery-agent');
 const agent5 = require('../agents/url-verifier-agent');
 const { calculatePostingFreshness } = require('../utils/date-parser');
 const { isAllowedLocation, classifyTargetCity, summarizeCities } = require('../utils/location-filter');
-const { scoreJob } = require('../utils/matcher');
+const { evaluateRoleFit } = require('../utils/role-filter');
+const { scoreJob, MIN_MATCH_SCORE } = require('../utils/matcher');
 
 /**
  * Runs real URL-first discovery, Agent 5 verification, strict 3-city gate,
@@ -28,15 +29,15 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
   const rawDiscovered = await discoverRealJobUrls();
   console.log(`[CONNECTOR HUB] Discovered ${rawDiscovered.length} raw candidate URLs.`);
 
-  // Step 2: Pre-filter explicitly known non-target cities before HTTP verification to save bandwidth,
-  // while still auditing them as LOCATION_MISMATCH. Keep 'Unspecified' so Agent 5 can extract JSON-LD jobLocation.
-  const locationDisqualified = [];
+  // Step 2: Pre-filter explicitly non-target cities AND non-PHP stacks before HTTP verification,
+  // auditing them cleanly as LOCATION_MISMATCH / IRRELEVANT_STACK.
+  const preDisqualified = [];
   const toVerify = [];
 
   for (const raw of rawDiscovered) {
     const loc = (raw.location || '').trim();
     if (loc && loc !== 'Unspecified' && !isAllowedLocation(loc)) {
-      locationDisqualified.push({
+      preDisqualified.push({
         ...raw,
         url_verification_status: 'LOCATION_MISMATCH',
         rejectReason: `LOCATION_MISMATCH: "${loc}" is outside target cities (Coimbatore, Chennai, Bengaluru).`,
@@ -44,10 +45,22 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
       });
       continue;
     }
+
+    const roleCheck = evaluateRoleFit(raw);
+    if (!roleCheck.isRelevant) {
+      preDisqualified.push({
+        ...raw,
+        url_verification_status: 'IRRELEVANT_STACK',
+        rejectReason: roleCheck.reason,
+        checkedAt: new Date().toISOString()
+      });
+      continue;
+    }
+
     toVerify.push(raw);
   }
 
-  console.log(`[LOCATION GATE - PRE] Passed/Pending JSON-LD: ${toVerify.length} | Disqualified (LOCATION_MISMATCH): ${locationDisqualified.length}`);
+  console.log(`[PRE-FILTER GATE] Eligible for Agent 5: ${toVerify.length} | Disqualified (LOCATION_MISMATCH / IRRELEVANT_STACK): ${preDisqualified.length}`);
 
   // Step 3: Pass candidates through Agent 5 (HTTP GET / JSON-LD / Indexed Single-Job Verification)
   const verification = await agent5.verifyJobsBatch(toVerify, {
@@ -57,7 +70,7 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
     timeoutMs: verifyOptions.timeoutMs || 10000
   });
 
-  // Step 4: Mandatory Hard Location Gate & 30-Day Freshness Gate BEFORE Scoring
+  // Step 4: Mandatory Hard Location Gate, Role/Stack Gate & 30-Day Freshness Gate
   const candidateJobs = [];
   const todayIso = new Date(referenceDate).toISOString().split('T')[0];
 
@@ -68,7 +81,7 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
     const locText = (job.location || '').trim();
     const targetCity = classifyTargetCity(locText);
     if (!isAllowedLocation(locText) || !targetCity) {
-      locationDisqualified.push({
+      preDisqualified.push({
         ...job,
         url_verification_status: 'LOCATION_MISMATCH',
         rejectReason: `LOCATION_MISMATCH: "${locText || 'Unspecified'}" is outside Coimbatore, Chennai, or Bengaluru.`,
@@ -84,7 +97,7 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
       continue;
     }
 
-    // Score strictly after binary gates pass
+    // Re-run scoreJob (enforces evaluateRoleFit, S_core > 0, and score >= 75%)
     const scored = scoreJob({
       title: job.title,
       company: job.company,
@@ -94,7 +107,13 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
       experience: job.experience
     });
 
-    if (!scored.eligible || !Array.isArray(scored.matchedSkills) || scored.matchedSkills.length === 0) {
+    if (!scored.eligible || scored.matchScore < MIN_MATCH_SCORE) {
+      preDisqualified.push({
+        ...job,
+        url_verification_status: 'IRRELEVANT_STACK',
+        rejectReason: scored.rejectReason || `IRRELEVANT_STACK: Below ${MIN_MATCH_SCORE}% threshold or S_core = 0.`,
+        checkedAt: new Date().toISOString()
+      });
       continue;
     }
 
@@ -173,7 +192,7 @@ async function discoverAndRankJobs(referenceDate = new Date(), verifyOptions = {
   }));
 
   const citySummary = summarizeCities(top20);
-  const totalRejected = [...verification.rejectedJobs, ...locationDisqualified];
+  const totalRejected = [...verification.rejectedJobs, ...preDisqualified];
 
   console.log(`[CONNECTOR HUB] Ranked Top ${top20.length} real 3-city vacancies | Distribution -> Coimbatore: ${citySummary.Coimbatore}, Chennai: ${citySummary.Chennai}, Bengaluru: ${citySummary.Bengaluru}`);
 

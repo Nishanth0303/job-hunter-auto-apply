@@ -19,41 +19,30 @@ const { isAllowedLocation } = require('../utils/location-filter');
 
 const BROWSER_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-// Targeted site: search queries restricted strictly to Coimbatore, Chennai, and Bengaluru (Bangalore)
-const INDEXED_SITE_QUERIES = [
-  {
-    portal: 'Naukri',
-    query: 'site:naukri.com/job-listings- ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'LinkedIn',
-    query: 'site:linkedin.com/jobs/view/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'Instahyre',
-    query: 'site:instahyre.com/job- ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'Cutshort',
-    query: 'site:cutshort.io/job/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'Foundit',
-    query: 'site:foundit.in/job/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'Indeed',
-    query: 'site:in.indeed.com/viewjob ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'Hirist',
-    query: 'site:hirist.tech/j/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  },
-  {
-    portal: 'Wellfound',
-    query: 'site:wellfound.com/jobs/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
-  }
+// Exact 3 Boolean stack + city query templates across all 8 Indian tech portals
+const PORTAL_SITE_PREFIXES = [
+  { portal: 'Naukri', site: 'site:naukri.com/job-listings-' },
+  { portal: 'LinkedIn', site: 'site:linkedin.com/jobs/view/' },
+  { portal: 'Instahyre', site: 'site:instahyre.com/job-' },
+  { portal: 'Cutshort', site: 'site:cutshort.io/job/' },
+  { portal: 'Foundit', site: 'site:foundit.in/job/' },
+  { portal: 'Indeed', site: 'site:in.indeed.com/viewjob' },
+  { portal: 'Hirist', site: 'site:hirist.tech/j/' },
+  { portal: 'Wellfound', site: 'site:wellfound.com/jobs/' }
 ];
+
+const STRICT_STACK_QUERY_TEMPLATES = [
+  '("PHP Developer" OR "Laravel Developer" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru")',
+  '("PHP" AND ("MySQL" OR "REST API" OR "React")) ("Coimbatore" OR "Chennai" OR "Bengaluru")',
+  '("Full Stack Developer" AND ("PHP" OR "Laravel")) ("Coimbatore" OR "Chennai" OR "Bengaluru")'
+];
+
+const INDEXED_SITE_QUERIES = PORTAL_SITE_PREFIXES.flatMap(({ portal, site }) =>
+  STRICT_STACK_QUERY_TEMPLATES.map(tpl => ({
+    portal,
+    query: `${site} ${tpl}`
+  }))
+);
 
 /**
  * Lightweight .env loader (avoids extra package dependency)

@@ -17,6 +17,8 @@ const crypto = require('crypto');
 const agent5 = require('./agents/url-verifier-agent');
 const { calculatePostingFreshness } = require('./utils/date-parser');
 const { isAllowedLocation, summarizeCities } = require('./utils/location-filter');
+const { evaluateRoleFit } = require('./utils/role-filter');
+const { scoreJob, MIN_MATCH_SCORE } = require('./utils/matcher');
 const { writeJSONAtomic, syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR, HISTORY_SNAPSHOTS_DIR } = require('./utils/storage');
 
 const HISTORY_FILE = path.join(DATA_DIR, 'job_history.json');
@@ -296,28 +298,44 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
     }
   }
 
-  // Filter existing history jobs strictly through isAllowedLocation()
+  // Filter existing history jobs strictly through isAllowedLocation(), evaluateRoleFit(), and score >= 75%
   const retainedHistoryJobs = [];
   for (const existingJob of history.jobs) {
-    if (!isAllowedLocation(existingJob.location || '')) {
+    const locOk = isAllowedLocation(existingJob.location || '');
+    const roleCheck = evaluateRoleFit(existingJob);
+    const reScored = (locOk && roleCheck.isRelevant) ? scoreJob(existingJob) : null;
+    const isScoreOk = reScored && reScored.eligible && reScored.matchScore >= MIN_MATCH_SCORE;
+
+    if (!locOk || !roleCheck.isRelevant || !isScoreOk) {
       const rejUrl = existingJob.verifiedUrl || existingJob.direct_job_post_url || existingJob.applyUrl || '';
       const normUrl = normalizeUrl(rejUrl);
       const alreadyLogged = history.rejected_audit_log.some(r => normalizeUrl(r.originalUrl) === normUrl && normUrl !== '');
+      const status = !locOk ? 'LOCATION_MISMATCH' : 'IRRELEVANT_STACK';
+      const reason = !locOk
+        ? `LOCATION_MISMATCH: "${existingJob.location || 'Unspecified'}" is outside Coimbatore, Chennai, or Bengaluru.`
+        : (roleCheck.reason || reScored?.rejectReason || `IRRELEVANT_STACK: Score below ${MIN_MATCH_SCORE}% threshold.`);
+
       if (!alreadyLogged) {
         history.rejected_audit_log.unshift({
-          id: existingJob.id || existingJob.job_id || `rej-loc-${Date.now()}`,
+          id: existingJob.id || existingJob.job_id || `rej-${Date.now()}`,
           title: existingJob.title || existingJob.job_title || 'Unknown Role',
           company: existingJob.company || existingJob.company_name || 'Unknown Company',
           location: existingJob.location || 'Unspecified',
           portal: existingJob.portal || existingJob.source || 'General',
           originalUrl: rejUrl,
-          status: 'LOCATION_MISMATCH',
-          rejectReason: `LOCATION_MISMATCH: "${existingJob.location || 'Unspecified'}" is outside Coimbatore, Chennai, or Bengaluru.`,
+          status,
+          rejectReason: reason,
           checkedAt: new Date().toISOString()
         });
       }
       continue;
     }
+
+    // Keep re-evaluated score updated
+    existingJob.match_score = reScored.matchScore;
+    existingJob.matchScore = reScored.matchScore;
+    existingJob.matchTier = reScored.matchTier;
+    existingJob.matchedSkills = reScored.matchedSkills;
     retainedHistoryJobs.push(existingJob);
   }
   history.jobs = retainedHistoryJobs;
@@ -329,7 +347,7 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
 
   history.total_jobs_tracked = history.jobs.length;
 
-  // Filter strictly for eligible jobs: <= 30 days, allowed city, & verified or indexed single-vacancy URL
+  // Filter strictly for eligible jobs: <= 30 days, allowed city, >= 75% relevant stack, verified direct/indexed URL
   const eligibleJobs = history.jobs.filter(j => {
     const isValidStatus = j.url_verification_status === 'VERIFIED_DIRECT_URL' || 
                           j.url_verification_status === 'VERIFIED_REDIRECT' ||
@@ -337,9 +355,11 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
     const norm = agent5.normalizeUrl(j.verifiedUrl || j.direct_job_post_url || j.applyUrl || '');
     const isDirectPattern = norm.isValidSyntax && agent5.validateDirectVacancyPattern(norm, j.portal || j.source).isDirect;
     const isTargetCity = isAllowedLocation(j.location || '');
+    const isStackValid = evaluateRoleFit(j).isRelevant;
+    const hasMinScore = (j.match_score || j.matchScore || 0) >= MIN_MATCH_SCORE;
     const isFresh = j.is_within_30_days === true;
     const isNotRejected = !j.rejectReason;
-    return isValidStatus && isDirectPattern && isTargetCity && isFresh && isNotRejected;
+    return isValidStatus && isDirectPattern && isTargetCity && isStackValid && hasMinScore && isFresh && isNotRejected;
   });
 
   // Sort eligible jobs by relevance: matchScore desc, then fresher posting age

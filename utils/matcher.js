@@ -8,6 +8,9 @@
  */
 
 const { isAllowedLocation, classifyTargetCity } = require('./location-filter');
+const { evaluateRoleFit } = require('./role-filter');
+
+const MIN_MATCH_SCORE = 75;
 
 const CANDIDATE = {
   name: "Nishanth R",
@@ -76,11 +79,12 @@ function scoreJob(job) {
   const rawLocation = job.location || '';
   const targetCity = classifyTargetCity(rawLocation);
 
-  // Hard Mandatory Binary Gate: Reject anything outside Coimbatore, Chennai, or Bengaluru
+  // 1. Hard Mandatory Binary Gate: Reject anything outside Coimbatore, Chennai, or Bengaluru
   if (!isAllowedLocation(rawLocation) || !targetCity) {
     return {
       eligible: false,
       locationRejected: true,
+      stackRejected: false,
       score: 0,
       matchScore: 0,
       match_score: 0,
@@ -90,6 +94,28 @@ function scoreJob(job) {
       matchedResume: null,
       portfolioUrl: null,
       fitReason: `LOCATION_MISMATCH: "${rawLocation}" is outside Coimbatore, Chennai, or Bengaluru.`,
+      rejectReason: `LOCATION_MISMATCH: "${rawLocation}" is outside Coimbatore, Chennai, or Bengaluru.`,
+      coverNote: ''
+    };
+  }
+
+  // 2. Hard Core Stack & Exclusion Gate (IRRELEVANT_STACK)
+  const roleFit = evaluateRoleFit(job);
+  if (!roleFit.isRelevant || roleFit.coreMatches.length === 0) {
+    return {
+      eligible: false,
+      locationRejected: false,
+      stackRejected: true,
+      score: 0,
+      matchScore: 0,
+      match_score: 0,
+      matchTier: 'Disqualified (Irrelevant Stack)',
+      matchedSkills: [],
+      unmatchedSkills: [],
+      matchedResume: null,
+      portfolioUrl: null,
+      fitReason: roleFit.reason || 'IRRELEVANT_STACK: S_core is 0 (requires PHP, Laravel, CodeIgniter, or MySQL).',
+      rejectReason: roleFit.reason || 'IRRELEVANT_STACK: S_core is 0.',
       coverNote: ''
     };
   }
@@ -100,20 +126,21 @@ function scoreJob(job) {
   const jobSkills = Array.isArray(job.skills) ? job.skills : [];
 
   let score = 0;
+  let corePoints = 0;
   const matchedSkills = [];
   const unmatchedSkills = [];
 
-  // 1. Core Framework Overlap (up to 50 pts)
+  // Core Framework Overlap (up to 50 pts; S_core tracks PHP, Laravel, CodeIgniter, MySQL)
   const skillKeywords = [
-    { key: 'Laravel', weight: 15, match: /laravel(\s*10)?/i },
-    { key: 'PHP', weight: 15, match: /php(\s*8)?/i },
-    { key: 'CodeIgniter', weight: 12, match: /codeigniter(\s*[34])?/i },
-    { key: 'MySQL', weight: 10, match: /mysql|database|sql/i },
-    { key: 'REST API', weight: 8, match: /rest(\s*ful)?\s*api|api\s*dev/i },
-    { key: 'Payment Gateway', weight: 8, match: /payment\s*gateway|stripe|razorpay/i },
-    { key: 'ERP', weight: 8, match: /erp|enterprise\s*resource/i },
-    { key: 'CRM', weight: 6, match: /crm|customer\s*relationship/i },
-    { key: 'React.js', weight: 8, match: /react(\.js)?/i }
+    { key: 'PHP', weight: 15, isCore: true, match: /\bphp(?:\s*8)?\b/i },
+    { key: 'Laravel', weight: 15, isCore: true, match: /\blaravel(?:\s*\d+)?\b/i },
+    { key: 'CodeIgniter', weight: 15, isCore: true, match: /\bcode\s?igniter(?:\s*[34])?\b/i },
+    { key: 'MySQL', weight: 12, isCore: true, match: /\bmysql\b/i },
+    { key: 'REST API', weight: 10, isCore: false, match: /\brest(?:ful)?\s*api|restful\b/i },
+    { key: 'Payment Gateway', weight: 8, isCore: false, match: /payment\s*gateway|stripe|razorpay/i },
+    { key: 'ERP', weight: 8, isCore: false, match: /\berp\b|enterprise\s*resource/i },
+    { key: 'CRM', weight: 6, isCore: false, match: /\bcrm\b|customer\s*relationship/i },
+    { key: 'React.js', weight: 10, isCore: false, match: /\breact(?:\.js|js)?\b/i }
   ];
 
   let skillPoints = 0;
@@ -122,19 +149,39 @@ function scoreJob(job) {
   for (const item of skillKeywords) {
     if (item.match.test(fullText)) {
       skillPoints += item.weight;
+      if (item.isCore) corePoints += item.weight;
       matchedSkills.push(item.key);
     } else {
       unmatchedSkills.push(item.key);
     }
   }
 
+  // Mandatory S_core > 0 guard: cap total relevance score at 0% and disqualify
+  if (corePoints === 0) {
+    return {
+      eligible: false,
+      locationRejected: false,
+      stackRejected: true,
+      score: 0,
+      matchScore: 0,
+      match_score: 0,
+      matchTier: 'Disqualified (S_core = 0)',
+      matchedSkills: [],
+      unmatchedSkills,
+      matchedResume: null,
+      portfolioUrl: null,
+      fitReason: 'IRRELEVANT_STACK: S_core (PHP, Laravel, CodeIgniter, MySQL) is 0.',
+      rejectReason: 'IRRELEVANT_STACK: S_core is 0.',
+      coverNote: ''
+    };
+  }
+
   // Scale skill score to max 50
   score += Math.min(50, skillPoints);
 
-  // 2. Experience Fit (up to 30 pts)
-  // Nishanth has 5 years experience, target: 4–6 years fit
+  // Experience Fit (up to 30 pts)
   if (/4\s*[-–to]\s*6\s*y/i.test(exp) || /5\s*y/i.test(exp) || /4\s*[-–to]\s*6/i.test(fullText)) {
-    score += 30; // Exact sweet spot
+    score += 30;
   } else if (/3\s*[-–to]\s*[56]\s*y/i.test(exp) || /5\s*\+\s*y/i.test(exp) || /4\s*[-–to]\s*7\s*y/i.test(exp)) {
     score += 26;
   } else if (/senior|lead/i.test(title)) {
@@ -143,15 +190,34 @@ function scoreJob(job) {
     score += 20;
   }
 
-  // 3. Location Fit (up to 20 pts — strictly Coimbatore, Chennai, or Bengaluru verified)
+  // Location Fit (up to 20 pts — strictly Coimbatore, Chennai, or Bengaluru verified)
   if (targetCity === 'Coimbatore') {
     score += 20;
   } else if (targetCity === 'Chennai' || targetCity === 'Bengaluru') {
     score += 19;
   }
 
-  // Clamp score between 65 and 99 for qualified roles
-  score = Math.min(99, Math.max(65, score));
+  score = Math.min(99, score);
+
+  // Enforce strict minimum threshold (>= 75%)
+  if (score < MIN_MATCH_SCORE) {
+    return {
+      eligible: false,
+      locationRejected: false,
+      stackRejected: true,
+      score,
+      matchScore: score,
+      match_score: score,
+      matchTier: `Below Threshold (${score}% < ${MIN_MATCH_SCORE}%)`,
+      matchedSkills,
+      unmatchedSkills: unmatchedSkills.slice(0, 3),
+      matchedResume: null,
+      portfolioUrl: null,
+      fitReason: `LOW_MATCH_SCORE: Scored ${score}% (minimum ${MIN_MATCH_SCORE}% required).`,
+      rejectReason: `LOW_MATCH_SCORE: Scored ${score}% (< ${MIN_MATCH_SCORE}% threshold).`,
+      coverNote: ''
+    };
+  }
 
   // Determine Match Tier
   let matchTier = "Good Match";
@@ -187,6 +253,7 @@ function scoreJob(job) {
 module.exports = {
   CANDIDATE,
   RESUME_MAP,
+  MIN_MATCH_SCORE,
   resolveResumeMapping,
   scoreJob
 };
