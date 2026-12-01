@@ -86,7 +86,6 @@ function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]
   const directUrl = j.verifiedUrl || j.job_detail_url || j.direct_job_post_url || j.applyUrl || '#';
   const appUrl = j.official_application_url || directUrl;
   const matchScore = j.match_score || j.matchScore || 90;
-  const fallbackSearchUrl = j.fallbackSearchUrl || agent5.generateFallbackSearchUrl(portal, title, company);
 
   return {
     job_id: jobId,
@@ -113,7 +112,6 @@ function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]
     application_url: appUrl,
     official_application_url: appUrl,
     applyUrl: appUrl,
-    fallbackSearchUrl: fallbackSearchUrl,
     recruiterPostUrl: j.recruiterPostUrl || '',
     url_verification_status: j.url_verification_status || 'VERIFIED_DIRECT_URL',
     is_individual_job_page: j.is_individual_job_page !== false,
@@ -228,7 +226,7 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
     const freshness = calculatePostingFreshness(rawPostDate || 'Today', scanDate);
 
     const verifiedUrl = rawJob.verifiedUrl || rawJob.direct_job_post_url || rawJob.applyUrl;
-    const fallbackSearchUrl = rawJob.fallbackSearchUrl || agent5.generateFallbackSearchUrl(rawJob.portal || rawJob.source, rawJob.title, rawJob.company);
+    if (!verifiedUrl) continue;
 
     // Check duplicate
     const incomingKeys = getJobDeduplicationKeys(rawJob);
@@ -259,7 +257,7 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
       existing.application_url = verifiedUrl || existing.application_url;
       existing.official_application_url = verifiedUrl || existing.official_application_url;
       existing.applyUrl = verifiedUrl || existing.applyUrl;
-      existing.fallbackSearchUrl = fallbackSearchUrl || existing.fallbackSearchUrl;
+      delete existing.fallbackSearchUrl;
       existing.url_verification_status = rawJob.url_verification_status || existing.url_verification_status || 'VERIFIED_DIRECT_URL';
       existing.is_individual_job_page = true;
       existing.verification_notes = rawJob.verification_notes || existing.verification_notes;
@@ -284,7 +282,6 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
         official_application_url: verifiedUrl,
         application_url: verifiedUrl,
         applyUrl: verifiedUrl,
-        fallbackSearchUrl: fallbackSearchUrl,
         url_verification_status: rawJob.url_verification_status || 'VERIFIED_DIRECT_URL',
         is_individual_job_page: true,
         is_job_active: rawJob.is_job_active || 'active',
@@ -300,14 +297,16 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
 
   history.total_jobs_tracked = history.jobs.length;
 
-  // Filter for eligible jobs: strictly posted within last 30 days & verified direct URL or allowed redirect
+  // Filter strictly for eligible jobs: <= 30 days & verified or indexed single-vacancy URL
   const eligibleJobs = history.jobs.filter(j => {
-    const isValidUrl = j.url_verification_status === 'VERIFIED_DIRECT_URL' || 
-                       j.url_verification_status === 'VERIFIED_REDIRECT' ||
-                       j.url_verification_status === 'ACCESS_BLOCKED';
+    const isValidStatus = j.url_verification_status === 'VERIFIED_DIRECT_URL' || 
+                          j.url_verification_status === 'VERIFIED_REDIRECT' ||
+                          j.url_verification_status === 'INDEXED_DIRECT_URL';
+    const norm = agent5.normalizeUrl(j.verifiedUrl || j.direct_job_post_url || j.applyUrl || '');
+    const isDirectPattern = norm.isValidSyntax && agent5.validateDirectVacancyPattern(norm, j.portal || j.source).isDirect;
     const isFresh = j.is_within_30_days === true;
     const isNotRejected = !j.rejectReason;
-    return isValidUrl && isFresh && isNotRejected;
+    return isValidStatus && isDirectPattern && isFresh && isNotRejected;
   });
 
   // Sort eligible jobs by relevance: matchScore desc, then fresher posting age

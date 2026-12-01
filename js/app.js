@@ -1,8 +1,8 @@
 // State
-let allJobs = []; // Current Top 50 eligible jobs (<= 30 days)
+let allJobs = []; // Current Top 20 eligible jobs (<= 30 days)
 let historicalJobs = []; // Permanent master history from job_history.json
 let currentFilter = 'all'; // Status filter: 'all', 'pending', 'applied', 'rejected'
-let activeDateFilter = 'top20'; // Freshness/History filter: 'top50', 'today', 'yesterday', 'last7days', 'last30days', 'history'
+let activeDateFilter = 'top20'; // Freshness/History filter: 'top20', 'today', 'yesterday', 'last7days', 'last30days', 'history'
 let currentJob = null;
 let reviewModal = null;
 let settingsModal = null;
@@ -284,7 +284,7 @@ function renderDailyReportData() {
 
   const reasonsContainer = document.getElementById('skipReasonsBreakdown');
   if (skipped.length === 0) {
-    reasonsContainer.innerHTML = '<span class="text-muted">No skipped jobs recorded yet today. All 50 jobs are active and ready for review.</span>';
+    reasonsContainer.innerHTML = '<span class="text-muted">No skipped jobs recorded yet today. All 20 jobs are active and ready for review.</span>';
     return;
   }
 
@@ -329,7 +329,7 @@ function applyFiltersAndRender() {
   const yesterday = new Date(now.getTime() - 24 * 60 * 60 * 1000);
   const yesterdayStr = yesterday.toISOString().split('T')[0];
 
-  if (activeDateFilter === 'top50' || activeDateFilter === 'top20') {
+  if (activeDateFilter === 'top20' || activeDateFilter === 'top50') {
     // Current Top 20 eligible jobs (strictly <= 30 days old)
     basePool = allJobs;
   } else if (activeDateFilter === 'today') {
@@ -445,19 +445,19 @@ function renderTable(jobs) {
     const rankClass = job.rank <= 3 ? 'rank-top3' : 'rank-normal';
 
     const isVerifiedDirect = job.url_verification_status === 'VERIFIED_DIRECT_URL';
-    const isAccessBlocked = job.url_verification_status === 'ACCESS_BLOCKED';
+    const isIndexedDirect = job.url_verification_status === 'INDEXED_DIRECT_URL';
     const isRedirect = job.url_verification_status === 'VERIFIED_REDIRECT';
 
     let verificationBadgeHtml = '';
     if (isVerifiedDirect) {
       verificationBadgeHtml = `
-        <span class="badge bg-success-subtle text-success border border-success-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Direct URL (200 OK confirmed vacancy)">
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Direct URL (HTTP 200 OK confirmed vacancy)">
           <i class="bi bi-shield-check me-1"></i>Verified Direct
         </span>`;
-    } else if (isAccessBlocked) {
+    } else if (isIndexedDirect) {
       verificationBadgeHtml = `
-        <span class="badge bg-warning-subtle text-warning border border-warning-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Unverified (Portal Bot Block - Safe search fallback enabled)">
-          <i class="bi bi-shield-exclamation me-1"></i>Unverified (Portal Bot Block)
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Exact single-vacancy URL discovered via search index">
+          <i class="bi bi-patch-check me-1"></i>Indexed Direct
         </span>`;
     } else if (isRedirect) {
       verificationBadgeHtml = `
@@ -466,14 +466,12 @@ function renderTable(jobs) {
         </span>`;
     } else {
       verificationBadgeHtml = `
-        <span class="badge bg-secondary-subtle text-secondary border border-secondary-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Direct URL">
-          <i class="bi bi-shield-check me-1"></i>Verified Direct
+        <span class="badge bg-secondary-subtle text-secondary border border-secondary-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Direct Job Link">
+          <i class="bi bi-shield-check me-1"></i>Direct Link
         </span>`;
     }
 
-    const jobLinkUrl = (isAccessBlocked && job.fallbackSearchUrl) 
-      ? job.fallbackSearchUrl 
-      : (job.verifiedUrl || job.direct_job_post_url || job.job_detail_url || job.applyUrl);
+    const jobLinkUrl = job.verifiedUrl || job.direct_job_post_url || job.job_detail_url || job.applyUrl;
 
     return `
       <tr>
@@ -482,7 +480,7 @@ function renderTable(jobs) {
         </td>
         <td>
           <div class="fw-bold text-dark fs-6 d-flex align-items-center gap-2 flex-wrap">
-            <a href="${jobLinkUrl}" target="_blank" class="text-dark text-decoration-none hover-primary" title="${isAccessBlocked ? 'Open Safe Portal Search Fallback' : 'Agent 5: Open Verified Direct Vacancy'}">${escapeHtml(job.title || job.job_title)}</a>
+            <a href="${jobLinkUrl}" target="_blank" class="text-dark text-decoration-none hover-primary" title="Agent 5: Open Exact Single-Vacancy Page">${escapeHtml(job.title || job.job_title)}</a>
             ${verificationBadgeHtml}
             ${job.is_within_30_days === false ? `<span class="badge bg-danger-subtle text-danger border border-danger-subtle py-0 px-1" style="font-size:0.65rem;" title="Posting exceeds 30-day freshness rule (>30d old)"><i class="bi bi-exclamation-octagon me-1"></i>>30d Old (${escapeHtml(job.freshness_label || 'Archived')})</span>` : ''}
           </div>
@@ -533,7 +531,7 @@ function renderTable(jobs) {
                 <i class="bi bi-x-lg"></i>
               </button>
             ` : `
-              <a href="${jobLinkUrl}" target="_blank" class="btn btn-outline-success" title="${isAccessBlocked ? 'Search Exact Role on Portal' : 'Open Exact Job Post Page'}">
+              <a href="${jobLinkUrl}" target="_blank" class="btn btn-outline-success" title="Open Exact Job Post Page">
                 <i class="bi bi-box-arrow-up-right"></i>
               </a>
               <button class="btn btn-outline-secondary" onclick="resetJobStatus('${job.id}')" title="Reset back to Pending Review">
@@ -573,7 +571,11 @@ function openReviewById(id) {
   } else {
     companyWebsite.style.display = 'none';
   }
-  document.getElementById('modalCompanyDetails').innerText = job.companyDetails || `${job.company} is an active technology employer hiring for software development roles.`;
+  const companyDetailsEl = document.getElementById('modalCompanyDetails');
+  if (companyDetailsEl) {
+    companyDetailsEl.innerText = job.companyDetails || '';
+    companyDetailsEl.style.display = job.companyDetails ? 'block' : 'none';
+  }
 
   // Matched and Unmatched Skills Badges (Click to highlight in JD)
   renderSkillInspector(job);
@@ -601,11 +603,11 @@ function openReviewById(id) {
     if (status === 'VERIFIED_DIRECT_URL') {
       agent5Badge.className = 'badge bg-success';
       agent5Badge.innerHTML = '<i class="bi bi-shield-check me-1"></i>VERIFIED_DIRECT_URL';
-      if (agent5Title) agent5Title.innerText = 'Agent 5 Verified Direct Vacancy';
-    } else if (status === 'ACCESS_BLOCKED') {
-      agent5Badge.className = 'badge bg-warning text-dark';
-      agent5Badge.innerHTML = '<i class="bi bi-shield-exclamation me-1"></i>Unverified (Portal Bot Block)';
-      if (agent5Title) agent5Title.innerText = 'Unverified (Portal Bot Block - Safe Search Fallback)';
+      if (agent5Title) agent5Title.innerText = 'Agent 5 Verified Direct Vacancy (HTTP 200 OK)';
+    } else if (status === 'INDEXED_DIRECT_URL') {
+      agent5Badge.className = 'badge bg-success';
+      agent5Badge.innerHTML = '<i class="bi bi-patch-check me-1"></i>INDEXED_DIRECT_URL';
+      if (agent5Title) agent5Title.innerText = 'Agent 5 Indexed Direct Single-Vacancy Link';
     } else if (status === 'VERIFIED_REDIRECT') {
       agent5Badge.className = 'badge bg-info text-dark';
       agent5Badge.innerHTML = '<i class="bi bi-box-arrow-up-right me-1"></i>VERIFIED_REDIRECT';
@@ -638,28 +640,15 @@ function openReviewById(id) {
     modalLastChk.innerText = job.last_checked_date || '2026-11-12';
   }
 
-  // Exact Direct Job Post URL & Fallback Search Logic
+  // Exact Direct Job Post URL
   const externalLink = document.getElementById('modalJobLink');
-  const fallbackUrl = job.fallbackSearchUrl;
-  const verifiedUrl = (job.url_verification_status === 'VERIFIED_DIRECT_URL' || job.url_verification_status === 'VERIFIED_REDIRECT')
-    ? (job.verifiedUrl || job.direct_job_post_url || job.applyUrl)
-    : null;
+  const verifiedUrl = job.verifiedUrl || job.direct_job_post_url || job.applyUrl;
 
   if (externalLink) {
-    if (job.url_verification_status === 'VERIFIED_DIRECT_URL') {
-      externalLink.href = verifiedUrl || job.applyUrl;
+    if (verifiedUrl && verifiedUrl !== '#') {
+      externalLink.href = verifiedUrl;
       externalLink.className = 'btn btn-outline-success';
       externalLink.innerHTML = '<i class="bi bi-patch-check me-1"></i>Open Verified Job Post';
-      externalLink.style.display = 'inline-flex';
-    } else if (job.url_verification_status === 'ACCESS_BLOCKED' && fallbackUrl) {
-      externalLink.href = fallbackUrl;
-      externalLink.className = 'btn btn-outline-warning text-dark';
-      externalLink.innerHTML = `<i class="bi bi-search me-1"></i>Search Exact Role on ${escapeHtml(job.source || 'Portal')}`;
-      externalLink.style.display = 'inline-flex';
-    } else if (verifiedUrl) {
-      externalLink.href = verifiedUrl;
-      externalLink.className = 'btn btn-outline-primary';
-      externalLink.innerHTML = '<i class="bi bi-link-45deg me-1"></i>Exact Job Post Page';
       externalLink.style.display = 'inline-flex';
     } else {
       externalLink.style.display = 'none';
@@ -670,12 +659,7 @@ function openReviewById(id) {
   const officialAppUrl = job.official_application_url || job.applyUrl;
   const applyUrlLink = document.getElementById('modalApplyUrlLink');
   if (applyUrlLink) {
-    if (job.url_verification_status === 'ACCESS_BLOCKED') {
-      applyUrlLink.style.display = 'none';
-    } else if (officialAppUrl && officialAppUrl !== '#' && officialAppUrl !== verifiedUrl) {
-      applyUrlLink.href = officialAppUrl;
-      applyUrlLink.style.display = 'inline-flex';
-    } else if (officialAppUrl && officialAppUrl !== '#') {
+    if (officialAppUrl && officialAppUrl !== '#' && officialAppUrl !== verifiedUrl) {
       applyUrlLink.href = officialAppUrl;
       applyUrlLink.style.display = 'inline-flex';
     } else {
@@ -703,9 +687,7 @@ function openReviewById(id) {
     applyBtn.innerHTML = `<i class="bi bi-box-arrow-up-right me-1"></i>Re-open on ${escapeHtml(job.source || 'Portal')}`;
     applyBtn.disabled = false;
     applyBtn.onclick = () => {
-      const targetUrl = (job.url_verification_status === 'ACCESS_BLOCKED' && job.fallbackSearchUrl)
-        ? job.fallbackSearchUrl
-        : (job.verifiedUrl || job.applyUrl);
+      const targetUrl = job.verifiedUrl || job.direct_job_post_url || job.applyUrl;
       window.open(targetUrl, '_blank');
     };
     if (modalResetBtn) modalResetBtn.style.display = 'inline-flex';
@@ -820,9 +802,7 @@ async function startPortalApply(id) {
   } catch (err) {}
 
   // 2. Open exact direct vacancy post / application page in new tab
-  const targetApplyUrl = (job.url_verification_status === 'ACCESS_BLOCKED' && job.fallbackSearchUrl)
-    ? job.fallbackSearchUrl
-    : (job.verifiedUrl || job.official_application_url || job.direct_job_post_url || job.applyUrl);
+  const targetApplyUrl = job.verifiedUrl || job.direct_job_post_url || job.official_application_url || job.applyUrl;
   if (targetApplyUrl && targetApplyUrl !== '#') {
     window.open(targetApplyUrl, '_blank');
   }
@@ -936,7 +916,7 @@ async function scanNewJobs() {
       }
     }
 
-    showToast('Refreshed Top 20 ranked jobs across all 8 Indian portals!');
+    showToast('Refreshed Top 20 ranked jobs across Naukri, LinkedIn, Instahyre, Cutshort & Foundit!');
     await loadJobs();
   } catch (err) {
     alert('Scan error: ' + err.message);

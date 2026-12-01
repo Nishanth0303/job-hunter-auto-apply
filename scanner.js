@@ -1,10 +1,10 @@
 /**
  * Autonomous Job Scan Engine with Overlap Lock & 3-Hour Scheduler
- * Integrated with Agent 5: Direct Vacancy URL & Redirect Verifier
+ * Integrated with URL-First Discovery (`agents/discovery-agent.js`) & Agent 5 (`agents/url-verifier-agent.js`)
  * 
  * Capabilities:
- * - Discovers live vacancies across all 8 Indian tech portals
- * - Passes all candidates through Agent 5 URL & Redirect Verifier
+ * - Discovers REAL single-vacancy URLs from search indexes + live open job APIs (zero synthetic templates)
+ * - Enforces Agent 5 verification (drops search pages, dead 404s, expired posts, and unindexed blocks)
  * - .scan.lock file guard with 30-minute auto-expiration
  * - Idempotent history tracking (never overwrites user status or notes)
  * - Atomic persistence to both data/ and public/data/
@@ -13,19 +13,14 @@
 const fs = require('fs');
 const path = require('path');
 const { discoverAndRankJobs } = require('./connectors/portal-connectors');
-const agent1 = require('./agent1-harvester');
-const agent5 = require('./agents/url-verifier-agent');
 const historyManager = require('./history-manager');
-const { syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR } = require('./utils/storage');
+const { DATA_DIR } = require('./utils/storage');
 
 const BASE_DIR = __dirname;
 const LOCK_FILE = path.join(BASE_DIR, '.scan.lock');
 const JOBS_FILE = path.join(DATA_DIR, 'jobs.json');
 const LOCK_TIMEOUT_MS = 30 * 60 * 1000; // 30 minutes expiration
 
-/**
- * Attempts to acquire the file lock
- */
 function acquireLock() {
   if (fs.existsSync(LOCK_FILE)) {
     try {
@@ -56,9 +51,6 @@ function acquireLock() {
   }
 }
 
-/**
- * Releases the file lock
- */
 function releaseLock() {
   try {
     if (fs.existsSync(LOCK_FILE)) {
@@ -70,9 +62,6 @@ function releaseLock() {
   }
 }
 
-/**
- * Checks if jobs.json is missing, empty, or older than 3 hours
- */
 function isScanNeeded() {
   if (!fs.existsSync(JOBS_FILE)) return true;
 
@@ -98,10 +87,6 @@ function isScanNeeded() {
   }
 }
 
-/**
- * Executes a full scan across all 8 portals, verifies direct URLs through Agent 5,
- * parses dates, filters <= 30 days, scores & ranks Top 20, and persists atomically.
- */
 async function runJobScan(force = false, options = {}) {
   if (!force && !acquireLock()) {
     return { success: false, reason: 'LOCKED', message: 'Scan already in progress' };
@@ -110,39 +95,23 @@ async function runJobScan(force = false, options = {}) {
   const startTime = Date.now();
   const scanDate = new Date().toISOString().split('T')[0];
   console.log(`\n========================================================================`);
-  console.log(`🚀 [SCAN START] Multi-Portal Job Discovery with Agent 5 Verification (${scanDate})`);
+  console.log(`🚀 [SCAN START] URL-First Job Discovery & Agent 5 Verification (${scanDate})`);
   console.log(`⏰ Timestamp: ${new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })} IST`);
   console.log(`========================================================================`);
 
   try {
-    // 1. Run multi-portal discovery across all 8 portals
-    const portalResult = await discoverAndRankJobs(new Date());
+    // 1. Discover real URLs, verify through Agent 5, filter <= 30d, and score
+    const discoveryResult = await discoverAndRankJobs(new Date(), options);
 
-    // 2. Also harvest curated local tech vacancies from Agent 1
-    const agent1Jobs = agent1.harvestFreshJobs(scanDate);
-
-    // 3. Combine candidate pool
-    const rawCandidates = [...portalResult.allEligible, ...agent1Jobs];
-    console.log(`[SCAN AGGREGATOR] Verifying ${rawCandidates.length} candidate URLs through Agent 5...`);
-
-    // 4. Verify candidate URLs through Agent 5 with controlled concurrency
-    const verification = await agent5.verifyJobsBatch(rawCandidates, {
-      concurrency: options.concurrency || 3,
-      delayMs: options.delayMs || 300,
-      skipLiveCheck: options.skipLiveCheck || false
-    });
-
-    console.log(`[SCAN AGGREGATOR] Agent 5 Approved: ${verification.verifiedJobs.length} | Rejected: ${verification.rejectedJobs.length}`);
-
-    // 5. Record and rank in history (idempotent, preserving applied/skipped statuses; logs rejected)
+    // 2. Record verified jobs & rejected audit trail atomically in history & jobs.json
     const scanSummary = historyManager.recordDailyScan(
-      verification.verifiedJobs,
+      discoveryResult.allEligible,
       scanDate,
-      verification.rejectedJobs
+      discoveryResult.rejectedJobs || []
     );
 
     const elapsedSec = Math.round((Date.now() - startTime) / 100) / 10;
-    console.log(`✅ [SCAN COMPLETE] Successfully updated Top ${scanSummary.top20Jobs.length} Ranked Jobs in ${elapsedSec}s!`);
+    console.log(`✅ [SCAN COMPLETE] Successfully updated Top ${scanSummary.top20Jobs.length} Real Verified Jobs in ${elapsedSec}s!`);
     console.log(`📊 Tracked in Master History: ${scanSummary.totalTracked} jobs`);
     console.log(`🛡️  Rejected URLs Logged to Audit: ${scanSummary.totalRejectedLogged || 0}`);
     console.log(`🆕 Newly Discovered: ${scanSummary.newlyAdded} | Existing Refreshed: ${scanSummary.updatedExisting}`);
@@ -167,7 +136,6 @@ async function runJobScan(force = false, options = {}) {
   }
 }
 
-// Standalone execution support: node scanner.js --run-now
 if (require.main === module) {
   runJobScan(process.argv.includes('--force'))
     .then(res => {

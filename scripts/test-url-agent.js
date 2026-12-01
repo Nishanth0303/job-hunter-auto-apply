@@ -91,6 +91,13 @@ function createMockServer(port = 48291) {
       return;
     }
 
+    // Route 6: Bot-blocked (HTTP 403) direct vacancy URL
+    if (urlPath.startsWith('/job-284910-senior-software-engineer-php-laravel')) {
+      res.writeHead(403, { 'Content-Type': 'text/html; charset=utf-8' });
+      res.end('<h1>403 Forbidden - Bot Verification Required</h1>');
+      return;
+    }
+
     // Default 404
     res.writeHead(404);
     res.end('Not Found');
@@ -176,6 +183,49 @@ async function runTestSuite() {
       options: { skipLiveCheck: false },
       expectedValid: true,
       expectedStatus: agent5.STATUS.VERIFIED_REDIRECT
+    },
+    {
+      id: 6,
+      name: 'Indexed Direct URL on 403 Bot-Blocked Portal (Must keep exact single-job URL)',
+      rawJob: {
+        title: 'Senior Software Engineer - PHP & Laravel',
+        company: 'IndexedTech',
+        portal: 'Instahyre',
+        url: `${baseUrl}/job-284910-senior-software-engineer-php-laravel`,
+        discoveredFromIndex: true,
+        indexProvider: 'Serper'
+      },
+      options: { skipLiveCheck: false },
+      expectedValid: true,
+      expectedStatus: agent5.STATUS.INDEXED_DIRECT_URL
+    },
+    {
+      id: 7,
+      name: 'Unindexed Direct URL on 403 Portal (Must Reject as ACCESS_BLOCKED)',
+      rawJob: {
+        title: 'Guessed Template Job',
+        company: 'TemplateCo',
+        portal: 'Instahyre',
+        url: `${baseUrl}/job-284910-senior-software-engineer-php-laravel`,
+        discoveredFromIndex: false
+      },
+      options: { skipLiveCheck: false },
+      expectedValid: false,
+      expectedStatus: agent5.STATUS.ACCESS_BLOCKED
+    },
+    {
+      id: 8,
+      name: 'Instahyre Generic /search-jobs URL (Must Hard-Drop as SEARCH_PAGE_ONLY)',
+      rawJob: {
+        title: 'PHP Developer',
+        company: 'Any',
+        portal: 'Instahyre',
+        url: 'https://www.instahyre.com/search-jobs',
+        discoveredFromIndex: true
+      },
+      options: { skipLiveCheck: false },
+      expectedValid: false,
+      expectedStatus: agent5.STATUS.SEARCH_PAGE_ONLY
     }
   ];
 

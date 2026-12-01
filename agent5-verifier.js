@@ -56,7 +56,6 @@ function verifyJobVacancySync(input) {
     direct_job_post_url: isIndividual ? cleanUrl : '',
     official_application_url: isIndividual ? cleanUrl : '',
     verifiedUrl: isIndividual ? cleanUrl : '',
-    fallbackSearchUrl: verifier.generateFallbackSearchUrl(portal, input.title || input.job_title || '', input.company || input.company_name || ''),
     url_verification_status: status,
     is_individual_job_page: isIndividual,
     is_job_active: isIndividual ? 'active' : 'unknown',
@@ -77,7 +76,6 @@ function processAndFilterJobs(jobsList) {
       direct_job_post_url: report.direct_job_post_url,
       official_application_url: report.official_application_url,
       applyUrl: report.direct_job_post_url || rawJob.applyUrl,
-      fallbackSearchUrl: report.fallbackSearchUrl,
       url_verification_status: report.url_verification_status,
       is_individual_job_page: report.is_individual_job_page,
       is_job_active: report.is_job_active,
@@ -112,6 +110,5 @@ module.exports = {
   processAndFilterJobs,
   analyzeUrlStructure,
   normalizeUrl: verifier.normalizeUrl,
-  validateDirectVacancyPattern: verifier.validateDirectVacancyPattern,
-  generateFallbackSearchUrl: verifier.generateFallbackSearchUrl
+  validateDirectVacancyPattern: verifier.validateDirectVacancyPattern
 };
