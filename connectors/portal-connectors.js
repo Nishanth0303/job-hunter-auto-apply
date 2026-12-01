@@ -17,6 +17,7 @@
 
 const https = require('https');
 const http = require('http');
+const crypto = require('crypto');
 const { parseRelativeDate, calculatePostingFreshness } = require('../utils/date-parser');
 const { scoreJob, resolveResumeMapping } = require('../utils/matcher');
 const agent5 = require('../agent5-verifier');
@@ -489,7 +490,13 @@ async function discoverAndRankJobs(referenceDate = new Date()) {
       experience: raw.experience
     });
 
-    const jobId = `job-${portal.toLowerCase()}-${Date.now().toString(36)}-${Math.random().toString(36).substring(2, 6)}`;
+    // Deterministic ID prevents noisy Git merge conflicts across automated scans
+    const stableHash = crypto
+      .createHash('sha1')
+      .update(`${portal}|${raw.company}|${raw.title}`.toLowerCase().trim())
+      .digest('hex')
+      .slice(0, 10);
+    const jobId = `job-${portal.toLowerCase().replace(/[^a-z0-9]/g, '')}-${stableHash}`;
 
     candidateJobs.push({
       id: jobId,

@@ -6,6 +6,10 @@ on:
     - cron: '0 */3 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub Actions tab
 
+concurrency:
+  group: auto-scan-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -31,31 +35,35 @@ jobs:
       - name: Run Multi-Portal Job Discovery & Ranking
         run: node scanner.js --run-now --force
 
-      - name: Sanitize Public Data (Protect Sensitive Information)
+      - name: Sanitize Public Data & Validate JSON
         run: |
           node -e "
             const fs = require('fs');
-            const file = 'public/data/jobs.json';
-            if (fs.existsSync(file)) {
-              let jobs = JSON.parse(fs.readFileSync(file, 'utf8'));
-              jobs = jobs.map(j => {
-                if (j.coverNote) {
-                  // Ensure personal direct phone and raw email are masked or sanitized if necessary
-                  j.coverNote = j.coverNote.replace(/\+91\s*\d{10}/g, '+91 [Protected]');
-                }
-                return j;
-              });
-              fs.writeFileSync(file, JSON.stringify(jobs, null, 2), 'utf8');
-              console.log('Sanitized public/data/jobs.json');
-            }
+            ['public/data/jobs.json', 'data/jobs.json'].forEach(file => {
+              if (fs.existsSync(file)) {
+                let jobs = JSON.parse(fs.readFileSync(file, 'utf8'));
+                jobs = jobs.map(j => {
+                  if (j.coverNote) {
+                    j.coverNote = j.coverNote.replace(/\+91\s*\d{10}/g, '+91 [Protected]');
+                  }
+                  return j;
+                });
+                fs.writeFileSync(file, JSON.stringify(jobs, null, 2), 'utf8');
+                console.log('Sanitized', file);
+              }
+            });
           "
+          npm run validate:json
 
       - name: Commit and Push Updated Jobs Data
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git add data/ public/data/
-          git diff --staged --quiet || git commit -m "chore(auto): 3-hour multi-portal job scan update [skip ci]"
-          git push origin main
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(auto): 3-hour multi-portal job scan update [skip ci]"
+            git pull --rebase -X ours origin main || true
+            git push origin main
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

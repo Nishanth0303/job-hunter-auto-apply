@@ -13,6 +13,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const agent5 = require('./agents/url-verifier-agent');
 const { calculatePostingFreshness } = require('./utils/date-parser');
 const { writeJSONAtomic, syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR, HISTORY_SNAPSHOTS_DIR } = require('./utils/storage');
@@ -76,7 +77,12 @@ function normalizeJobObject(j, scanDate = new Date().toISOString().split('T')[0]
   const title = j.job_title || j.title || 'PHP Developer';
   const company = j.company || j.company_name || 'Technology Company';
   const portal = j.portal || j.source || 'General';
-  const jobId = j.job_id || j.id || `job-${Date.now()}-${Math.floor(Math.random() * 1000)}`;
+  const stableHash = crypto
+    .createHash('sha1')
+    .update(`${portal}|${company}|${title}`.toLowerCase().trim())
+    .digest('hex')
+    .slice(0, 10);
+  const jobId = j.job_id || j.id || `job-${portal.toLowerCase().replace(/[^a-z0-9]/g, '')}-${stableHash}`;
   const directUrl = j.verifiedUrl || j.job_detail_url || j.direct_job_post_url || j.applyUrl || '#';
   const appUrl = j.official_application_url || directUrl;
   const matchScore = j.match_score || j.matchScore || 90;
@@ -235,11 +241,13 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
     }
 
     if (existingIndex >= 0) {
-      // PRESERVE FIRST DISCOVERED DATE & USER APPLICATION STATUS
+      // PRESERVE FIRST DISCOVERED DATE, STABLE POST TIMESTAMP & USER APPLICATION STATUS
       const existing = history.jobs[existingIndex];
       existing.last_checked_date = scanDate;
-      existing.posting_date = freshness.posting_date;
-      existing.postedDate = freshness.posting_date;
+      if (!existing.posting_date || existing.posting_age_days !== freshness.posting_age_days) {
+        existing.posting_date = freshness.posting_date;
+        existing.postedDate = freshness.posting_date;
+      }
       existing.posting_age_days = freshness.posting_age_days;
       existing.is_within_30_days = freshness.is_within_30_days;
       existing.freshness_label = freshness.freshness_label;

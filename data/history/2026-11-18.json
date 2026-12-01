@@ -275,7 +275,6 @@
     "rank": 5
   },
   {
-<<<<<<< HEAD
     "job_id": "job-in-21",
     "id": "job-in-21",
     "job_title": "PHP Laravel Developer (4–6 Years)",
@@ -331,8 +330,6 @@
     "rank": 6
   },
   {
-=======
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
     "job_id": "job-in-08",
     "id": "job-in-08",
     "job_title": "PHP / Laravel Developer (Fintech & Payment Gateway)",
@@ -385,11 +382,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 7
-=======
-    "rank": 6
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-09",
@@ -444,11 +437,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 8
-=======
-    "rank": 7
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-10",
@@ -503,11 +492,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 9
-=======
-    "rank": 8
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-12",
@@ -562,11 +547,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 10
-=======
-    "rank": 9
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-14",
@@ -621,11 +602,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 11
-=======
-    "rank": 10
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-13",
@@ -680,11 +657,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 12
-=======
-    "rank": 11
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-15",
@@ -739,11 +712,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 13
-=======
-    "rank": 12
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-16",
@@ -798,11 +767,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 14
-=======
-    "rank": 13
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-17",
@@ -856,11 +821,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 15
-=======
-    "rank": 14
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-18",
@@ -914,11 +875,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 16
-=======
-    "rank": 15
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-fresh-20",
@@ -973,11 +930,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 17
-=======
-    "rank": 16
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-fresh-19",
@@ -1032,11 +985,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 18
-=======
-    "rank": 17
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-20",
@@ -1090,11 +1039,7 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 19
-=======
-    "rank": 18
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   },
   {
     "job_id": "job-in-19",
@@ -1148,10 +1093,6 @@
     "status": "pending",
     "appliedDate": null,
     "skipReason": null,
-<<<<<<< HEAD
     "rank": 20
-=======
-    "rank": 19
->>>>>>> b7c89ee14c674956110b3c96e22e786d23da700b
   }
 ]
