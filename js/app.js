@@ -533,7 +533,7 @@ function renderTable(jobs) {
                 <i class="bi bi-x-lg"></i>
               </button>
             ` : `
-              <a href="${job.verifiedUrl || job.applyUrl}" target="_blank" class="btn btn-outline-success" title="Open Exact Job Post Page">
+              <a href="${jobLinkUrl}" target="_blank" class="btn btn-outline-success" title="${isAccessBlocked ? 'Search Exact Role on Portal' : 'Open Exact Job Post Page'}">
                 <i class="bi bi-box-arrow-up-right"></i>
               </a>
               <button class="btn btn-outline-secondary" onclick="resetJobStatus('${job.id}')" title="Reset back to Pending Review">
@@ -670,7 +670,9 @@ function openReviewById(id) {
   const officialAppUrl = job.official_application_url || job.applyUrl;
   const applyUrlLink = document.getElementById('modalApplyUrlLink');
   if (applyUrlLink) {
-    if (officialAppUrl && officialAppUrl !== '#' && officialAppUrl !== directPostUrl) {
+    if (job.url_verification_status === 'ACCESS_BLOCKED') {
+      applyUrlLink.style.display = 'none';
+    } else if (officialAppUrl && officialAppUrl !== '#' && officialAppUrl !== verifiedUrl) {
       applyUrlLink.href = officialAppUrl;
       applyUrlLink.style.display = 'inline-flex';
     } else if (officialAppUrl && officialAppUrl !== '#') {
@@ -700,7 +702,12 @@ function openReviewById(id) {
     applyBtn.className = 'btn btn-outline-success';
     applyBtn.innerHTML = `<i class="bi bi-box-arrow-up-right me-1"></i>Re-open on ${escapeHtml(job.source || 'Portal')}`;
     applyBtn.disabled = false;
-    applyBtn.onclick = () => window.open(job.applyUrl, '_blank');
+    applyBtn.onclick = () => {
+      const targetUrl = (job.url_verification_status === 'ACCESS_BLOCKED' && job.fallbackSearchUrl)
+        ? job.fallbackSearchUrl
+        : (job.verifiedUrl || job.applyUrl);
+      window.open(targetUrl, '_blank');
+    };
     if (modalResetBtn) modalResetBtn.style.display = 'inline-flex';
   } else if (job.status === 'rejected') {
     applyBtn.className = 'btn btn-secondary';
