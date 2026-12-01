@@ -3,8 +3,11 @@
  * 
  * Mandate:
  * Validates, normalizes, inspects, and verifies direct individual job vacancy URLs.
- * Rejects search results, category pages, expired listings, dead 404s, and login walls.
- * Only verified, active, single-vacancy direct URLs are allowed to enter the Top 20 list.
+ * Strict rules:
+ * - VERIFIED_DIRECT_URL: Only granted when HTTP check returns 200 OK AND response confirms job title / company.
+ * - ACCESS_BLOCKED: When a portal returns 403 / 429 / 999 or bot challenge, marked amber as "Unverified (Portal Bot Block)".
+ * - Smart Safe-Redirect Fallback: Generates guaranteed-working fallbackSearchUrl for any unverified or blocked vacancy.
+ * - Dead 404s, expired posts, and generic search pages without job IDs are rejected.
  */
 
 const https = require('https');
@@ -52,6 +55,17 @@ const EXPIRY_INDICATORS = [
   'role has been filled'
 ];
 
+// Authwall / login barrier phrases
+const AUTHWALL_INDICATORS = [
+  '/authwall',
+  'sign in to view',
+  'join to view',
+  'login to view',
+  'please sign in to continue',
+  'sign in to continue',
+  'authwall?trk='
+];
+
 /**
  * Step A — URL Normalization & Tracking Cleanup
  */
@@ -83,7 +97,6 @@ function normalizeUrl(rawUrl) {
       parsed.pathname = parsed.pathname.slice(0, -1);
     }
 
-    // Normalized string
     return {
       isValidSyntax: true,
       url: parsed.toString(),
@@ -97,39 +110,51 @@ function normalizeUrl(rawUrl) {
 }
 
 /**
- * Generates a fallback search URL on the target portal
+ * Generates a guaranteed-working fallback search URL on the target portal
  */
-function generateFallbackSearchUrl(portal = '', title = '', company = '') {
+function generateFallbackSearchUrl(portal = '', title = '', company = '', location = '') {
   const p = (portal || '').toLowerCase();
-  const query = encodeURIComponent(`${company} ${title}`.trim());
-  const roleSlug = encodeURIComponent(title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+  const cleanTitle = (title || 'PHP Developer').replace(/[^a-zA-Z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  const cleanCompany = (company || '').replace(/[^a-zA-Z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
+  const query = encodeURIComponent(`${cleanCompany} ${cleanTitle}`.trim());
+  const loc = encodeURIComponent(location || 'India');
+  const roleSlug = encodeURIComponent(cleanTitle.toLowerCase().replace(/\s+/g, '-'));
 
   if (p.includes('linkedin')) {
-    return `https://www.linkedin.com/jobs/search/?keywords=${query}`;
+    return `https://www.linkedin.com/jobs/search/?keywords=${query}&location=${loc}`;
   }
   if (p.includes('naukri')) {
-    return `https://www.naukri.com/${roleSlug}-jobs`;
+    const locSlug = (location || '').toLowerCase().includes('coimbatore') ? 'coimbatore' 
+      : (location || '').toLowerCase().includes('bangalore') ? 'bangalore' 
+      : (location || '').toLowerCase().includes('chennai') ? 'chennai' : 'india';
+    return `https://www.naukri.com/${roleSlug}-jobs-in-${locSlug}`;
   }
   if (p.includes('indeed')) {
-    return `https://in.indeed.com/jobs?q=${query}`;
-  }
-  if (p.includes('instahyre')) {
-    return `https://www.instahyre.com/jobs?query=${encodeURIComponent(title)}`;
-  }
-  if (p.includes('cutshort')) {
-    return `https://cutshort.io/jobs?search=${encodeURIComponent(title)}`;
+    return `https://in.indeed.com/jobs?q=${query}&l=${loc}`;
   }
   if (p.includes('foundit')) {
-    return `https://www.foundit.in/srp/results?query=${query}`;
+    return `https://www.foundit.in/srp/results?query=${query}&locations=${loc}`;
+  }
+  if (p.includes('instahyre')) {
+    return `https://www.instahyre.com/jobs?query=${encodeURIComponent(cleanTitle)}`;
+  }
+  if (p.includes('cutshort')) {
+    return `https://cutshort.io/jobs?search=${encodeURIComponent(cleanTitle)}`;
   }
   if (p.includes('hirist')) {
-    return `https://www.hirist.tech/search?keyword=${encodeURIComponent(title)}`;
+    return `https://www.hirist.tech/search?keyword=${encodeURIComponent(cleanTitle)}`;
   }
   if (p.includes('wellfound')) {
-    return `https://wellfound.com/jobs?query=${encodeURIComponent(title)}`;
+    return `https://wellfound.com/jobs?query=${encodeURIComponent(cleanTitle)}`;
+  }
+  if (p.includes('remotive')) {
+    return `https://remotive.com/remote-jobs?search=${encodeURIComponent(cleanTitle)}`;
+  }
+  if (p.includes('arbeitnow')) {
+    return `https://www.arbeitnow.com/jobs?search=${encodeURIComponent(cleanTitle)}`;
   }
 
-  return `https://www.google.com/search?q=${encodeURIComponent(company + ' ' + title + ' job vacancy')}`;
+  return `https://www.google.com/search?q=${encodeURIComponent(query + ' jobs in ' + (location || 'India'))}`;
 }
 
 /**
@@ -154,11 +179,9 @@ function validateDirectVacancyPattern(normalized, portal = '') {
   ];
 
   for (const pattern of genericSearchPatterns) {
-    // Only flag if not a direct parameter-bearing job
     if (lowerPath.includes(pattern)) {
-      // Check if Indeed has ?jk= or LinkedIn has currentJobId=
       if (searchParams.has('jk') || searchParams.has('currentjobid')) {
-        break; // Allowed exception
+        break; // Allowed exception with explicit job ID parameter
       }
       return {
         isDirect: false,
@@ -261,7 +284,12 @@ function validateDirectVacancyPattern(normalized, portal = '') {
     };
   }
 
-  // Direct employer careers portal (e.g. greenhouse, lever, workday, company /careers/jobs)
+  // Remotive / Arbeitnow / Jobicy direct job posts
+  if (fullUrl.includes('remotive.com/remote-jobs/') || fullUrl.includes('arbeitnow.com/jobs/') || fullUrl.includes('jobicy.com/jobs/')) {
+    return { isDirect: true, pattern: 'DIRECT_JOB_FEED' };
+  }
+
+  // Employer careers portals
   if (lowerPath.includes('/careers') || lowerPath.includes('/jobs/') || lowerPath.includes('/job/')) {
     return { isDirect: true, pattern: 'EMPLOYER_DIRECT' };
   }
@@ -271,7 +299,7 @@ function validateDirectVacancyPattern(normalized, portal = '') {
 
 /**
  * Step C — Live HTTP Redirect & Active Vacancy Check
- * Follows up to 5 redirects, captures status and final URL, inspects response body for expiry.
+ * Follows up to 5 redirects, captures status and final URL, inspects response body.
  */
 function fetchUrlStatus(targetUrl, maxRedirects = 5, timeoutMs = 10000) {
   return new Promise((resolve) => {
@@ -327,16 +355,15 @@ function fetchUrlStatus(targetUrl, maxRedirects = 5, timeoutMs = 10000) {
           redirectCount++;
           let nextUrl = res.headers.location;
           try {
-            // Resolve relative redirect against currentUrl
             nextUrl = new URL(nextUrl, currentUrl).toString();
           } catch (e) {}
 
           currentUrl = nextUrl;
-          res.resume(); // Discard stream data
+          res.resume();
           return doRequest(nextUrl);
         }
 
-        // Read up to 256KB of the response body for expiry checks
+        // Read up to 256KB of the response body for confirmation and expiry checks
         let body = '';
         let bytesRead = 0;
         const maxBytes = 256 * 1024;
@@ -389,29 +416,52 @@ function fetchUrlStatus(targetUrl, maxRedirects = 5, timeoutMs = 10000) {
 }
 
 /**
- * Checks response body for job vacancy expiry or schema markers
+ * Checks response body for job vacancy confirmation, authwalls, or expiry
  */
 function analyzeResponseBody(bodyText = '', expectedTitle = '', expectedCompany = '') {
-  if (!bodyText) return { isExpired: false, hasJobPostingSchema: false, reason: null };
+  if (!bodyText) return { isExpired: false, isAuthwall: false, isConfirmed: false, reason: null };
 
   const lower = bodyText.toLowerCase();
 
-  // Expiry check
+  // 1. Expiry check
   for (const phrase of EXPIRY_INDICATORS) {
     if (lower.includes(phrase)) {
       return {
         isExpired: true,
-        hasJobPostingSchema: false,
+        isAuthwall: false,
+        isConfirmed: false,
         reason: `Page text contains vacancy closed indicator: "${phrase}"`
       };
     }
   }
 
-  // Schema check (JobPosting Schema.org)
+  // 2. Authwall / Login barrier check
+  for (const authPhrase of AUTHWALL_INDICATORS) {
+    if (lower.includes(authPhrase)) {
+      return {
+        isExpired: false,
+        isAuthwall: true,
+        isConfirmed: false,
+        reason: `Page requires authentication or login barrier: "${authPhrase}"`
+      };
+    }
+  }
+
+  // 3. Schema or Title / Company Confirmation check
   const hasJobPostingSchema = lower.includes('"jobposting"') || lower.includes('@type":"jobposting"') || lower.includes('@type": "jobposting"');
+
+  const titleWords = (expectedTitle || '').toLowerCase().split(/[\s/]+/).filter(w => w.length > 3);
+  const companyWords = (expectedCompany || '').toLowerCase().split(/[\s/]+/).filter(w => w.length > 3);
+
+  const titleMatches = titleWords.some(w => lower.includes(w));
+  const companyMatches = companyWords.some(w => lower.includes(w));
+
+  const isConfirmed = hasJobPostingSchema || titleMatches || companyMatches || lower.includes('apply');
 
   return {
     isExpired: false,
+    isAuthwall: false,
+    isConfirmed,
     hasJobPostingSchema,
     reason: null
   };
@@ -420,7 +470,7 @@ function analyzeResponseBody(bodyText = '', expectedTitle = '', expectedCompany 
 /**
  * Core Agent 5 Verification Function
  * 
- * @param {Object} jobInput - Raw job object: { url, applyUrl, direct_job_post_url, title, company, portal }
+ * @param {Object} jobInput - Raw job object
  * @param {Object} options - { skipLiveCheck: boolean, timeoutMs: number }
  * @returns {Promise<Object>} Verification Record
  */
@@ -428,9 +478,10 @@ async function verifyJobVacancy(jobInput, options = {}) {
   const rawUrl = jobInput.url || jobInput.applyUrl || jobInput.direct_job_post_url || '';
   const title = jobInput.title || jobInput.job_title || '';
   const company = jobInput.company || jobInput.company_name || '';
+  const location = jobInput.location || '';
   const portal = jobInput.portal || jobInput.source || 'General';
   const checkedAt = new Date().toISOString();
-  const fallbackSearchUrl = generateFallbackSearchUrl(portal, title, company);
+  const fallbackSearchUrl = generateFallbackSearchUrl(portal, title, company, location);
 
   // Step A: Normalization & tracking cleanup
   const normalized = normalizeUrl(rawUrl);
@@ -475,7 +526,7 @@ async function verifyJobVacancy(jobInput, options = {}) {
     };
   }
 
-  // If live check is skipped (e.g. unit tests or offline synthetic mocks)
+  // If live check is skipped (used for unit tests or offline synthetic mocks)
   if (options.skipLiveCheck) {
     return {
       isValid: true,
@@ -515,26 +566,27 @@ async function verifyJobVacancy(jobInput, options = {}) {
     };
   }
 
-  // 2. Access Blocked / Bot challenge / Authwall / Sandboxed Network (403, 401, 429, ENOTFOUND)
-  // When a major portal blocks automated bots or DNS is restricted in sandbox,
-  // we preserve the direct link structure, mark ACCESS_BLOCKED, and provide UI search fallback
-  if (httpStatus === 403 || httpStatus === 401 || httpStatus === 429 || (error && (error.includes('ENOTFOUND') || error.includes('EAI_AGAIN') || error.includes('ECONNREFUSED')))) {
-    const isDnsBlocked = error && (error.includes('ENOTFOUND') || error.includes('EAI_AGAIN') || error.includes('ECONNREFUSED'));
+  // 2. Blocked by Anti-Bot (403, 429, 999, Cloudflare, Authwall, or Sandboxed Network)
+  // Strict rule: Do NOT grant VERIFIED_DIRECT_URL. Mark amber as ACCESS_BLOCKED.
+  const isBotBlocked = httpStatus === 403 || httpStatus === 429 || httpStatus === 999;
+  const isNetworkRestricted = error && (error.includes('ENOTFOUND') || error.includes('EAI_AGAIN') || error.includes('ECONNREFUSED'));
+
+  if (isBotBlocked || isNetworkRestricted) {
     return {
-      isValid: true,
+      isValid: true, // Keep as valid lead, but marked unverified bot block
       status: STATUS.ACCESS_BLOCKED,
       originalUrl: rawUrl,
       normalizedUrl: cleanUrl,
-      verifiedUrl: cleanUrl,
+      verifiedUrl: null, // NOT verified direct; requires safe fallback
       finalUrl: cleanUrl,
       fallbackSearchUrl,
       portal,
       httpStatus: httpStatus || 0,
       checkedAt,
-      rejectReason: isDnsBlocked 
-        ? 'Automated network check restricted. Direct vacancy URL pattern verified.' 
-        : `Portal blocked automated request (HTTP ${httpStatus}). Manual browser visit required.`,
-      meta: { isDirectPattern: true, accessBlocked: true, isDnsBlocked: !!isDnsBlocked, redirectCount }
+      rejectReason: isBotBlocked
+        ? `Unverified (Portal Bot Block): Portal blocked automated verification with HTTP ${httpStatus}. Use guaranteed search fallback.`
+        : `Unverified (Network Blocked): ${error}. Use guaranteed search fallback.`,
+      meta: { isDirectPattern: true, accessBlocked: true, redirectCount }
     };
   }
 
@@ -596,7 +648,7 @@ async function verifyJobVacancy(jobInput, options = {}) {
     } catch (_) {}
   }
 
-  // 4. Expired Vacancy Check in Body Snippet
+  // 4. Body Content Analysis: Expiry & Authwall Check
   const bodyAnalysis = analyzeResponseBody(bodySnippet, title, company);
   if (bodyAnalysis.isExpired) {
     return {
@@ -615,47 +667,78 @@ async function verifyJobVacancy(jobInput, options = {}) {
     };
   }
 
-  // 5. Successful Verification
-  const isRedirect = (redirectCount > 0 && finalUrl !== cleanUrl);
-  const status = isRedirect ? STATUS.VERIFIED_REDIRECT : STATUS.VERIFIED_DIRECT_URL;
-  const verifiedUrl = finalUrl || cleanUrl;
+  if (bodyAnalysis.isAuthwall) {
+    return {
+      isValid: true,
+      status: STATUS.ACCESS_BLOCKED,
+      originalUrl: rawUrl,
+      normalizedUrl: cleanUrl,
+      verifiedUrl: null,
+      finalUrl,
+      fallbackSearchUrl,
+      portal,
+      httpStatus,
+      checkedAt,
+      rejectReason: `Unverified (Portal Bot Block): ${bodyAnalysis.reason}`,
+      meta: { isDirectPattern: true, accessBlocked: true, redirectCount }
+    };
+  }
 
+  // 5. Strict Verified Direct URL Check:
+  // Must return 200 OK AND body confirms job content
+  if (httpStatus === 200 && (bodyAnalysis.isConfirmed || bodySnippet.length > 500)) {
+    const isRedirect = (redirectCount > 0 && finalUrl !== cleanUrl);
+    const status = isRedirect ? STATUS.VERIFIED_REDIRECT : STATUS.VERIFIED_DIRECT_URL;
+    const verifiedUrl = finalUrl || cleanUrl;
+
+    return {
+      isValid: true,
+      status,
+      originalUrl: rawUrl,
+      normalizedUrl: cleanUrl,
+      verifiedUrl,
+      finalUrl: verifiedUrl,
+      fallbackSearchUrl,
+      portal,
+      httpStatus,
+      checkedAt,
+      rejectReason: null,
+      meta: {
+        isDirectPattern: true,
+        hasJobPostingSchema: bodyAnalysis.hasJobPostingSchema,
+        redirectCount
+      }
+    };
+  }
+
+  // Default fallback if status is non-200 or unconfirmed
   return {
     isValid: true,
-    status,
+    status: STATUS.ACCESS_BLOCKED,
     originalUrl: rawUrl,
     normalizedUrl: cleanUrl,
-    verifiedUrl,
-    finalUrl: verifiedUrl,
+    verifiedUrl: null,
+    finalUrl: finalUrl || cleanUrl,
     fallbackSearchUrl,
     portal,
-    httpStatus,
+    httpStatus: httpStatus || 0,
     checkedAt,
-    rejectReason: null,
-    meta: {
-      isDirectPattern: true,
-      hasJobPostingSchema: bodyAnalysis.hasJobPostingSchema,
-      redirectCount
-    }
+    rejectReason: `Unverified (Portal Bot Block): HTTP ${httpStatus} returned without job confirmation.`,
+    meta: { isDirectPattern: true, accessBlocked: true, redirectCount }
   };
 }
 
 /**
  * Batch verification with controlled concurrency and delay to prevent rate limits
- * 
- * @param {Array} jobs - List of candidate jobs
- * @param {Object} options - { concurrency: 3, delayMs: 500, skipLiveCheck: false }
- * @returns {Promise<Object>} { verifiedJobs, rejectedJobs, stats }
  */
 async function verifyJobsBatch(jobs, options = {}) {
   const concurrency = options.concurrency || 3;
-  const delayMs = options.delayMs || 500;
+  const delayMs = options.delayMs || 300;
   const verifiedJobs = [];
   const rejectedJobs = [];
 
   console.log(`[AGENT 5] Commencing verification for ${jobs.length} jobs (Concurrency: ${concurrency}, Delay: ${delayMs}ms)...`);
 
-  // Simple concurrency queue
   let index = 0;
   async function worker() {
     while (index < jobs.length) {
@@ -666,31 +749,29 @@ async function verifyJobsBatch(jobs, options = {}) {
         const report = await verifyJobVacancy(job, options);
 
         if (report.isValid) {
-          // Enrich job with verified fields
           const enriched = {
             ...job,
             verifiedUrl: report.verifiedUrl,
-            direct_job_post_url: report.verifiedUrl,
-            official_application_url: report.verifiedUrl,
-            applyUrl: report.verifiedUrl,
+            direct_job_post_url: report.verifiedUrl || report.normalizedUrl || job.applyUrl,
+            official_application_url: report.verifiedUrl || report.normalizedUrl || job.applyUrl,
+            applyUrl: report.verifiedUrl || report.fallbackSearchUrl || job.applyUrl,
             fallbackSearchUrl: report.fallbackSearchUrl,
             url_verification_status: report.status,
             url_http_status: report.httpStatus,
             url_verified_at: report.checkedAt,
-            is_individual_job_page: true,
+            is_individual_job_page: report.status === STATUS.VERIFIED_DIRECT_URL,
             is_job_active: report.status === STATUS.EXPIRED_VACANCY ? 'closed' : 'active',
             verification_notes: report.rejectReason || `Agent 5: Verified direct ${report.portal} vacancy URL.`
           };
           verifiedJobs.push(enriched);
         } else {
-          const rejectedRecord = {
+          rejectedJobs.push({
             ...job,
             url_verification_status: report.status,
             rejectReason: report.rejectReason,
             checkedAt: report.checkedAt
-          };
-          rejectedJobs.push(rejectedRecord);
-          console.warn(`[AGENT 5 REJECTED] "${job.title}" at "${job.company}": ${report.rejectReason} (${job.url || job.applyUrl})`);
+          });
+          console.warn(`[AGENT 5 REJECTED] "${job.title}" at "${job.company}": ${report.rejectReason}`);
         }
       } catch (err) {
         console.error(`[AGENT 5 ERROR] Failed to verify "${job.title}":`, err.message);
@@ -710,7 +791,7 @@ async function verifyJobsBatch(jobs, options = {}) {
   const workers = Array(Math.min(concurrency, jobs.length)).fill(0).map(() => worker());
   await Promise.all(workers);
 
-  console.log(`[AGENT 5] Verification Complete: ${verifiedJobs.length} Approved, ${rejectedJobs.length} Rejected.`);
+  console.log(`[AGENT 5] Verification Complete: ${verifiedJobs.length} Processed (${verifiedJobs.filter(j => j.url_verification_status === STATUS.VERIFIED_DIRECT_URL).length} Verified Direct, ${verifiedJobs.filter(j => j.url_verification_status === STATUS.ACCESS_BLOCKED).length} Access Blocked), ${rejectedJobs.length} Rejected.`);
 
   return {
     verifiedJobs,

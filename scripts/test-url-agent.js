@@ -18,7 +18,7 @@ function createMockServer(port = 48291) {
     const urlPath = req.url;
 
     // Route 1: Valid direct job page with JobPosting schema
-    if (urlPath.startsWith('/jobs/view/4089123456')) {
+    if (urlPath.startsWith('/jobs/view/4414379439')) {
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
       res.end(`
         <!DOCTYPE html>
@@ -85,7 +85,7 @@ function createMockServer(port = 48291) {
     if (urlPath.startsWith('/r/track-gateway')) {
       // 302 Redirect to valid job view
       res.writeHead(302, {
-        'Location': `http://127.0.0.1:${port}/jobs/view/4089123456`
+        'Location': `http://127.0.0.1:${port}/jobs/view/4414379439`
       });
       res.end();
       return;

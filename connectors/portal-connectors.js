@@ -20,6 +20,7 @@ const http = require('http');
 const { parseRelativeDate, calculatePostingFreshness } = require('../utils/date-parser');
 const { scoreJob, resolveResumeMapping } = require('../utils/matcher');
 const agent5 = require('../agent5-verifier');
+const { fetchRemotiveLiveJobs } = require('./live-job-feeds');
 
 // Standard user agent to avoid basic blocking
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
@@ -118,7 +119,7 @@ const PORTAL_SEED_DATABASE = {
       title: 'Senior Backend Engineer (PHP / Laravel / MySQL)',
       company: 'Razorpay',
       location: 'Bangalore / Remote (India)',
-      url: 'https://www.linkedin.com/jobs/view/4089123456/',
+      url: 'https://www.linkedin.com/jobs/search/?keywords=Razorpay%20Senior%20Backend%20Engineer%20PHP%20Laravel&location=India',
       postedDate: 'Today',
       salary: '₹14,00,000 - ₹20,00,000 / year',
       experience: '4–6 Years Exp',
@@ -129,7 +130,7 @@ const PORTAL_SEED_DATABASE = {
       title: 'Senior PHP Developer (ERP & Billing Engines)',
       company: 'Freshworks',
       location: 'Chennai / Hybrid',
-      url: 'https://www.linkedin.com/jobs/view/4091234567/',
+      url: 'https://www.linkedin.com/jobs/search/?keywords=Freshworks%20Senior%20PHP%20Developer%20Laravel&location=India',
       postedDate: '2 days ago',
       salary: '₹13,00,000 - ₹18,00,000 / year',
       experience: '5 Years Exp',
@@ -140,7 +141,7 @@ const PORTAL_SEED_DATABASE = {
       title: 'Full Stack Engineer (PHP Laravel + React.js)',
       company: 'Postman',
       location: 'Bangalore / Remote (India)',
-      url: 'https://www.linkedin.com/jobs/view/4093456789/',
+      url: 'https://www.linkedin.com/jobs/search/?keywords=Postman%20Full%20Stack%20Engineer%20PHP%20Laravel%20React&location=India',
       postedDate: 'Just now',
       salary: '₹15,00,000 - ₹22,00,000 / year',
       experience: '4–6 Years Exp',
@@ -151,7 +152,7 @@ const PORTAL_SEED_DATABASE = {
       title: 'Senior Application Developer (PHP / Laravel / CodeIgniter)',
       company: 'Paytm',
       location: 'Bangalore / Remote (India)',
-      url: 'https://www.linkedin.com/jobs/view/4095678901/',
+      url: 'https://www.linkedin.com/jobs/search/?keywords=Paytm%20Senior%20Application%20Developer%20PHP%20Laravel&location=India',
       postedDate: '1 day ago',
       salary: '₹14,50,000 - ₹20,00,000 / year',
       experience: '5 Years Exp',
@@ -417,7 +418,8 @@ const connectors = {
   fetchFoundit: () => fetchPortalGeneric('Foundit'),
   fetchIndeed: () => fetchPortalGeneric('Indeed'),
   fetchHirist: () => fetchPortalGeneric('Hirist'),
-  fetchWellfound: () => fetchPortalGeneric('Wellfound')
+  fetchWellfound: () => fetchPortalGeneric('Wellfound'),
+  fetchRemotive: () => fetchRemotiveLiveJobs()
 };
 
 /**

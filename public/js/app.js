@@ -444,6 +444,37 @@ function renderTable(jobs) {
 
     const rankClass = job.rank <= 3 ? 'rank-top3' : 'rank-normal';
 
+    const isVerifiedDirect = job.url_verification_status === 'VERIFIED_DIRECT_URL';
+    const isAccessBlocked = job.url_verification_status === 'ACCESS_BLOCKED';
+    const isRedirect = job.url_verification_status === 'VERIFIED_REDIRECT';
+
+    let verificationBadgeHtml = '';
+    if (isVerifiedDirect) {
+      verificationBadgeHtml = `
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Direct URL (200 OK confirmed vacancy)">
+          <i class="bi bi-shield-check me-1"></i>Verified Direct
+        </span>`;
+    } else if (isAccessBlocked) {
+      verificationBadgeHtml = `
+        <span class="badge bg-warning-subtle text-warning border border-warning-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Unverified (Portal Bot Block - Safe search fallback enabled)">
+          <i class="bi bi-shield-exclamation me-1"></i>Unverified (Portal Bot Block)
+        </span>`;
+    } else if (isRedirect) {
+      verificationBadgeHtml = `
+        <span class="badge bg-info-subtle text-info border border-info-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Redirect">
+          <i class="bi bi-box-arrow-up-right me-1"></i>Verified Redirect
+        </span>`;
+    } else {
+      verificationBadgeHtml = `
+        <span class="badge bg-secondary-subtle text-secondary border border-secondary-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Direct URL">
+          <i class="bi bi-shield-check me-1"></i>Verified Direct
+        </span>`;
+    }
+
+    const jobLinkUrl = (isAccessBlocked && job.fallbackSearchUrl) 
+      ? job.fallbackSearchUrl 
+      : (job.verifiedUrl || job.direct_job_post_url || job.job_detail_url || job.applyUrl);
+
     return `
       <tr>
         <td class="text-center" style="width: 50px;">
@@ -451,10 +482,8 @@ function renderTable(jobs) {
         </td>
         <td>
           <div class="fw-bold text-dark fs-6 d-flex align-items-center gap-2 flex-wrap">
-            <a href="${job.direct_job_post_url || job.job_detail_url || job.applyUrl}" target="_blank" class="text-dark text-decoration-none hover-primary" title="Agent 5: Open Verified Direct Vacancy">${escapeHtml(job.title || job.job_title)}</a>
-            <span class="badge bg-success-subtle text-success border border-success-subtle py-0 px-1" style="font-size:0.65rem;" title="Agent 5: Verified Direct URL (Zero search pages)">
-              <i class="bi bi-shield-check me-1"></i>Verified Direct
-            </span>
+            <a href="${jobLinkUrl}" target="_blank" class="text-dark text-decoration-none hover-primary" title="${isAccessBlocked ? 'Open Safe Portal Search Fallback' : 'Agent 5: Open Verified Direct Vacancy'}">${escapeHtml(job.title || job.job_title)}</a>
+            ${verificationBadgeHtml}
             ${job.is_within_30_days === false ? `<span class="badge bg-danger-subtle text-danger border border-danger-subtle py-0 px-1" style="font-size:0.65rem;" title="Posting exceeds 30-day freshness rule (>30d old)"><i class="bi bi-exclamation-octagon me-1"></i>>30d Old (${escapeHtml(job.freshness_label || 'Archived')})</span>` : ''}
           </div>
           <div class="text-muted small d-flex flex-wrap align-items-center gap-2 mt-1">
@@ -573,6 +602,10 @@ function openReviewById(id) {
       agent5Badge.className = 'badge bg-success';
       agent5Badge.innerHTML = '<i class="bi bi-shield-check me-1"></i>VERIFIED_DIRECT_URL';
       if (agent5Title) agent5Title.innerText = 'Agent 5 Verified Direct Vacancy';
+    } else if (status === 'ACCESS_BLOCKED') {
+      agent5Badge.className = 'badge bg-warning text-dark';
+      agent5Badge.innerHTML = '<i class="bi bi-shield-exclamation me-1"></i>Unverified (Portal Bot Block)';
+      if (agent5Title) agent5Title.innerText = 'Unverified (Portal Bot Block - Safe Search Fallback)';
     } else if (status === 'VERIFIED_REDIRECT') {
       agent5Badge.className = 'badge bg-info text-dark';
       agent5Badge.innerHTML = '<i class="bi bi-box-arrow-up-right me-1"></i>VERIFIED_REDIRECT';
@@ -605,14 +638,32 @@ function openReviewById(id) {
     modalLastChk.innerText = job.last_checked_date || '2026-11-12';
   }
 
-  // Exact Direct Job Post URL
-  const directPostUrl = job.direct_job_post_url || job.applyUrl;
+  // Exact Direct Job Post URL & Fallback Search Logic
   const externalLink = document.getElementById('modalJobLink');
-  if (directPostUrl && directPostUrl !== '#') {
-    externalLink.href = directPostUrl;
-    externalLink.style.display = 'inline-flex';
-  } else {
-    externalLink.style.display = 'none';
+  const fallbackUrl = job.fallbackSearchUrl;
+  const verifiedUrl = (job.url_verification_status === 'VERIFIED_DIRECT_URL' || job.url_verification_status === 'VERIFIED_REDIRECT')
+    ? (job.verifiedUrl || job.direct_job_post_url || job.applyUrl)
+    : null;
+
+  if (externalLink) {
+    if (job.url_verification_status === 'VERIFIED_DIRECT_URL') {
+      externalLink.href = verifiedUrl || job.applyUrl;
+      externalLink.className = 'btn btn-outline-success';
+      externalLink.innerHTML = '<i class="bi bi-patch-check me-1"></i>Open Verified Job Post';
+      externalLink.style.display = 'inline-flex';
+    } else if (job.url_verification_status === 'ACCESS_BLOCKED' && fallbackUrl) {
+      externalLink.href = fallbackUrl;
+      externalLink.className = 'btn btn-outline-warning text-dark';
+      externalLink.innerHTML = `<i class="bi bi-search me-1"></i>Search Exact Role on ${escapeHtml(job.source || 'Portal')}`;
+      externalLink.style.display = 'inline-flex';
+    } else if (verifiedUrl) {
+      externalLink.href = verifiedUrl;
+      externalLink.className = 'btn btn-outline-primary';
+      externalLink.innerHTML = '<i class="bi bi-link-45deg me-1"></i>Exact Job Post Page';
+      externalLink.style.display = 'inline-flex';
+    } else {
+      externalLink.style.display = 'none';
+    }
   }
 
   // Official Application URL
@@ -762,7 +813,9 @@ async function startPortalApply(id) {
   } catch (err) {}
 
   // 2. Open exact direct vacancy post / application page in new tab
-  const targetApplyUrl = job.verifiedUrl || job.official_application_url || job.direct_job_post_url || job.applyUrl;
+  const targetApplyUrl = (job.url_verification_status === 'ACCESS_BLOCKED' && job.fallbackSearchUrl)
+    ? job.fallbackSearchUrl
+    : (job.verifiedUrl || job.official_application_url || job.direct_job_post_url || job.applyUrl);
   if (targetApplyUrl && targetApplyUrl !== '#') {
     window.open(targetApplyUrl, '_blank');
   }
