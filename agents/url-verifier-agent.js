@@ -726,7 +726,7 @@ async function verifyJobsBatch(jobs, options = {}) {
         const report = await verifyJobVacancy(job, options);
 
         if (report.isValid && report.verifiedUrl) {
-          // Hydrate real datePosted & description from live JSON-LD when available
+          // Hydrate real datePosted, location & description from live JSON-LD when available
           let realPostedDate = job.postedDate || job.posting_date;
           if (report.jobSchema && report.jobSchema.datePosted) {
             realPostedDate = report.jobSchema.datePosted;
@@ -737,8 +737,22 @@ async function verifyJobsBatch(jobs, options = {}) {
             realDescription = report.jobSchema.description.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
           }
 
+          let realLocation = job.location || '';
+          if (report.jobSchema && report.jobSchema.jobLocation) {
+            const locObj = Array.isArray(report.jobSchema.jobLocation)
+              ? report.jobSchema.jobLocation[0]
+              : report.jobSchema.jobLocation;
+            const locality = locObj?.address?.addressLocality || locObj?.name || '';
+            const region = locObj?.address?.addressRegion || '';
+            const extractedLoc = [locality, region].filter(Boolean).join(', ').trim();
+            if (extractedLoc) {
+              realLocation = extractedLoc;
+            }
+          }
+
           const enriched = {
             ...job,
+            location: realLocation,
             postedDate: realPostedDate,
             posting_date: realPostedDate,
             description: realDescription,

@@ -15,30 +15,43 @@ const path = require('path');
 const https = require('https');
 const http = require('http');
 const { URL } = require('url');
+const { isAllowedLocation } = require('../utils/location-filter');
 
 const BROWSER_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-// Targeted site: search queries for portals that block direct bot HTTP scraping
+// Targeted site: search queries restricted strictly to Coimbatore, Chennai, and Bengaluru (Bangalore)
 const INDEXED_SITE_QUERIES = [
   {
-    portal: 'Instahyre',
-    query: 'site:instahyre.com/job- ("PHP" OR "Laravel" OR "CodeIgniter") ("Bangalore" OR "Chennai" OR "Coimbatore" OR "Remote")'
-  },
-  {
     portal: 'Naukri',
-    query: 'site:naukri.com/job-listings- ("PHP" OR "Laravel") ("Bangalore" OR "Chennai" OR "Coimbatore")'
+    query: 'site:naukri.com/job-listings- ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
   },
   {
     portal: 'LinkedIn',
-    query: 'site:linkedin.com/jobs/view/ ("PHP" OR "Laravel") ("Bangalore" OR "Chennai" OR "Coimbatore" OR "India")'
+    query: 'site:linkedin.com/jobs/view/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
+  },
+  {
+    portal: 'Instahyre',
+    query: 'site:instahyre.com/job- ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
   },
   {
     portal: 'Cutshort',
-    query: 'site:cutshort.io/job/ ("PHP" OR "Laravel")'
+    query: 'site:cutshort.io/job/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
+  },
+  {
+    portal: 'Foundit',
+    query: 'site:foundit.in/job/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
+  },
+  {
+    portal: 'Indeed',
+    query: 'site:in.indeed.com/viewjob ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
   },
   {
     portal: 'Hirist',
-    query: 'site:hirist.tech/j/ ("PHP" OR "Laravel")'
+    query: 'site:hirist.tech/j/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
+  },
+  {
+    portal: 'Wellfound',
+    query: 'site:wellfound.com/jobs/ ("PHP" OR "Laravel") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")'
   }
 ];
 
@@ -189,15 +202,20 @@ function parseSearchResultMetadata(rawTitle = '', snippet = '', portal = '') {
     if (compMatch) company = compMatch[1].trim();
   }
 
-  // Extract location hints
+  // Extract location strictly for target hubs or detected city
   const combined = `${rawTitle} ${snippet}`;
   const locHits = [];
-  for (const city of ['Bangalore', 'Bengaluru', 'Chennai', 'Coimbatore', 'Remote', 'Hyderabad', 'Pune', 'India']) {
+  for (const city of [
+    'Coimbatore', 'Kovai', 'Saravanampatti', 'Peelamedu',
+    'Chennai', 'Madras', 'Siruseri', 'OMR', 'Sholinganallur', 'Guindy', 'Thoraipakkam', 'Porur',
+    'Bengaluru', 'Bangalore', 'Whitefield', 'Electronic City', 'Koramangala', 'HSR Layout', 'Indiranagar', 'Marathahalli', 'Manyata',
+    'Hyderabad', 'Pune', 'Mumbai', 'Delhi', 'Gurugram', 'Noida', 'Remote'
+  ]) {
     if (new RegExp(`\\b${city}\\b`, 'i').test(combined)) {
-      locHits.push(city === 'Bengaluru' ? 'Bangalore' : city);
+      locHits.push(city);
     }
   }
-  const location = locHits.length > 0 ? [...new Set(locHits)].slice(0, 2).join(' / ') : 'India / Remote';
+  const location = locHits.length > 0 ? [...new Set(locHits)].slice(0, 2).join(' / ') : 'Unspecified';
 
   // Extract relative posted date hints from snippet
   let postedDate = 'Recent';
@@ -399,12 +417,19 @@ async function fetchCutshortLiveFeed() {
     'php-jobs',
     'laravel-jobs',
     'codeigniter-jobs',
-    'php-jobs-in-chennai',
-    'laravel-jobs-in-bangalore',
-    'laravel-jobs-in-chennai',
     'full-stack-developer-jobs',
     'backend-developer-jobs',
-    'react-js-jobs'
+    'react-js-jobs',
+    'php-jobs-in-chennai',
+    'php-jobs-in-coimbatore',
+    'laravel-jobs-in-chennai',
+    'laravel-jobs-in-coimbatore',
+    'full-stack-developer-jobs-in-bangalore',
+    'full-stack-developer-jobs-in-chennai',
+    'backend-developer-jobs-in-bangalore',
+    'backend-developer-jobs-in-chennai',
+    'react-js-jobs-in-bangalore',
+    'react-js-jobs-in-chennai'
   ];
 
   const collected = [];
@@ -447,12 +472,15 @@ async function fetchCutshortLiveFeed() {
         const experience = (minExp !== undefined && maxExp !== undefined) ? `${minExp}–${maxExp} Years Exp` : 'Tech Role';
 
         let location = item.locationsText || (Array.isArray(item.locations) && item.locations.length ? item.locations.join(' / ') : '');
+        if (!location) {
+          const locHint = cleanDesc.match(/Location:\s*([^\n.;]{2,45})/i);
+          if (locHint) location = locHint[1].trim();
+        }
         if (!location && item.remoteType) {
-          location = /remote/i.test(item.remoteType) ? 'Remote (India)' : item.remoteType;
+          location = item.remoteType;
         }
         if (!location) {
-          const locHint = cleanDesc.match(/Location:\s*([^\n.;]{2,40})/i);
-          location = locHint ? locHint[1].trim() : 'India / Remote';
+          location = 'Unspecified';
         }
 
         const salary = item.salaryRangeText || (item.salaryRange?.min ? `₹${Math.round(item.salaryRange.min / 100000)}L+ / year` : 'Competitive');
@@ -675,63 +703,71 @@ async function fetchJoobleAndAdzuna(env) {
   const collected = [];
 
   if (env.JOOBLE_API_KEY) {
-    const payload = JSON.stringify({ keywords: 'PHP Laravel', location: 'India' });
-    const res = await requestUrl(`https://jooble.org/api/${env.JOOBLE_API_KEY}`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Content-Length': Buffer.byteLength(payload)
-      },
-      body: payload
-    });
-    if (res.statusCode === 200 && res.body) {
-      try {
-        const data = JSON.parse(res.body);
-        for (const item of (data.jobs || [])) {
-          if (!item.link || isGenericSearchUrl(item.link)) continue;
-          collected.push({
-            title: item.title,
-            company: item.company || 'Jooble Employer',
-            location: item.location || 'India',
-            url: item.link,
-            postedDate: item.updated ? item.updated.split('T')[0] : 'Today',
-            salary: item.salary || 'Competitive',
-            experience: '4–6 Years Exp',
-            skills: ['PHP', 'Laravel'],
-            description: stripHtml(item.snippet || ''),
-            portal: item.source || 'Jooble',
-            source: item.source || 'Jooble',
-            discoveredFromIndex: true
-          });
-        }
-      } catch (_) {}
+    for (const targetCity of ['Coimbatore', 'Chennai', 'Bengaluru']) {
+      const payload = JSON.stringify({ keywords: 'PHP Laravel', location: targetCity });
+      const res = await requestUrl(`https://jooble.org/api/${env.JOOBLE_API_KEY}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Content-Length': Buffer.byteLength(payload)
+        },
+        body: payload
+      });
+      if (res.statusCode === 200 && res.body) {
+        try {
+          const data = JSON.parse(res.body);
+          for (const item of (data.jobs || [])) {
+            if (!item.link || isGenericSearchUrl(item.link)) continue;
+            const loc = item.location || targetCity;
+            if (!isAllowedLocation(loc)) continue;
+            collected.push({
+              title: item.title,
+              company: item.company || 'Jooble Employer',
+              location: loc,
+              url: item.link,
+              postedDate: item.updated ? item.updated.split('T')[0] : 'Today',
+              salary: item.salary || 'Competitive',
+              experience: '4–6 Years Exp',
+              skills: ['PHP', 'Laravel'],
+              description: stripHtml(item.snippet || ''),
+              portal: item.source || 'Jooble',
+              source: item.source || 'Jooble',
+              discoveredFromIndex: true
+            });
+          }
+        } catch (_) {}
+      }
     }
   }
 
   if (env.ADZUNA_APP_ID && env.ADZUNA_APP_KEY) {
-    const url = `https://api.adzuna.com/v1/api/jobs/in/search/1?app_id=${encodeURIComponent(env.ADZUNA_APP_ID)}&app_key=${encodeURIComponent(env.ADZUNA_APP_KEY)}&what=PHP%20Laravel&results_per_page=20`;
-    const res = await requestUrl(url);
-    if (res.statusCode === 200 && res.body) {
-      try {
-        const data = JSON.parse(res.body);
-        for (const item of (data.results || [])) {
-          if (!item.redirect_url || isGenericSearchUrl(item.redirect_url)) continue;
-          collected.push({
-            title: item.title,
-            company: item.company?.display_name || 'Employer',
-            location: item.location?.display_name || 'India',
-            url: item.redirect_url,
-            postedDate: item.created ? item.created.split('T')[0] : 'Today',
-            salary: item.salary_min ? `₹${Math.round(item.salary_min)}/yr` : 'Competitive',
-            experience: '4–6 Years Exp',
-            skills: ['PHP', 'Laravel', 'MySQL'],
-            description: stripHtml(item.description || ''),
-            portal: 'Adzuna',
-            source: 'Adzuna',
-            discoveredFromFeed: true
-          });
-        }
-      } catch (_) {}
+    for (const targetCity of ['Coimbatore', 'Chennai', 'Bangalore']) {
+      const url = `https://api.adzuna.com/v1/api/jobs/in/search/1?app_id=${encodeURIComponent(env.ADZUNA_APP_ID)}&app_key=${encodeURIComponent(env.ADZUNA_APP_KEY)}&what=PHP%20Laravel&where=${encodeURIComponent(targetCity)}&results_per_page=20`;
+      const res = await requestUrl(url);
+      if (res.statusCode === 200 && res.body) {
+        try {
+          const data = JSON.parse(res.body);
+          for (const item of (data.results || [])) {
+            if (!item.redirect_url || isGenericSearchUrl(item.redirect_url)) continue;
+            const loc = item.location?.display_name || targetCity;
+            if (!isAllowedLocation(loc)) continue;
+            collected.push({
+              title: item.title,
+              company: item.company?.display_name || 'Employer',
+              location: loc,
+              url: item.redirect_url,
+              postedDate: item.created ? item.created.split('T')[0] : 'Today',
+              salary: item.salary_min ? `₹${Math.round(item.salary_min)}/yr` : 'Competitive',
+              experience: '4–6 Years Exp',
+              skills: ['PHP', 'Laravel', 'MySQL'],
+              description: stripHtml(item.description || ''),
+              portal: 'Adzuna',
+              source: 'Adzuna',
+              discoveredFromFeed: true
+            });
+          }
+        } catch (_) {}
+      }
     }
   }
 

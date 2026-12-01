@@ -7,9 +7,9 @@
     "preferredLocations": [
       "Coimbatore",
       "Chennai",
-      "Bangalore",
-      "Remote (Inside India)"
+      "Bengaluru (Bangalore)"
     ],
+    "strictLocationGate": true,
     "linkedIn": "https://linkedin.com/in/rnishanth2004",
     "portfolioBase": "https://nishanth0303.github.io/Nishanth-portfolio/",
     "experienceYears": 5,
@@ -104,7 +104,7 @@
     "Full Stack Web Developer",
     "Junior React + PHP Developer"
   ],
-  "location": "Coimbatore / Chennai / Bangalore / Remote (Inside India)",
+  "location": "Coimbatore / Chennai / Bengaluru (Strict)",
   "recipientEmail": "r.nishanth2004@gmail.com",
   "autoApplyThreshold": 85,
   "userCV": "NISHANTH R | Coimbatore, Tamil Nadu | r.nishanth2004@gmail.com | 8220607076\n\nPROFESSIONAL SUMMARY:\nSoftware / PHP Developer with 5 years of experience building and maintaining web applications in Laravel and CodeIgniter. Strong in MVC architecture, MySQL database design and optimization, REST API development, payment gateway integration, and cloud (S3) storage integration. Delivered e-commerce platforms, ERP, CMS, billing systems, and a full CRM end-to-end, translating client requirements into scalable, production-ready PHP applications. Hands-on 1 year experience in React frontend components connected to Laravel backends."

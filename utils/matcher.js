@@ -7,6 +7,8 @@
  * Target Locations: Bangalore, Chennai, Coimbatore, Remote (India)
  */
 
+const { isAllowedLocation, classifyTargetCity } = require('./location-filter');
+
 const CANDIDATE = {
   name: "Nishanth R",
   experienceYears: 5,
@@ -19,7 +21,7 @@ const CANDIDATE = {
     "PHP", "PHP 8", "Laravel", "Laravel 10", "CodeIgniter", "CodeIgniter 3", "CodeIgniter 4",
     "MySQL", "REST API", "Payment Gateway", "ERP", "CRM", "React.js"
   ],
-  locations: ["Coimbatore", "Chennai", "Bangalore", "Remote", "Remote (India)", "India"]
+  locations: ["Coimbatore", "Chennai", "Bengaluru", "Bangalore"]
 };
 
 const RESUME_MAP = {
@@ -71,9 +73,29 @@ function resolveResumeMapping(title = '', skills = [], description = '') {
  * Computes match score (0–100%) and breakdown
  */
 function scoreJob(job) {
+  const rawLocation = job.location || '';
+  const targetCity = classifyTargetCity(rawLocation);
+
+  // Hard Mandatory Binary Gate: Reject anything outside Coimbatore, Chennai, or Bengaluru
+  if (!isAllowedLocation(rawLocation) || !targetCity) {
+    return {
+      eligible: false,
+      locationRejected: true,
+      score: 0,
+      matchScore: 0,
+      match_score: 0,
+      matchTier: 'Disqualified (Location Mismatch)',
+      matchedSkills: [],
+      unmatchedSkills: [],
+      matchedResume: null,
+      portfolioUrl: null,
+      fitReason: `LOCATION_MISMATCH: "${rawLocation}" is outside Coimbatore, Chennai, or Bengaluru.`,
+      coverNote: ''
+    };
+  }
+
   const title = (job.title || job.job_title || '').toLowerCase();
   const desc = (job.description || '').toLowerCase();
-  const loc = (job.location || '').toLowerCase();
   const exp = (job.experience || '').toLowerCase();
   const jobSkills = Array.isArray(job.skills) ? job.skills : [];
 
@@ -121,20 +143,11 @@ function scoreJob(job) {
     score += 20;
   }
 
-  // 3. Location Fit (up to 20 pts)
-  // Target: Coimbatore (home hub, +20), Chennai (+19), Bangalore (+19), Remote (+20)
-  if (loc.includes('coimbatore')) {
+  // 3. Location Fit (up to 20 pts — strictly Coimbatore, Chennai, or Bengaluru verified)
+  if (targetCity === 'Coimbatore') {
     score += 20;
-  } else if (loc.includes('remote') || loc.includes('anywhere')) {
-    score += 20;
-  } else if (loc.includes('chennai')) {
+  } else if (targetCity === 'Chennai' || targetCity === 'Bengaluru') {
     score += 19;
-  } else if (loc.includes('bangalore') || loc.includes('bengaluru')) {
-    score += 19;
-  } else if (loc.includes('hybrid') || loc.includes('india')) {
-    score += 16;
-  } else {
-    score += 12;
   }
 
   // Clamp score between 65 and 99 for qualified roles
@@ -155,13 +168,16 @@ function scoreJob(job) {
   const coverNote = `Dear ${job.company || 'Hiring'} Team,\n\nI am writing to express my strong interest in the ${job.title} position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: ${mapping.portfolioUrl}\nLinkedIn: ${CANDIDATE.linkedin}\n\nBest regards,\n${CANDIDATE.name}\nPhone: ${CANDIDATE.phone}\nEmail: ${CANDIDATE.email}\n${CANDIDATE.location}`;
 
   return {
+    eligible: true,
+    locationRejected: false,
+    targetCity,
     score,
     matchScore: score,
     match_score: score,
     matchTier,
     matchedResume: mapping.resumeName,
     portfolioUrl: mapping.portfolioUrl,
-    matchedSkills: matchedSkills.length > 0 ? matchedSkills : ['PHP', 'Laravel', 'MySQL'],
+    matchedSkills,
     unmatchedSkills: unmatchedSkills.slice(0, 3),
     fitReason,
     coverNote

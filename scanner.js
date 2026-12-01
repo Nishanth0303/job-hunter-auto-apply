@@ -111,14 +111,17 @@ async function runJobScan(force = false, options = {}) {
     );
 
     const elapsedSec = Math.round((Date.now() - startTime) / 100) / 10;
+    const counts = scanSummary.cityCounts || { Coimbatore: 0, Chennai: 0, Bengaluru: 0 };
     console.log(`✅ [SCAN COMPLETE] Successfully updated Top ${scanSummary.top20Jobs.length} Real Verified Jobs in ${elapsedSec}s!`);
+    console.log(`📍 City Summary -> Coimbatore: ${counts.Coimbatore} | Chennai: ${counts.Chennai} | Bengaluru: ${counts.Bengaluru}`);
     console.log(`📊 Tracked in Master History: ${scanSummary.totalTracked} jobs`);
-    console.log(`🛡️  Rejected URLs Logged to Audit: ${scanSummary.totalRejectedLogged || 0}`);
+    console.log(`🛡️  Rejected / LOCATION_MISMATCH Logged to Audit: ${scanSummary.totalRejectedLogged || 0}`);
     console.log(`🆕 Newly Discovered: ${scanSummary.newlyAdded} | Existing Refreshed: ${scanSummary.updatedExisting}`);
 
     return {
       success: true,
       top20Jobs: scanSummary.top20Jobs,
+      cityCounts: counts,
       totalTracked: scanSummary.totalTracked,
       totalRejectedLogged: scanSummary.totalRejectedLogged || 0,
       newlyAdded: scanSummary.newlyAdded,

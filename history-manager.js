@@ -16,6 +16,7 @@ const path = require('path');
 const crypto = require('crypto');
 const agent5 = require('./agents/url-verifier-agent');
 const { calculatePostingFreshness } = require('./utils/date-parser');
+const { isAllowedLocation, summarizeCities } = require('./utils/location-filter');
 const { writeJSONAtomic, syncJobsAndHistory, DATA_DIR, PUBLIC_DATA_DIR, HISTORY_SNAPSHOTS_DIR } = require('./utils/storage');
 
 const HISTORY_FILE = path.join(DATA_DIR, 'job_history.json');
@@ -295,18 +296,50 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
     }
   }
 
+  // Filter existing history jobs strictly through isAllowedLocation()
+  const retainedHistoryJobs = [];
+  for (const existingJob of history.jobs) {
+    if (!isAllowedLocation(existingJob.location || '')) {
+      const rejUrl = existingJob.verifiedUrl || existingJob.direct_job_post_url || existingJob.applyUrl || '';
+      const normUrl = normalizeUrl(rejUrl);
+      const alreadyLogged = history.rejected_audit_log.some(r => normalizeUrl(r.originalUrl) === normUrl && normUrl !== '');
+      if (!alreadyLogged) {
+        history.rejected_audit_log.unshift({
+          id: existingJob.id || existingJob.job_id || `rej-loc-${Date.now()}`,
+          title: existingJob.title || existingJob.job_title || 'Unknown Role',
+          company: existingJob.company || existingJob.company_name || 'Unknown Company',
+          location: existingJob.location || 'Unspecified',
+          portal: existingJob.portal || existingJob.source || 'General',
+          originalUrl: rejUrl,
+          status: 'LOCATION_MISMATCH',
+          rejectReason: `LOCATION_MISMATCH: "${existingJob.location || 'Unspecified'}" is outside Coimbatore, Chennai, or Bengaluru.`,
+          checkedAt: new Date().toISOString()
+        });
+      }
+      continue;
+    }
+    retainedHistoryJobs.push(existingJob);
+  }
+  history.jobs = retainedHistoryJobs;
+
+  // Cap rejected log at 300 entries
+  if (history.rejected_audit_log.length > 300) {
+    history.rejected_audit_log = history.rejected_audit_log.slice(0, 300);
+  }
+
   history.total_jobs_tracked = history.jobs.length;
 
-  // Filter strictly for eligible jobs: <= 30 days & verified or indexed single-vacancy URL
+  // Filter strictly for eligible jobs: <= 30 days, allowed city, & verified or indexed single-vacancy URL
   const eligibleJobs = history.jobs.filter(j => {
     const isValidStatus = j.url_verification_status === 'VERIFIED_DIRECT_URL' || 
                           j.url_verification_status === 'VERIFIED_REDIRECT' ||
                           j.url_verification_status === 'INDEXED_DIRECT_URL';
     const norm = agent5.normalizeUrl(j.verifiedUrl || j.direct_job_post_url || j.applyUrl || '');
     const isDirectPattern = norm.isValidSyntax && agent5.validateDirectVacancyPattern(norm, j.portal || j.source).isDirect;
+    const isTargetCity = isAllowedLocation(j.location || '');
     const isFresh = j.is_within_30_days === true;
     const isNotRejected = !j.rejectReason;
-    return isValidStatus && isDirectPattern && isFresh && isNotRejected;
+    return isValidStatus && isDirectPattern && isTargetCity && isFresh && isNotRejected;
   });
 
   // Sort eligible jobs by relevance: matchScore desc, then fresher posting age
@@ -327,10 +360,12 @@ function recordDailyScan(discoveredJobs, scanDate = new Date().toISOString().spl
 
   // Save atomically to BOTH data/ and public/data/
   syncJobsAndHistory(top20, history, scanDate);
+  const cityCounts = summarizeCities(top20);
 
   return {
     top20Jobs: top20,
     top50Jobs: top20,
+    cityCounts,
     totalTracked: history.total_jobs_tracked,
     totalRejectedLogged: history.rejected_audit_log.length,
     newlyAdded,
