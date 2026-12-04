@@ -28,14 +28,20 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: 'npm'
 
       - name: Install Dependencies
-        run: npm install
+        run: npm ci || npm install
 
       - name: Run Job Hunter Tracker & Email Alert
         run: |
           node cron-tracker.js --run-now
           npm run validate:json
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
 
       - name: Commit Updated Top 20 Jobs & Daily History
         run: |
@@ -44,7 +50,7 @@ jobs:
           git add data/ public/data/
           if ! git diff --staged --quiet; then
             git commit -m "chore(auto): manual job scan & alert update [skip ci]"
-            git pull --rebase -X ours origin main || true
+            git pull --rebase -X theirs origin main || { git rebase --abort; exit 1; }
             git push origin main
           fi
         env:

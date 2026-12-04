@@ -1,92 +1,55 @@
 {
-<<<<<<< HEAD
   "last_scan_date": "2026-12-01",
   "total_jobs_tracked": 7,
   "rejected_audit_log": [
     {
       "id": "rej-1796117193877-7dei",
-=======
-  "last_scan_date": "2026-12-03",
-  "total_jobs_tracked": 0,
-  "rejected_audit_log": [
-    {
-      "id": "rej-1796317093615-z2uz",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "CTO",
       "company": "Nearbygrocer",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/CTO-VAPI-Ahmedabad-Mumbai-NCR-Delhi-Gurgaon-Noida-Dehradun-Durgapur-Chennai-Bengaluru-Bangalore-Lucknow-Nagpur-Surat-Navi-Mumbai-Gandhinagar-Guwahati-Faridabad-Agra-Bhopal-Bhubaneswar-Coimbatore-Chandigarh-Cochin-Goa-Hyderabad-Indore-Jaipur-Jamshedpur-Jodhpur-Kolkata-Kanpur-Kota-Ludhiana-Mysore-Mohali-Mangalore-Nashik-Odisha-Ooty-Pune-Patna-Pondicherry-Udaipur-Raipur-Thiruvananthapuram-Tirupati-Tiruchirappalli-Varanasi-Valsad-Visakhapatnam-Warangal-Nearbygrocer-nNERoxbR",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"VAPI\" is outside Coimbatore, Chennai, or Bengaluru.",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:33.837Z"
     },
     {
       "id": "rej-1796117193877-3rfq",
-=======
-      "checkedAt": "2026-12-03T16:58:13.577Z"
-    },
-    {
-      "id": "rej-1796317093615-jguw",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Developer",
       "company": "Nexevo Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Developer-Tamil-Nadu-Chennai-Coimbatore-Nexevo-Technologies-icXPX1Wz",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Tamil Nadu\" is outside Coimbatore, Chennai, or Bengaluru.",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:33.837Z"
     },
     {
       "id": "rej-1796117193877-5aoj",
-=======
-      "checkedAt": "2026-12-03T16:58:13.577Z"
-    },
-    {
-      "id": "rej-1796317093614-y8n1",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Digital XT Developer",
       "company": "telamonhr",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Digital-XT-Developer-Mumbai-Chennai-Pune-Bengaluru-Bangalore-telamonhr-sZsY1Ffz",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside Coimbatore, Chennai, or Bengaluru.",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:33.837Z"
     },
     {
       "id": "rej-1796117193876-pif5",
-=======
-      "checkedAt": "2026-12-03T16:58:13.577Z"
-    },
-    {
-      "id": "rej-1796317093614-yirj",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "Deqode",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Mangalore-Bengaluru-Bangalore-Deqode-cPFjnA4u",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mangalore\" is outside Coimbatore, Chennai, or Bengaluru.",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:33.836Z"
     },
     {
       "id": "rej-1796117193876-3ruc",
-=======
-      "checkedAt": "2026-12-03T16:58:13.576Z"
-    },
-    {
-      "id": "rej-1796317093614-1tay",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Fullstack Developer",
       "company": "Deqode",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Fullstack-Developer-Hyderabad-Bengaluru-Bangalore-Deqode-5kbN3ksL",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside Coimbatore, Chennai, or Bengaluru.",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:33.836Z"
     },
     {
@@ -131,114 +94,31 @@
     },
     {
       "id": "rej-1796117193875-kz7e",
-=======
-      "checkedAt": "2026-12-03T16:58:13.576Z"
-    },
-    {
-      "id": "rej-1796317093614-jgg5",
-      "title": "Technical Interviewer - Pay-per-Interview",
-      "company": "Silver.dev",
-      "portal": "Jobicy",
-      "originalUrl": "https://jobicy.com/jobs/166418-technical-interviewer-pay-per-interview",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"Argentina\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093614-komw",
-      "title": "Fullstack Engineers who want to move to SF",
-      "company": "Silver.dev",
-      "portal": "Jobicy",
-      "originalUrl": "https://jobicy.com/jobs/166426-fullstack-engineers-who-want-to-move-to-sf",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"Argentina\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093613-43g4",
-      "title": "Siena - Platform Experience Engineer",
-      "company": "Silver.dev",
-      "portal": "Jobicy",
-      "originalUrl": "https://jobicy.com/jobs/166430-siena-platform-experience-engineer",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"Argentina,  Brazil\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093613-z33z",
-      "title": "Ramp - Software Engineer",
-      "company": "Silver.dev",
-      "portal": "Jobicy",
-      "originalUrl": "https://jobicy.com/jobs/166441-ramp-software-engineer",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"Argentina\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093613-yrki",
-      "title": "Engineering Team Lead",
-      "company": "AWeber",
-      "portal": "Jobicy",
-      "originalUrl": "https://jobicy.com/jobs/166453-engineering-team-lead",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"USA\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093613-33j6",
-      "title": "Senior Staff Engineer, Design Systems",
-      "company": "Amplify",
-      "portal": "Jobicy",
-      "originalUrl": "https://jobicy.com/jobs/166466-senior-staff-engineer-design-systems",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"USA\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093613-0fn1",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Vue Developer",
       "company": "Lemon.io",
       "portal": "RemoteOK",
       "originalUrl": "https://remoteOK.com/remote-jobs/remote-senior-vue-developer-lemon-io-1137688",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote (Worldwide)\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193875-hyhb",
-=======
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093612-lx4u",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Software Developer",
       "company": "Loopio Inc.",
       "portal": "RemoteOK",
       "originalUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Toronto\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193875-bdni",
       "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
       "company": "PROSTAFF Schweiz GmbH",
-=======
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093612-zkde",
-      "title": "Full Stack Software Engineer – Produktentwicklung & Kundenbetreuung (m/w/d)",
-      "company": "BlitzSimple SA",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "portal": "Arbeitnow",
       "originalUrl": "https://www.arbeitnow.ch/jobs/companies/blitzsimple-sa/full-stack-software-engineer-produktentwicklung-kundenbetreuung-porza-42868",
       "status": "LOCATION_MISMATCH",
-<<<<<<< HEAD
       "rejectReason": "LOCATION_MISMATCH: \"Remote / Zürich\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
@@ -254,2488 +134,1452 @@
     },
     {
       "id": "rej-1796117193874-aaxb",
-=======
-      "rejectReason": "LOCATION_MISMATCH: \"Remote / Berlin\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093612-casw",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
       "portal": "Remotive",
       "originalUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"LATAM, Europe, USA, Canada, APAC\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193874-59rt",
-=======
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093612-r6w6",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Data Engineer",
       "company": "Lemon.io",
       "portal": "Remotive",
       "originalUrl": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"LATAM, Europe, USA, Canada, APAC\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193874-6mqf",
-=======
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093612-iqli",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Tech Lead Full-Stack Rails Engineer",
       "company": "Mitre Media",
       "portal": "Remotive",
       "originalUrl": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"USA, Canada, USA timezones\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193873-5shv",
-=======
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093612-8596",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "WordPress Theme & Plugin Developer",
       "company": "Steward Web Development",
       "portal": "Remotive",
       "originalUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Americas, LATAM, Canada, USA timezones\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193873-pn8z",
-=======
-      "checkedAt": "2026-12-03T16:58:07.040Z"
-    },
-    {
-      "id": "rej-1796317093611-50e8",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "portal": "Remotive",
-      "originalUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"Worldwide\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093611-ewrp",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Developer",
       "company": "UST",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Developer-Chennai-Kochi-Cochin-Talent-Crusader-JulKslnu",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193873-zozu",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093611-o5up",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "LEAD II - SOFTWARE ENGINEERING -.NET",
       "company": "GLOBAL DIGITAL TRANSFORMATION SOLUTIONS PROVIDER",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/LEAD-II-SOFTWARE-ENGINEERING-NET-Thiruvananthapuram-Trivandrum-Bengaluru-Bangalore-Mumbai-Navi-Mumbai-Ahmedabad-Chennai-Coimbatore-Gurugram-Hyderabad-Kochi-Cochin-Kolkata-Calcutta-Noida-Pune-Peak-Hire-Solutions--aLmEfmdK",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \".NET\" in title \"LEAD II - SOFTWARE ENGINEERING -.NET\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193873-6y48",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093611-ce9c",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Technical Lead",
       "company": "One of Tier 1 company",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Technical-Lead-Bengaluru-Bangalore-Pune-Hyderabad-Chennai-FirstMeridian-DHa54ha6",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Technical Lead\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193872-m96q",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093611-gomz",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Developer",
       "company": "Sensiple Software Solutions Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Developer-Chennai-Sensiple-Software-Solutions-Pvt-Ltd-lpichwUk",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193872-2z32",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093610-t0tp",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Java Developer",
       "company": "PickYourTrail",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Java-Developer-Chennai-PickYourTrail-EDNwrXmY",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Senior Java Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193870-hxwd",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093610-l680",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "SDE-JAVA - BACKEND - API Integration",
       "company": "Hiret Consulting",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/SDE-JAVA-BACKEND-API-Integration-Chennai-Hiret-Consulting-9Ty4zwdO",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"JAVA\" in title \"SDE-JAVA - BACKEND - API Integration\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193869-n64k",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093610-7d9a",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "SDE-JAVA Backend",
       "company": "Hiret Consulting",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/SDE-JAVA-Backend-Chennai-Hiret-Consulting-42nietl8",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"JAVA\" in title \"SDE-JAVA Backend\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193869-epxs",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093610-hv4u",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Java Engineer- Core Backend & Algorithms",
       "company": "TekClan",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Java-Engineer-Core-Backend-Algorithms-Chennai-TekClan-B69YeJyC",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Senior Java Engineer- Core Backend & Algorithms\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193869-heho",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093610-6hb5",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Tech lead",
       "company": "Amura Health",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Tech-lead-Chennai-Amura-Health-TFKHWekf",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Missing mandatory core skill keywords (PHP, Laravel, CodeIgniter, MySQL, LAMP, REST API) for \"Tech lead\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193869-73xp",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093609-rptu",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Java Engineer – Core Backend & Algorithms",
       "company": "TekClan",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Java-Engineer-Core-Backend-Algorithms-Chennai-TekClan-IddmMdn2",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Senior Java Engineer – Core Backend & Algorithms\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193868-pn9i",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093609-bw8m",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "AEM Developer",
       "company": "IT major client",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/AEM-Developer-Hyderabad-Mumbai-Bengaluru-Bangalore-Pune-Chennai-Wroots-Global-7HNpwkW5",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Non-target enterprise platform in title \"AEM Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193868-en89",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093609-481j",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Backend Engineer",
       "company": "Vundee Rides Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Backend-Engineer-Chennai-Vundee-Rides-Pvt-Ltd-CDHk7RBr",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: S_core is 0 (requires PHP, Laravel, CodeIgniter, or MySQL) for \"Backend Engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193868-enfh",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093609-1iw8",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Developer",
       "company": "Delivers smart solutions for businesses, consulting, and sta",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Developer-Chennai-mcAMDOIS-Tech-Solutions-Private-Limited-rLmAKBoN",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193868-l59g",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093608-9x8l",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Job Title: Senior Python Engineer",
       "company": "TopGrep Tech Private Limited",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Job-Title-Senior-Python-Engineer-Pune-Chennai-TopGrep-Tech-Private-Limited-7MQsR9L3",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Python\" in title \"Job Title: Senior Python Engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193867-d73y",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093608-ob8n",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Microsoft .NET Full Stack Developer",
       "company": "Hunarstreet Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Microsoft-NET-Full-Stack-Developer-Bengaluru-Bangalore-Mumbai-Delhi-Gurugram-Noida-Ghaziabad-Faridabad-Pune-Hyderabad-Chennai-Ahmedabad-Hunarstreet-Technologies-Pvt-Ltd-7ms5P1Lf",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \".NET\" in title \"Microsoft .NET Full Stack Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193867-g9ry",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093608-n2uf",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Backend Developer",
       "company": "INFOSUN TECHNOLOGY",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Backend-Developer-Chennai-INFOSUN-TECHNOLOGY-sgNxYmRi",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: S_core is 0 (requires PHP, Laravel, CodeIgniter, or MySQL) for \"Backend Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193867-in48",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093608-4plh",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Mobile Application Developer",
       "company": "Neptune Financial Software Private Limited",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Mobile-Application-Developer-Chennai-Neptune-Financial-Software-Private-Limited-9qA80kEF",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: S_core is 0 (requires PHP, Laravel, CodeIgniter, or MySQL) for \"Mobile Application Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193867-yzpy",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093608-dc9c",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Backend Engineer -Product Team",
       "company": "J&F",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Backend-Engineer-Product-Team-Delhi-Noida-Chennai-Bengaluru-Bangalore-J-F-2nM1eda2",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Missing mandatory core skill keywords (PHP, Laravel, CodeIgniter, MySQL, LAMP, REST API) for \"Senior Backend Engineer -Product Team\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193866-rj9u",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093608-z2hh",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Core Java Developer",
       "company": "Its for a IT Service MNC",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Core-Java-Developer-Bengaluru-Bangalore-Mumbai-Chennai-Freelancer-01oIhFKy",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Core Java Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193866-mr6n",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093607-w89g",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java backend engineer",
       "company": "Its for a IT Service MNC",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-backend-engineer-Bengaluru-Bangalore-Mumbai-Chennai-Freelancer-TC73iBYG",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java backend engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193866-1ism",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093607-yfgr",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "SAP Hybris developer",
       "company": "Product based at Chennai",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/SAP-Hybris-developer-Chennai-SangatHR-TfHgln6j",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Non-target enterprise platform in title \"SAP Hybris developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193866-dgmw",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093607-vcfb",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Backend Engineer ( Core Java, 3 Months Contract ) only",
       "company": "Staffnixcom",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Backend-Engineer-Core-Java-3-Months-Contract-only-Bengaluru-Bangalore-Ahmedabad-Chennai-Staffnixcom-kHBlBPgy",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Senior Backend Engineer ( Core Java, 3 Months Contract ) only\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193866-3pn7",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093607-uh77",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "AI Native Backend Engineer ( Core Java, 3 Months  contract",
       "company": "Staffnixcom",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/AI-Native-Backend-Engineer-Core-Java-3-Months-contract-Chennai-Bengaluru-Bangalore-Ahmedabad-Staffnixcom-yTzo2Ike",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"AI Native Backend Engineer ( Core Java, 3 Months  contract\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193865-3f8h",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093607-2we0",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Backend Lead",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Backend-Lead-Pune-Chennai-VY-SYSTEMS-PRIVATE-LIMITED-nCUTccjg",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Backend Lead\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193865-9nll",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093607-av3b",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "AI Native Backend Engineer (Core Java, 3 Months  Product company only",
       "company": "Staffnixcom",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/AI-Native-Backend-Engineer-Core-Java-3-Months-Product-company-only-Bengaluru-Bangalore-Chennai-Ahmedabad-Staffnixcom-63gsfNZz",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"AI Native Backend Engineer (Core Java, 3 Months  Product company only\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193865-zhi6",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093606-kdzy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "wordpress developer",
       "company": "Texila American University",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/wordpress-developer-Coimbatore-Texila-American-University-hy1tWhS9",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"wordpress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"wordpress developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193865-zjfv",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093606-1a8z",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Magento Developer",
       "company": "Wedding Wishlist",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Magento-Developer-Chennai-Wedding-Wishlist-WnC86RUg",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Magento\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Magento Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.226Z"
     },
     {
       "id": "rej-1796117193864-fvss",
-=======
-      "checkedAt": "2026-12-03T16:58:07.039Z"
-    },
-    {
-      "id": "rej-1796317093606-8ewm",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "WordPress developer",
       "company": "Earney digital service solutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/WordPress-developer-Chennai-Earney-digital-service-solutions-SGUnlrZI",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"WordPress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"WordPress developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193864-w73m",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093606-i8ut",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Magento 2 Developer",
       "company": "pixel studios - digital agency",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Magento-2-Developer-Chennai-pixel-studios-digital-agency-Bryrjon7",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Magento\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Magento 2 Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193864-49ee",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093606-co8m",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Shopify Developer",
       "company": "One Of Our Premium Clients",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Shopify-Developer-Chennai-People-First-Consultants-j5pQphWB",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Shopify\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Shopify Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193864-2n8e",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093606-dh0e",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Shopify Developer",
       "company": "Kartoffel Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Shopify-Developer-Chennai-Kartoffel-Technologies-8igFolHw",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Shopify\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Shopify Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193863-u3en",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-gmob",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "WordPress Developer",
       "company": "Kopuram Chits Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/WordPress-Developer-Chennai-Kopuram-Chits-Pvt-Ltd-pgjHN6AR",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"WordPress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"WordPress Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193863-lgb9",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-1uok",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "dotNet Developer",
       "company": "LACH Tech Innovation",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/dotNet-Developer-Coimbatore-LACH-Tech-Innovation-er4Qz6oy",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"dotNet\" in title \"dotNet Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193863-7yqc",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-fp9s",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Wordpress Developer",
       "company": "Pinnacle Seven Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Wordpress-Developer-Coimbatore-Pinnacle-Seven-Technologies-sYITAuBK",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Wordpress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Wordpress Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193863-t7va",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-qjyc",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Shopify App Developer",
       "company": "404 DM",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Shopify-App-Developer-Chennai-404-DM-WWkiU72F",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Shopify\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Shopify App Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193862-wyrf",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-a609",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer (Drupal)",
       "company": "Trigyn Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Drupal-Hyderabad-Bengaluru-Bangalore-Chennai-Mumbai-NCR-Delhi-Gurgaon-Noida-Mangalore-Vijayawada-Visakhapatnam-Kochi-Cochin-Kolkata-Pune-Response-Informatics-qSj3NYEf",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Drupal\" CMS/framework role without explicit Laravel or CodeIgniter in title \"PHP Developer (Drupal)\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193862-h78l",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-m149",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Wordpress Developer",
       "company": "iTech India Private Limited",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Wordpress-Developer-Chennai-iTech-India-rBTB1p2q",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Wordpress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Wordpress Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193862-wq1z",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093605-j1vs",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Principal Engineer",
       "company": "Well known food tech brand",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Principal-Engineer-NCR-Delhi-Gurgaon-Noida-Hyderabad-Mumbai-Pune-Chennai-Bengaluru-Bangalore-Kolkata-The-Hub-0zlk9lrT",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Principal Engineer\" in title \"Principal Engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193862-zeku",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093604-potm",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Magento Developer",
       "company": "eNoah iSolution ",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Magento-Developer-Chennai-eNoah-aLxTcEhs",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Magento\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Magento Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193861-w2es",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093604-y4zf",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Software Engineer",
       "company": "Rheo AI Solutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Software-Engineer-Chennai-Rheo-AI-Solutions-AuIpaUa6",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Missing mandatory core skill keywords (PHP, Laravel, CodeIgniter, MySQL, LAMP, REST API) for \"Senior Software Engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193861-104o",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093604-dz4w",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Engineering Manager",
       "company": "netmedscom",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Engineering-Manager-Chennai-Netmeds-com-YtkSe8fr",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Missing mandatory core skill keywords (PHP, Laravel, CodeIgniter, MySQL, LAMP, REST API) for \"Engineering Manager\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193861-zzeb",
-=======
-      "checkedAt": "2026-12-03T16:58:07.038Z"
-    },
-    {
-      "id": "rej-1796317093604-qbio",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Android Developer",
       "company": "Zuan Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Android-Developer-Chennai-Kumbakonam-Zuan-Technology-Solutions-uGwiaosQ",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Android\" in title \"Android Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193861-zkjd",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093604-ysq6",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Wordpress Developer",
       "company": "Distributed Energy",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Wordpress-Developer-Kochi-Cochin-Chennai-Distributed-Energy-Wup7HuBp",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Wordpress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Wordpress Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193860-ch9o",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093604-0tq0",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Wordpress Developer",
       "company": "Payment company",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Wordpress-Developer-Chennai-Jobdost-DNsbQAnr",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Wordpress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Wordpress Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193860-ayp9",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093604-y3l5",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Cloud Technical Architect",
       "company": "Leading Payment Solution Company",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Cloud-Technical-Architect-Chennai-Bengaluru-Bangalore-Pune-Hyderabad-Mumbai-People-First-Consultants-Pvt-Ltd--2nPKYu40",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Architect\" in title \"Cloud Technical Architect\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193860-0m8s",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-vncm",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Cloud Architect",
       "company": "Leading Payment Solution Company",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Cloud-Architect-Chennai-Mumbai-Pune-Hyderabad-Bengaluru-Bangalore-People-First-Consultants-Pvt-Ltd--bt1JJGyr",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Architect\" in title \"Cloud Architect\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193860-mrd7",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-zfa6",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Software Engineer(WordPress HTML)",
       "company": "FSS",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Software-Engineer-WordPress-HTML-Bengaluru-Bangalore-Hyderabad-Chennai-Tirupati-FSS-lRzQu1m8",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"WordPress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Software Engineer(WordPress HTML)\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193859-rxnx",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-x1ju",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Digital XT Architect",
       "company": "Hexaware Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Digital-XT-Architect-Mumbai-Chennai-Bengaluru-Bangalore-Pune-telamonhr-xIMFfOYJ",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Architect\" in title \"Digital XT Architect\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193859-3kpa",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-3ckt",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Wordpress Developer",
       "company": "iCube B2B Solutions Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Wordpress-Developer-Chennai-iCube-B2B-Solutions-Pvt-Ltd-OrLXNsPy",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Wordpress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Wordpress Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193859-hrgi",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-jc7r",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Drupal Developer",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Drupal-Developer-Bengaluru-Bangalore-Mumbai-Gurugram-Pune-Hyderabad-Chennai-NeoGenCode-Technologies-Pvt-Ltd-deQhhrlZ",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"Drupal\" CMS/framework role without explicit Laravel or CodeIgniter in title \"Full Stack Drupal Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.225Z"
     },
     {
       "id": "rej-1796117193859-r4b5",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-cbxf",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Founding Senior Backend Engineer – Node.js & AI-Native",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Founding-Senior-Backend-Engineer-Node-js-AI-Native-Bengaluru-Bangalore-NeoGenCode-Technologies-Pvt-Ltd-6ZphD0qs",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: S_core is 0 (requires PHP, Laravel, CodeIgniter, or MySQL) for \"Founding Senior Backend Engineer – Node.js & AI-Native\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193859-xj0c",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093603-tmcl",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "java developer",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/java-developer-Bengaluru-Bangalore-Hyderabad-VY-SYSTEMS-PRIVATE-LIMITED-YgTCTMrk",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"java\" in title \"java developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193858-ibpu",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093602-8p7e",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Developer",
       "company": "Wissen Technology",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Developer-Bengaluru-Bangalore-Wissen-Technology-ifEQKwX5",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193858-pqm8",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093602-844l",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Staff Engineer",
       "company": "AI Native ERP Platform",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Staff-Engineer-Scaling-Theory-6apWd7ro",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193858-goly",
-=======
-      "checkedAt": "2026-12-03T16:58:07.037Z"
-    },
-    {
-      "id": "rej-1796317093602-pkf9",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java FSD",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-FSD-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-AOc1rMWU",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java FSD\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193858-sx51",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093602-glua",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "JAVA BACKEND DEVELOPER",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/JAVA-BACKEND-DEVELOPER-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-Zw9Ku6nF",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"JAVA\" in title \"JAVA BACKEND DEVELOPER\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193858-bk37",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093602-o48m",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Engineering Manager",
       "company": "AI-first digital marketing and SEO technology company",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Engineering-Manager-Bengaluru-Bangalore-Cutshort-Lightning-8g5eapzZ",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Missing mandatory core skill keywords (PHP, Laravel, CodeIgniter, MySQL, LAMP, REST API) for \"Senior Engineering Manager\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193857-0e5e",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093602-ujdb",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "SDE3 – Data Platform Engineer",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/SDE3-Data-Platform-Engineer-Pune-NeoGenCode-Technologies-Pvt-Ltd-qi8SpHec",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193857-fb1y",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-h0eh",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Tech Lead Kafka",
       "company": "Ennovision Technology Solutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Tech-Lead-Kafka-Ennovision-Technology-Solutions-E5oJ3I5e",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193857-tnja",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-620k",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Software Engineer (Java)",
       "company": "Identity and Access Management Software",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Software-Engineer-Java-Cutshort-Lightning-SMGRL1tF",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193857-x15l",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-83s9",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Boomi developer",
       "company": "Brainstack Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Boomi-developer-Brainstack-Technologies-eU9lXrtS",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193857-4945",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-c6e7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "JAVA BACKEND DEVELOPER",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/JAVA-BACKEND-DEVELOPER-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-wAmI8Eht",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"JAVA\" in title \"JAVA BACKEND DEVELOPER\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193856-1o93",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-3zd3",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Java Developer",
       "company": "Wissen Technology",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Java-Developer-Mumbai-Wissen-Technology-Smx0fyXz",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193856-y5to",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-y27d",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Backend Developer",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Backend-Developer-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-aAtGjn22",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Backend Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193856-11x2",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-n5hi",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Developer – AI & Cucumber",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Developer-AI-Cucumber-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-iMn6fFnP",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Developer – AI & Cucumber\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193856-mh2p",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093601-i15c",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Node.js Developer",
       "company": "Gunpowder Innovations",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Node-js-Developer-Gunpowder-Innovations-GKXiXmK8",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193856-ft78",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-h27h",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "JAVA BACKEND DEVELOPER WITH AI",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/JAVA-BACKEND-DEVELOPER-WITH-AI-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-WlXTzS0B",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"JAVA\" in title \"JAVA BACKEND DEVELOPER WITH AI\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193856-7yul",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-mwpy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Backend Developer/DBA",
       "company": "kanhasoft",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Backend-Developer-DBA-Ahmedabad-kanhasoft-RbeSXDKT",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193855-iwuy",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-jqwq",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Developer Engineer",
       "company": "Wissen Technology",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Developer-Engineer-Mumbai-Wissen-Technology-2piFI1Aa",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193855-h0eu",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-d2ks",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Staff Engineer - Platform",
       "company": "Solarsquare energy pvt ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Staff-Engineer-Platform-Mumbai-Solarsquare-energy-pvt-ltd-C804bMWl",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193855-0wpd",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-fk3f",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Software Engineer",
       "company": "Infinlev Private Limited",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Software-Engineer-Bengaluru-Bangalore-Infinlev-Private-Limited-teFoEsPK",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Missing mandatory core skill keywords (PHP, Laravel, CodeIgniter, MySQL, LAMP, REST API) for \"Senior Software Engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193855-66tr",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-dv82",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Backend Developer",
       "company": "MNC",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Backend-Developer-Bengaluru-Bangalore-Hyderabad-VY-SYSTEMS-PRIVATE-LIMITED-48YOPS6A",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Java Backend Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193855-orc1",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093600-ry27",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Backend Developer",
       "company": "Wissen Technology",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Backend-Developer-Mumbai-Wissen-Technology-OzSequy4",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193855-r2jg",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-blfz",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Backend, Data & ML Developer",
       "company": "Design . Develop . Inspire",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Backend-Data-ML-Developer-Cutshort-Lightning-Xufa68RO",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-jyd0",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-aanp",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "C# / Dot Net Backend Developer",
       "company": "Aasma Technocrats",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/C-Sharp-Dot-Net-Backend-Developer-Aasma-Technocrats-GnbGcn2j",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-bmu1",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-fizy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Principal Backend Engineer",
       "company": "Blitzy",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Principal-Backend-Engineer-Pune-Blitzy-c8rJyh74",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-jrp9",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-ssbo",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Backend Engineer",
       "company": "Blitzy",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Backend-Engineer-Pune-Blitzy-MGF0Z8t9",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-cbcl",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-4sjd",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java backend",
       "company": "telecom",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-backend-Gurugram-Talentojcom-m8t2q6Qi",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-pesy",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-erwf",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Python Developer",
       "company": "Capace Software Private Limited",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Python-Developer-Bengaluru-Bangalore-Capace-Software-Private-Limited-31uCdjao",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Python\" in title \"Senior Python Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-0ta8",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-yotw",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": ".Net Developer",
       "company": "VY SYSTEMS PRIVATE LIMITED",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/-Net-Developer-Bengaluru-Bangalore-VY-SYSTEMS-PRIVATE-LIMITED-0pslJu7j",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \".Net\" in title \".Net Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193854-ga9d",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-hzz7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Java Full Stack Developer – Immediate Joiners",
       "company": "NonStop io Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Java-Full-Stack-Developer-Immediate-Joiners-Pune-NonStop-io-Technologies-Pvt-Ltd-Y3eHZxuZ",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-hc5z",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093599-kwb4",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior .Net Developer",
       "company": "Wissen Technology",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Net-Developer-Pune-Wissen-Technology-5x3JhEji",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-2h7b",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-vr1j",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Staff Engineer",
       "company": "LeadSquared",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Staff-Engineer-Bengaluru-Bangalore-LeadSquared-ytmFJyHG",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Staff Engineer\" in title \"Staff Engineer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-3aib",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-w6vy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Backend Engineer - Java",
       "company": "Cheerio AI",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Backend-Engineer-Java-Bengaluru-Bangalore-Cheerio-AI-Hds6iuU9",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"Java\" in title \"Senior Backend Engineer - Java\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-4tgn",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-hk8t",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Manager- PHP",
       "company": "HONOAI",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Manager-PHP-Gurugram-HONOAI-Nh9cJ4aH",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-s5rj",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-jdvf",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "ChicMic Studios",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Mohali-Chandigarh-ChicMic-IMEmUqHe",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mohali, Chandigarh\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-xn0w",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-8sa7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "BDS Services Pvt Ltd (formerly Balaji Data Solutions)",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Mumbai-BDS-Services-Pvt-Ltd-formerly-Balaji-Data-Solutions--1kc4o5QS",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193853-1wv1",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-eak6",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "Voitekk SoftSol Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Navi-Mumbai-Mumbai-Voitekk-SoftSol-Pvt-Ltd-Bt8PW9n9",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Navi Mumbai, Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.224Z"
     },
     {
       "id": "rej-1796117193852-eoja",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-7tms",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "Eightysix Media",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Kochi-Cochin-Eightysix-Media-hplHRWPj",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Kochi (Cochin)\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193852-0ad7",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093598-utai",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "Conduct Exam",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Rajkot-Conduct-Exam-scoZH5jg",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Rajkot\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193852-ez4e",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-dxj9",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior PHP Developer",
       "company": "ChicMic Studios",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-PHP-Developer-F-273-Phase-8B-Industrial-Area-Sector-74-Sahibzada-Ajit-Singh-Nagar-Punjab-160071-ChicMic-cPHg2iPl",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"F-273, Phase 8B, Industrial Area, Sector 74, Sahibzada Ajit Singh Nagar, Punjab 160071\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193852-j8x0",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-auwz",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "InstaWeb Labs Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Mumbai-InstaWeb-Labs-Pvt-Ltd-pgGaGTfo",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193852-o4uz",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-3f1l",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Sr. PHP Developer",
       "company": "ChicMic LLP ",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Sr-PHP-Developer-Mohali-Chandigarh-ChicMic-LLP--nfiT7eCw",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mohali, Chandigarh\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193852-17hh",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-rbew",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "SuperHuman Race",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Delhi-SuperHuman-Race-Y9YgslqP",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Delhi\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193852-d9mz",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-k4a9",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Laravel",
       "company": "Absolute Web Company Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Vadodara-Absolute-Web-Company-Pvt-Ltd-fE8z5NHH",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Vadodara\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193851-3e36",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-g48m",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Laravel Developer",
       "company": "Mayura Consultancy Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-Mayura-Consultancy-Services-x24trl4b",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193851-wjt0",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-evag",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Laravel Developer",
       "company": "KeyLogic Infotech",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-Surat-KeyLogic-Infotech-INpGtxtJ",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Surat\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193851-o0n2",
-=======
-      "checkedAt": "2026-12-03T16:58:07.036Z"
-    },
-    {
-      "id": "rej-1796317093597-ropy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "Colorgenics Marketing Services Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Noida-Colorgenics-Marketing-Services-Pvt-Ltd-cJlTl1K8",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Noida\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193851-641d",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093597-ptug",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer - Jquery",
       "company": "MIS Work India Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Jquery-Delhi-MIS-Work-India-Pvt-Ltd-b1zbRClh",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Delhi\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193851-57zo",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-9dop",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Laravel Developer",
       "company": "The Unique Culture",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-Plot-No-HIG-414-K-5-Kalinga-Vihar-Bhubaneswar-Odisha-751019-The-Unique-Culture-C1teUn6F",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Plot No - HIG 414, K-5, Kalinga Vihar, Bhubaneswar, Odisha 751019\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193851-okp8",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-29cz",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Fullstack Developer",
       "company": "JoVE",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Fullstack-Developer-JoVE-zbC1XdAm",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-xip2",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-45cg",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Fullstack PHP CodeIgniter developer",
       "company": "Mayura Consultancy Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Fullstack-PHP-CodeIgniter-developer-Mayura-Consultancy-Services-5nzrmKks",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-64bx",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-p5e2",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Wordpress Developer",
       "company": "Navtech",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Wordpress-Developer-Hyderabad-Navtech-wljjutA9",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-7bzn",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-b5dl",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Sr. PHP Developer",
       "company": "Nebula Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Sr-PHP-Developer-Ahmedabad-TIGI-HR-Solution-Pvt-Ltd--WOtDb6Ed",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-x6fp",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-g3za",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Sr. PHP Developer",
       "company": "nebula technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Sr-PHP-Developer-Ahmedabad-TIGI-HR-Solution-Pvt-Ltd--rSx0gfWc",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-abgp",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093596-yafj",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Developer",
       "company": "White Coast Security",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Developer-Dhanbad-White-Coast-Security-xaumWk7x",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Dhanbad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-klxb",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093595-4o07",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Developer",
       "company": "SparrowHost",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Developer-Dhanbad-SparrowHost-0FEzh4Bz",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Dhanbad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-6fil",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093595-unv2",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Codeigniter Developer",
       "company": "Nebula IT Solutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Codeigniter-Developer-Ahmedabad-TIGI-HR-Solution-Pvt-Ltd--e0Pjgxjz",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-jcqw",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093595-rrc3",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "Resources Valley",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Jaipur-Resources-Valley-g6ON8OIm",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Jaipur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193850-m7xy",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093594-9rs8",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "Finch Web tech",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Surat-TIGI-HR-Solution-Pvt-Ltd--BsYer7Sr",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Surat\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193849-wigx",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093594-39xo",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "Finch Web Tech",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-TIGI-HR-Solution-Pvt-Ltd--Qo5u7jBS",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193849-wv8f",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093594-gkt6",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Developer",
       "company": "InfyOm Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Developer-Surat-InfyOm-Technologies-MgyDIGEc",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Surat\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193849-w786",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093594-ht00",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer -Pune",
       "company": "Bynaric Systetm",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Pune-Baner-Pune-Pune-Bynaric-Systetm-DKnOtagO",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Baner, Pune, Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193849-odbd",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093593-kozv",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP (Laravel & CodeIgniter)",
       "company": "Web Brain InfoTech",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-CodeIgniter-Delhi-Web-Brain-InfoTech-nL7btrDd",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Delhi\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.223Z"
     },
     {
       "id": "rej-1796117193849-kvxp",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093593-zh8l",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "appscrip",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Surat-appscrip-qHixZDdD",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Surat\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193849-nv5q",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093593-recr",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "SiGa SYSTEMS PVT. LTD.",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Office-No-101-First-Floor-Metropole-Near-Brt-Bus-Stop-Pune-Maharashtra-411033-SiGa-SYSTEMS-PVT-LTD--Zz96QLk2",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Office No. 101, First Floor, Metropole Near Brt Bus Stop, Pune, Maharashtra 411033\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193849-0xie",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093592-1nkg",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "Deqode",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Mumbai-Deqode-MWM1RMT5",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193849-voho",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093592-vqb5",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "appscrip",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Surat-appscrip-q0Nf5a51",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Surat\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193849-gque",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093592-6ixa",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "appscrip",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Surat-appscrip-6kyk1zmN",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Surat\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-k3w4",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093592-iij5",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior PHP Developer",
       "company": "Incuber Services LLP",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-PHP-Developer-Jaipur-Electronic-Market-Ridhi-Sidhi-Circle-Gopalpura-Mod-Jaipur-rajasthan-Incuber-Services-LLP-qc3OB0YS",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Jaipur Electronic Market, Ridhi Sidhi Circle, Gopalpura Mod, Jaipur, rajasthan\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-jv0v",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093591-bhmc",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Serious And Dedicated Experienced Flutter Developer| Office Work",
       "company": "BrniX Media",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Serious-And-Dedicated-Experienced-Flutter-Developer-Office-Work-Gorakhpur-BrniX-Media-z8IXS1Fu",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gorakhpur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-aq47",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093591-6ode",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer in CodeIgniter",
       "company": "XTec Global",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-in-CodeIgniter-Mohali-Punjab-XTec-Global-jUeaARmj",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mohali, Punjab\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-4ozp",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093591-gf31",
-      "title": "SDE 2: Backend Engineer (Symfony/Laravel)",
-      "company": "Astra Security",
-      "portal": "Cutshort",
-      "originalUrl": "https://cutshort.io/job/SDE-2-Backend-Engineer-Symfony-Laravel-Astra-Security-Er2aTlpP",
-      "status": "LOCATION_MISMATCH",
-      "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093591-wsej",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "SR. Full Stack PHP Developer",
       "company": "Lendingwise",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/SR-Full-Stack-PHP-Developer-Lendingwise-XTSk8NBz",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-7rff",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093590-9gab",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Vue Developer",
       "company": "InstaWP ",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Vue-Developer-InstaWP--n4iOdYNI",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-lpes",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093590-8mej",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP developer",
       "company": "WaysNX Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-developer-Nashik-WaysNX-Technologies-Pvt-Ltd-0oNhxgsb",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Nashik\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-2gfc",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093590-8sei",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP/ Laravel Developer",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-NeoGenCode-Technologies-Pvt-Ltd-W9qqnN6e",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193848-xdb4",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093590-q6za",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Sr. PHP Developer",
       "company": "Sequifi Inc",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Sr-PHP-Developer-Gurugram-TIGI-HR-Solution-Pvt-Ltd--4uPaHujp",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-o1zm",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093589-wz4o",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP/Laravel Developer-Javascript",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-Javascript-Gurugram-NeoGenCode-Technologies-Pvt-Ltd-MEZHhz51",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-8dkw",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093589-85ny",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Sr. Devops Engineer",
       "company": "Tops Infosolutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Sr-Devops-Engineer-Ahmedabad-Tops-Infosolutions-W10r0FEL",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-rtic",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093589-k1fs",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Laravel Developer",
       "company": "InfotechWorks",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Laravel-Developer-Pune-InfotechWorks-8TmwEfBE",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-eqkc",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093589-e8kc",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel & Vue.js Full-Stack Developer",
       "company": "Apothem IT Solutions LLP",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Vue-js-Full-Stack-Developer-Pune-Apothem-IT-Solutions-LLP-9Qh3LWrc",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Pune\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-l40s",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093589-sagp",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP/ Laravel Developer",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-Gurugram-NeoGenCode-Technologies-Pvt-Ltd-SsGjzjg2",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-wp9z",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093589-er3l",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Developer",
       "company": "InstaWeb Labs Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Developer-Mumbai-InstaWeb-Labs-Pvt-Ltd-oJtzUd4q",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-6bme",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-tm48",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP and Laravel Developer",
       "company": "ALEA IT SOLUTIONS",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-and-Laravel-Developer-Raja-park-jaipur-ALEA-IT-SOLUTIONS-mjIhc2Hd",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Raja park jaipur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-7kbp",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-bs6q",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Development Intern",
       "company": "InstaWeb Labs Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Development-Intern-Malad-Mumbai-InstaWeb-Labs-Pvt-Ltd-D4leD6lL",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Malad, Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193847-n1za",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-2azl",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior PHP/Laravel Developer",
       "company": "Virtue Software Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-PHP-Laravel-Developer-Hyderabad-Virtue-Software-Technologies-Pvt-Ltd-CtmuoYo2",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.222Z"
     },
     {
       "id": "rej-1796117193846-fmkv",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-tmfz",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Backend Developer",
       "company": "Bharat Agrolink",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Backend-Developer-Bhopal-Bharat-Agrolink-17FgxQy9",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Bhopal\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-j1qf",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-4aj8",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior PHP Developer",
       "company": "Tops Infosolutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-PHP-Developer-Ahmedabad-Tops-Infosolutions-8gau864n",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-fm77",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-tzjn",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Fullstack Developer",
       "company": "Neenv Financial Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Fullstack-Developer-Mumbai-Neenv-Financial-Technologies-Pvt-Ltd-QGbMBo3X",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-lib5",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-ub6r",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "UNIbizTEC  Univer Solution",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Gurugram-UNIbizTEC-Univer-Solution-F018guod",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-2lu6",
-=======
-      "checkedAt": "2026-12-03T16:58:07.035Z"
-    },
-    {
-      "id": "rej-1796317093588-3wu7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Developer",
       "company": "VerveLogic",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Developer-Jaipur-VerveLogic-c3U5d33O",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Jaipur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
@@ -2750,665 +1594,392 @@
     },
     {
       "id": "rej-1796117193846-6su9",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093587-wa0w",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Junior PHP Developer",
       "company": "Big Rattle Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Junior-PHP-Developer-Mumbai-Big-Rattle-Technologies-JRTmyzyp",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-7447",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093587-1zwq",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior PHP Developer",
       "company": "Big Rattle Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-PHP-Developer-Mumbai-Big-Rattle-Technologies-9T4qKD5P",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-sqyq",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093587-rjm4",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Principal Backend Engineer (AI-Driven)",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Principal-Backend-Engineer-AI-Driven-Chandigarh-NeoGenCode-Technologies-Pvt-Ltd-WAYkhgfH",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Chandigarh\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-0c2f",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093587-osqx",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Intern",
       "company": "Honeybee Digital",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Intern-Honeybee-Digital-bL6RjY1k",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193846-lgy5",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093587-5j08",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Technical Evaluation Engineer",
       "company": "CNV Labs India Pvt Ltd iCloudEMS",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Technical-Evaluation-Engineer-CNV-Labs-India-Pvt-Ltd-iCloudEMS-fHMpLD0X",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-wvn9",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093587-weft",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP laravel developer",
       "company": "Fantasy Fi",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-laravel-developer-Sector-4-faridabad-ballabhgrah-121001-Fantasy-Fi-g0Y6Relh",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Sector 4, faridabad, ballabhgrah, 121001\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-k3bu",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093586-tpe3",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer",
       "company": "Ekostay LLP",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-Mumbai-worli-Ekostay-LLP-awSu8gP7",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Mumbai, worli\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-xjjd",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093586-mf7s",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP and Laravel Developer",
       "company": "Resources Valley",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-and-Laravel-Developer-Jaipur-Resources-Valley-PeRlTCY4",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Jaipur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-lv7v",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093586-qw3s",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Jr PHP Laravel Developer",
       "company": "Bitcot Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Jr-PHP-Laravel-Developer-Indore-Bitcot-Technologies-oeufRPx9",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Indore\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-5nas",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093586-7ded",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Android Developer",
       "company": "Aaizel International Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Android-Developer-Gurugram-Aaizel-International-Technologies-Pvt-Ltd-XMggixxl",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-xk52",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093586-kavv",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Full Stack Developer",
       "company": "Royal IT Park Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Full-Stack-Developer-Hyderabad-Royal-IT-Park-Services-NWCw6dqn",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-vguj",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093585-hdxa",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP Full Stack Developer",
       "company": "Royal IT Park Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Full-Stack-Developer-Royal-IT-Park-Services-LbE4Denx",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-kywf",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093585-hgd5",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP with Drupal",
       "company": "LogIQ Labs Pvt.Ltd.",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-with-Drupal-LogIQ-Labs-Pvt-Ltd--1TNUGKND",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-a9ev",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093585-am8o",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Jr PHP Developer",
       "company": "CNV Labs India Pvt Ltd iCloudEMS",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Jr-PHP-Developer-CNV-Labs-India-Pvt-Ltd-iCloudEMS-ElaGjzH2",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-l4zw",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093585-50l7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer (PHP, WordPress)",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-PHP-WordPress-NeoGenCode-Technologies-Pvt-Ltd-Tn5d85ZG",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-vdad",
-=======
-      "checkedAt": "2026-12-03T16:58:07.034Z"
-    },
-    {
-      "id": "rej-1796317093584-6tkj",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer (React.js / Next.js)",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-React-js-Next-js-Gurugram-NeoGenCode-Technologies-Pvt-Ltd-9Ch1zw0y",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193845-ur5n",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093584-nj55",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Jr. PHP Developer",
       "company": "Bitcot Technologies",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Jr-PHP-Developer-Indore-Bitcot-Technologies-hJWS4D08",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Indore\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.221Z"
     },
     {
       "id": "rej-1796117193844-p708",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093584-4tms",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Tech Assistant Intern - Data Engineering & DevOps (Remote)",
       "company": "Springer Capital",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Tech-Assistant-Intern-Data-Engineering-DevOps-Remote-Springer-Capital-2ao242HR",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-3aea",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093584-an37",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full-Stack Developer (React.js / Next.js + PHP / Node.js)",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-React-js-Next-js-PHP-Node-js-Gurugram-NeoGenCode-Technologies-Pvt-Ltd-IdwiMCh1",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Gurugram\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-ci7r",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093584-0ye2",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer(PHP& Codeigniter/Laravel)",
       "company": "Mayura Consultancy Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-PHP-Codeigniter-Laravel-Mayura-Consultancy-Services-hDCbuMfJ",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-wqwi",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093584-f3q1",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Php developer",
       "company": "P99soft",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Php-developer-Hyderabad-P99soft-G9s7a1AS",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-y8kq",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093583-xivy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "shopify & wordpress developer",
       "company": "IT Path Solutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/shopify-wordpress-developer-Ahmedabad-IT-Path-Solutions-BUGKc9gd",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-85hn",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093583-5ja7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "WordPress & Backend Developer",
       "company": "Web Digital Mantra IT Services Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/WordPress-Backend-Developer-Bengaluru-Bangalore-Web-Digital-Mantra-IT-Services-Pvt-Ltd-oQhkdDNz",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Pure \"WordPress\" CMS/framework role without explicit Laravel or CodeIgniter in title \"WordPress & Backend Developer\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-crz6",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093583-kvk8",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Magento Developer (Magento 2 + PWA)",
       "company": "NeoGenCode Technologies Pvt Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Magento-Developer-Magento-2-PWA-Hyderabad-NeoGenCode-Technologies-Pvt-Ltd-tYGReiMp",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-nu3z",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093583-qhxa",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Engineer",
       "company": "VRIZE",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Engineer-Majoris-Technologies-AnaMWEFN",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-r49n",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093583-usal",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP & Laravel Developer",
       "company": "Mayura Consultancy Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-Laravel-Developer-Mayura-Consultancy-Services-SnNbCDyF",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-dxgq",
-=======
-      "checkedAt": "2026-12-03T16:58:07.033Z"
-    },
-    {
-      "id": "rej-1796317093583-38oy",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Full Stack Developer (PHP/CodeIgniter) with 2 yrs Experience",
       "company": "Mayura Consultancy Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Full-Stack-Developer-PHP-CodeIgniter-with-2-yrs-Experience-Mayura-Consultancy-Services-3pBzeOw7",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-vani",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093583-0v2j",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Junior PHP Developer",
       "company": "CNV AI Labs Inc",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Junior-PHP-Developer-CNV-AI-Labs-Inc-3HCpRTk7",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193844-dmzt",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093583-lzge",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "AI Growth & Full Stack Web Developer",
       "company": "Aryavrat Global Ventures",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/AI-Growth-Full-Stack-Web-Developer-Patna-Danapur-Aryavrat-Global-Ventures-NMameEbP",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Patna, Danapur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193843-6nwb",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-vb2f",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Laravel Developer",
       "company": "Honeybee Digital",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Laravel-Developer-Honeybee-Digital-sRiDYjbj",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193843-ecwz",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-9ar7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "PHP/LARAVEL DEVELOPER",
       "company": "Surya International Enterprise Ltd",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/PHP-LARAVEL-DEVELOPER-Bhubaneswar-Surya-International-Enterprise-Ltd-rhiQ0BD1",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Bhubaneswar\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193843-zvir",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-gpqi",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "FULL STACK DEVELOPER – PHP/PYTHON & REACT.JS",
       "company": "Zealous Healthcare Services",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/FULL-STACK-DEVELOPER-PHP-PYTHON-REACT-JS-Chennai-Zealous-Healthcare-Services-46oRmohw",
       "status": "IRRELEVANT_STACK",
       "rejectReason": "IRRELEVANT_STACK: Excluded keyword \"PYTHON\" in title \"FULL STACK DEVELOPER – PHP/PYTHON & REACT.JS\".",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193843-bnun",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-hoo7",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Product & IT Manager",
       "company": "Resources Valley",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Product-IT-Manager-Jaipur-Resources-Valley-wLRUexOW",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Jaipur\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.220Z"
     },
     {
       "id": "rej-1796117193843-7t3x",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-ticg",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Senior Full Stack Developer",
       "company": "Save",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Senior-Full-Stack-Developer-Hyderabad-Save-8c9eymo9",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Hyderabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.219Z"
     },
     {
       "id": "rej-1796117193843-q7ub",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-v4lb",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "WordPress Developer",
       "company": "Spikegrow",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/WordPress-Developer-Noida-Spikegrow-ycpUsJX0",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Noida\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.219Z"
     },
     {
       "id": "rej-1796117193843-3fno",
-=======
-      "checkedAt": "2026-12-03T16:58:07.032Z"
-    },
-    {
-      "id": "rej-1796317093582-hde2",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "WordPress Developer",
       "company": "Pangolin Marketing",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/WordPress-Developer-Pangolin-Marketing-hSY5nTnk",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.219Z"
     },
     {
       "id": "rej-1796117193843-0gsr",
-=======
-      "checkedAt": "2026-12-03T16:58:07.030Z"
-    },
-    {
-      "id": "rej-1796317093582-bljf",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Junior Laravel (PHP) Developer",
       "company": "SDS softwares",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Junior-Laravel-PHP-Developer-SDS-softwares-hnk8UdKN",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.219Z"
     },
     {
       "id": "rej-1796117193843-98bd",
-=======
-      "checkedAt": "2026-12-03T16:58:07.030Z"
-    },
-    {
-      "id": "rej-1796317093582-2u82",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Wordpress Developer",
       "company": "Tops Infosolutions",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Wordpress-Developer-Ahmedabad-Tops-Infosolutions-BaEnFKN4",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Ahmedabad\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.219Z"
     },
     {
       "id": "rej-1796117193843-ktwr",
-=======
-      "checkedAt": "2026-12-03T16:58:07.030Z"
-    },
-    {
-      "id": "rej-1796317093582-zc9x",
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
       "title": "Junior PHP/Laravel Developer- Education ERP",
       "company": "CNV AI Labs Inc",
       "portal": "Cutshort",
       "originalUrl": "https://cutshort.io/job/Junior-PHP-Laravel-Developer-Education-ERP-CNV-AI-Labs-Inc-EMyARwG0",
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
-<<<<<<< HEAD
       "checkedAt": "2026-12-01T09:26:24.219Z"
     },
     {
@@ -3430,9 +2001,6 @@
       "status": "LOCATION_MISMATCH",
       "rejectReason": "LOCATION_MISMATCH: \"Remote only\" is outside target cities (Coimbatore, Chennai, Bengaluru).",
       "checkedAt": "2026-12-01T09:26:24.219Z"
-=======
-      "checkedAt": "2026-12-03T16:58:07.030Z"
->>>>>>> 1bb9f9904338191a9951a799057311e098e0da73
     }
   ],
   "jobs": [
