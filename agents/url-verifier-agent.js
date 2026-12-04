@@ -490,7 +490,7 @@ async function verifyJobVacancy(jobInput, options = {}) {
 
   // Step B: Pattern validation
   const patternResult = validateDirectVacancyPattern(normalized, portal);
-  const isLikelyRedirectGateway = /\/(?:r|clk|redirect|out|gateway|track|link)\b/i.test(normalized.pathname);
+  const isLikelyRedirectGateway = /\/(?:r|clk|redirect|out|gateway|track|link|goto)\b/i.test(normalized.pathname);
 
   if (!patternResult.isDirect && (!isLikelyRedirectGateway || options.skipLiveCheck)) {
     return {
@@ -752,6 +752,7 @@ async function verifyJobsBatch(jobs, options = {}) {
 
           const enriched = {
             ...job,
+            company: (report.jobSchema?.hiringOrganization?.name) || job.company,
             location: realLocation,
             postedDate: realPostedDate,
             posting_date: realPostedDate,

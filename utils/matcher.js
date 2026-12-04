@@ -132,15 +132,15 @@ function scoreJob(job) {
 
   // Core Framework Overlap (up to 50 pts; S_core tracks PHP, Laravel, CodeIgniter, MySQL)
   const skillKeywords = [
-    { key: 'PHP', weight: 15, isCore: true, match: /\bphp(?:\s*8)?\b/i },
-    { key: 'Laravel', weight: 15, isCore: true, match: /\blaravel(?:\s*\d+)?\b/i },
-    { key: 'CodeIgniter', weight: 15, isCore: true, match: /\bcode\s?igniter(?:\s*[34])?\b/i },
-    { key: 'MySQL', weight: 12, isCore: true, match: /\bmysql\b/i },
-    { key: 'REST API', weight: 10, isCore: false, match: /\brest(?:ful)?\s*api|restful\b/i },
+    { key: 'PHP', weight: 20, isCore: true, match: /\bphp(?:\s*8)?\b/i },
+    { key: 'Laravel', weight: 20, isCore: true, match: /\blaravel(?:\s*\d+)?\b/i },
+    { key: 'CodeIgniter', weight: 18, isCore: true, match: /\bcode\s?igniter(?:\s*[34])?\b/i },
+    { key: 'MySQL', weight: 14, isCore: true, match: /\bmysql\b/i },
+    { key: 'REST API', weight: 12, isCore: false, match: /\brest(?:ful)?\s*api|restful\b/i },
     { key: 'Payment Gateway', weight: 8, isCore: false, match: /payment\s*gateway|stripe|razorpay/i },
     { key: 'ERP', weight: 8, isCore: false, match: /\berp\b|enterprise\s*resource/i },
     { key: 'CRM', weight: 6, isCore: false, match: /\bcrm\b|customer\s*relationship/i },
-    { key: 'React.js', weight: 10, isCore: false, match: /\breact(?:\.js|js)?\b/i }
+    { key: 'React.js', weight: 12, isCore: false, match: /\breact(?:\.js|js)?\b/i }
   ];
 
   let skillPoints = 0;
@@ -182,12 +182,12 @@ function scoreJob(job) {
   // Experience Fit (up to 30 pts)
   if (/4\s*[-–to]\s*6\s*y/i.test(exp) || /5\s*y/i.test(exp) || /4\s*[-–to]\s*6/i.test(fullText)) {
     score += 30;
-  } else if (/3\s*[-–to]\s*[56]\s*y/i.test(exp) || /5\s*\+\s*y/i.test(exp) || /4\s*[-–to]\s*7\s*y/i.test(exp)) {
+  } else if (/3\s*[-–to]\s*[567]\s*y/i.test(exp) || /5\s*\+\s*y/i.test(exp) || /4\s*[-–to]\s*[789]\s*y/i.test(exp) || /senior|lead|sr\.?\s/i.test(title)) {
     score += 26;
-  } else if (/senior|lead/i.test(title)) {
-    score += 24;
+  } else if (/junior|jr\.?|intern|fresher|0\s*[-–to]\s*2/i.test(fullText)) {
+    score += 14;
   } else {
-    score += 20;
+    score += 22;
   }
 
   // Location Fit (up to 20 pts — strictly Coimbatore, Chennai, or Bengaluru verified)

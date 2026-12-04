@@ -39,7 +39,7 @@ const ALLOWED_MANDATORY_KEYWORDS = [
 const GENERIC_TITLE_REGEX = /\b(?:back[- ]?end\s+(?:developer|engineer)|full[- ]?stack\s+(?:developer|engineer)|software\s+(?:engineer|developer)|application\s+developer|web\s+(?:application\s+)?developer)\b/i;
 
 // Non-PHP / unrelated stack & seniority exclusions
-const EXCLUDED_GENERAL_REGEX = /(?:^|[\s(/,|-])(\.net|dotnet|asp\.net|c#|java(?!script)|spring\s?boot|python|django|flask|golang|rust|ruby|rails|ios|android|flutter|data\s?scientist|devops|qa|tester|staff\s?engineer|principal\s?engineer|architect)(?:$|[\s)/,|-])/i;
+const EXCLUDED_GENERAL_REGEX = /(?:^|[\s(/,|-])(\.net|dotnet|asp\.net|c#|java(?!script)|spring\s?boot|python|django|flask|golang|rust|ruby|rails|ios|android|flutter|data\s?scientist|devops|qa|tester|staff\s?engineer|principal\s?engineer|architect|robotics|embedded|firmware|hardware|mechanical|blockchain|solidity|unity|unreal)(?:$|[\s)/,|-])/i;
 
 // Pure CMS / excluded PHP framework exclusions unless title explicitly asks for Laravel or CodeIgniter
 const EXCLUDED_CMS_FRAMEWORK_REGEX = /\b(wordpress|magento|drupal|shopify|cakephp|symfony)\b/i;

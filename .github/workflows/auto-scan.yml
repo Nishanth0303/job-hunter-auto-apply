@@ -34,6 +34,9 @@ jobs:
 
       - name: Run Multi-Portal Job Discovery & Ranking
         run: node scanner.js --run-now --force
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
 
       - name: Sanitize Public Data & Validate JSON
         run: |

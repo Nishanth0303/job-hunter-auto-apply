@@ -19,30 +19,20 @@ const { isAllowedLocation } = require('../utils/location-filter');
 
 const BROWSER_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 
-// Exact 3 Boolean stack + city query templates across all 8 Indian tech portals
-const PORTAL_SITE_PREFIXES = [
-  { portal: 'Naukri', site: 'site:naukri.com/job-listings-' },
-  { portal: 'LinkedIn', site: 'site:linkedin.com/jobs/view/' },
-  { portal: 'Instahyre', site: 'site:instahyre.com/job-' },
-  { portal: 'Cutshort', site: 'site:cutshort.io/job/' },
-  { portal: 'Foundit', site: 'site:foundit.in/job/' },
-  { portal: 'Indeed', site: 'site:in.indeed.com/viewjob' },
-  { portal: 'Hirist', site: 'site:hirist.tech/j/' },
-  { portal: 'Wellfound', site: 'site:wellfound.com/jobs/' }
+// Split city groups for top portals so Coimbatore & Chennai results aren't crowded out by Bengaluru
+const INDEXED_SITE_QUERIES = [
+  { portal: 'Naukri', query: 'site:naukri.com/job-listings- ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai")' },
+  { portal: 'Naukri', query: 'site:naukri.com/job-listings- ("PHP" OR "Laravel" OR "CodeIgniter") ("Bengaluru" OR "Bangalore")' },
+  { portal: 'LinkedIn', query: 'site:linkedin.com/jobs/view/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai")' },
+  { portal: 'LinkedIn', query: 'site:linkedin.com/jobs/view/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Bengaluru" OR "Bangalore")' },
+  { portal: 'Instahyre', query: 'site:instahyre.com/job- ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' },
+  { portal: 'Cutshort', query: 'site:cutshort.io/job/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' },
+  { portal: 'Foundit', query: 'site:foundit.in/job/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' },
+  { portal: 'Indeed', query: 'site:in.indeed.com/viewjob ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' },
+  { portal: 'Hirist', query: 'site:hirist.com/j/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' },
+  { portal: 'Hirist', query: 'site:hirist.tech/j/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' },
+  { portal: 'Wellfound', query: 'site:wellfound.com/jobs/ ("PHP" OR "Laravel" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru" OR "Bangalore")' }
 ];
-
-const STRICT_STACK_QUERY_TEMPLATES = [
-  '("PHP Developer" OR "Laravel Developer" OR "CodeIgniter") ("Coimbatore" OR "Chennai" OR "Bengaluru")',
-  '("PHP" AND ("MySQL" OR "REST API" OR "React")) ("Coimbatore" OR "Chennai" OR "Bengaluru")',
-  '("Full Stack Developer" AND ("PHP" OR "Laravel")) ("Coimbatore" OR "Chennai" OR "Bengaluru")'
-];
-
-const INDEXED_SITE_QUERIES = PORTAL_SITE_PREFIXES.flatMap(({ portal, site }) =>
-  STRICT_STACK_QUERY_TEMPLATES.map(tpl => ({
-    portal,
-    query: `${site} ${tpl}`
-  }))
-);
 
 /**
  * Lightweight .env loader (avoids extra package dependency)
@@ -163,36 +153,61 @@ function isGenericSearchUrl(rawUrl = '') {
  * Parses company & clean title from typical search result titles
  * e.g. "Senior PHP Developer - Razorpay | LinkedIn" or "Backend Engineer at Chargebee - Instahyre"
  */
-function parseSearchResultMetadata(rawTitle = '', snippet = '', portal = '') {
+function parseSearchResultMetadata(rawTitle = '', snippet = '', portal = '', urlHint = '') {
   let cleanTitle = rawTitle
-    .replace(/\s*\|\s*(LinkedIn|Naukri\.com|Naukri|Instahyre|Cutshort|Hirist\.tech|Hirist|Indeed).*$/i, '')
+    .replace(/\s*\|\s*(LinkedIn|Naukri\.com|Naukri|Instahyre|Cutshort|Hirist\.tech|Hirist\.com|Hirist|Indeed).*$/i, '')
+    .replace(/\s*-\s*\d+\s*to\s*\d+\s*years?.*$/i, '')
     .replace(/\s*-\s*(Naukri\.com|Instahyre|Cutshort|Hirist).*$/i, '')
+    .replace(/\s*\.\.\.$/i, '')
     .trim();
 
   let company = '';
-  const atMatch = cleanTitle.match(/^(.+?)\s+at\s+([^-|]+)$/i);
-  const dashMatch = cleanTitle.match(/^(.+?)\s+-\s+([^-|]+?)(?:\s*\([^)]+\))?$/);
+  const jobAtMatch = cleanTitle.match(/^(.+?)\s+job\s+at\s+([^|-]+)$/i);
+  const atMatch = cleanTitle.match(/^(.+?)\s+at\s+([^|-]+)$/i);
   const hiringMatch = cleanTitle.match(/^(.+?)\s+hiring\s+(.+?)(?:\s+in\s+(.+))?$/i);
+  const segments = cleanTitle.split(/\s+-\s+/).map(s => s.trim()).filter(Boolean);
 
-  if (hiringMatch) {
+  const looksLikeCityList = (s) => /^(?:[a-z\s]+,\s*)*?(?:bengaluru|bangalore|chennai|coimbatore|hyderabad|pune|mumbai|delhi|remote)(?:\s*,\s*[a-z\s]+)*$/i.test(s);
+  const looksLikeExp = (s) => /^\d+\s*to\s*\d+\s*years?/i.test(s);
+  const looksLikeJobTitle = (s) => /\b(php|laravel|codeigniter|developer|engineer|programmer|lead|full\s*stack|backend|software)\b/i.test(s);
+
+  if (jobAtMatch) {
+    cleanTitle = jobAtMatch[1].trim();
+    company = jobAtMatch[2].trim();
+  } else if (hiringMatch) {
     company = hiringMatch[1].trim();
     cleanTitle = hiringMatch[2].trim();
   } else if (atMatch) {
     cleanTitle = atMatch[1].trim();
     company = atMatch[2].trim();
-  } else if (dashMatch) {
-    cleanTitle = dashMatch[1].trim();
-    company = dashMatch[2].trim();
+  } else if (segments.length >= 2) {
+    const filtered = segments.filter(seg => !looksLikeExp(seg) && !looksLikeCityList(seg));
+    if (filtered.length >= 2) {
+      if (portal === 'Hirist' && !looksLikeJobTitle(filtered[0])) {
+        company = filtered[0];
+        cleanTitle = filtered.slice(1).join(' - ');
+      } else {
+        cleanTitle = filtered[0];
+        const last = filtered[filtered.length - 1];
+        if (!looksLikeJobTitle(last)) {
+          company = last;
+        }
+      }
+    } else if (filtered.length === 1) {
+      cleanTitle = filtered[0];
+    }
   }
 
   // Fallback company lookup from snippet
-  if (!company && snippet) {
-    const compMatch = snippet.match(/(?:company|at|hiring at|with)\s+([A-Z][A-Za-z0-9.& ]{2,35})/);
-    if (compMatch) company = compMatch[1].trim();
+  if ((!company || looksLikeCityList(company) || looksLikeExp(company)) && snippet) {
+    const compMatch = snippet.match(/(?:at|for)\s+([A-Z][A-Za-z0-9.& ]{2,35}?)(?:\s+in\s+|\s+for\s+|\.|,|\s+-)/);
+    if (compMatch && !looksLikeCityList(compMatch[1])) {
+      company = compMatch[1].trim();
+    }
   }
 
-  // Extract location strictly for target hubs or detected city
-  const combined = `${rawTitle} ${snippet}`;
+  // Extract location strictly for target hubs or detected city (checks title, snippet, and URL slug)
+  const combined = `${rawTitle} ${snippet} ${urlHint.replace(/[-/_]/g, ' ')}`;
   const locHits = [];
   for (const city of [
     'Coimbatore', 'Kovai', 'Saravanampatti', 'Peelamedu',
@@ -225,10 +240,41 @@ function parseSearchResultMetadata(rawTitle = '', snippet = '', portal = '') {
 }
 
 /**
+ * Unwraps Google `/goto?url=...` redirect links returned by Serper API
+ */
+function unwrapGoogleGotoUrl(rawLink = '') {
+  if (!rawLink || !rawLink.includes('google.com/goto')) {
+    return Promise.resolve(rawLink);
+  }
+  return new Promise((resolve) => {
+    try {
+      const u = new URL(rawLink);
+      const req = https.get({
+        hostname: u.hostname,
+        path: u.pathname + u.search,
+        headers: { 'User-Agent': BROWSER_USER_AGENT },
+        timeout: 6000
+      }, (res) => {
+        res.resume();
+        if ([301, 302, 303, 307, 308].includes(res.statusCode) && res.headers.location) {
+          return resolve(res.headers.location);
+        }
+        resolve(rawLink);
+      });
+      req.on('timeout', () => { req.destroy(); resolve(rawLink); });
+      req.on('error', () => resolve(rawLink));
+    } catch (_) {
+      resolve(rawLink);
+    }
+  });
+}
+
+/**
  * Provider 1: Serper.dev Google Search Index API (requires SERPER_API_KEY in .env)
  */
 async function querySerperIndex(siteItem, apiKey) {
-  const payload = JSON.stringify({ q: siteItem.query, gl: 'in', num: 10 });
+  // tbs: 'qdr:m' restricts Google Index results to the past 30 days
+  const payload = JSON.stringify({ q: siteItem.query, gl: 'in', num: 10, tbs: 'qdr:m' });
   const res = await requestUrl('https://google.serper.dev/search', {
     method: 'POST',
     headers: {
@@ -243,23 +289,31 @@ async function querySerperIndex(siteItem, apiKey) {
   try {
     const data = JSON.parse(res.body);
     const organic = Array.isArray(data.organic) ? data.organic : [];
-    return organic
-      .filter(item => item.link && !isGenericSearchUrl(item.link))
-      .map(item => {
-        const meta = parseSearchResultMetadata(item.title || '', item.snippet || '', siteItem.portal);
-        return {
-          title: meta.title,
-          company: meta.company,
-          location: meta.location,
-          url: item.link,
-          postedDate: item.date || meta.postedDate,
-          description: item.snippet || '',
-          portal: siteItem.portal,
-          source: siteItem.portal,
-          discoveredFromIndex: true,
-          indexProvider: 'Serper'
-        };
+    const results = [];
+
+    for (const item of organic) {
+      if (!item.link) continue;
+      const resolvedLink = await unwrapGoogleGotoUrl(item.link);
+      if (!resolvedLink || isGenericSearchUrl(resolvedLink) || resolvedLink.includes('google.com/goto')) {
+        continue;
+      }
+
+      const meta = parseSearchResultMetadata(item.title || '', item.snippet || '', siteItem.portal, resolvedLink);
+      results.push({
+        title: meta.title,
+        company: meta.company,
+        location: meta.location,
+        url: resolvedLink,
+        postedDate: item.date || meta.postedDate,
+        description: item.snippet || '',
+        portal: siteItem.portal,
+        source: siteItem.portal,
+        discoveredFromIndex: true,
+        indexProvider: 'Serper'
       });
+    }
+
+    return results;
   } catch (_) {
     return [];
   }
@@ -692,8 +746,8 @@ async function fetchJoobleAndAdzuna(env) {
   const collected = [];
 
   if (env.JOOBLE_API_KEY) {
-    for (const targetCity of ['Coimbatore', 'Chennai', 'Bengaluru']) {
-      const payload = JSON.stringify({ keywords: 'PHP Laravel', location: targetCity });
+    for (const kw of ['PHP Laravel', 'PHP']) {
+      const payload = JSON.stringify({ keywords: kw, location: 'India' });
       const res = await requestUrl(`https://jooble.org/api/${env.JOOBLE_API_KEY}`, {
         method: 'POST',
         headers: {
@@ -707,18 +761,19 @@ async function fetchJoobleAndAdzuna(env) {
           const data = JSON.parse(res.body);
           for (const item of (data.jobs || [])) {
             if (!item.link || isGenericSearchUrl(item.link)) continue;
-            const loc = item.location || targetCity;
-            if (!isAllowedLocation(loc)) continue;
+            const snippetText = stripHtml(item.snippet || '');
+            const combinedLoc = `${item.location || ''} ${snippetText}`;
+            if (!isAllowedLocation(combinedLoc)) continue;
             collected.push({
               title: item.title,
               company: item.company || 'Jooble Employer',
-              location: loc,
+              location: isAllowedLocation(item.location || '') ? item.location : combinedLoc,
               url: item.link,
               postedDate: item.updated ? item.updated.split('T')[0] : 'Today',
               salary: item.salary || 'Competitive',
               experience: '4–6 Years Exp',
               skills: ['PHP', 'Laravel'],
-              description: stripHtml(item.snippet || ''),
+              description: snippetText,
               portal: item.source || 'Jooble',
               source: item.source || 'Jooble',
               discoveredFromIndex: true
