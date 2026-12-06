@@ -460,6 +460,62 @@
     "rank": 8
   },
   {
+    "job_id": "job-foundit-a355259823",
+    "id": "job-foundit-a355259823",
+    "job_title": "Senior PHP Developer",
+    "title": "Senior PHP Developer",
+    "company": "Onsite Bangalore with 5",
+    "company_name": "Onsite Bangalore with 5",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bengaluru / Bangalore",
+    "portal": "Foundit",
+    "source": "Foundit",
+    "posting_date": "2026-12-05T17:51:28.244Z",
+    "postedDate": "2026-12-05T17:51:28.244Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-12-06",
+    "last_checked_date": "2026-12-06",
+    "job_detail_url": "https://www.foundit.in/job/senior-php-developer-onsite-bangalore-tsi-transworld-systems-inc-bengaluru-bangalore-70142242",
+    "direct_job_post_url": "https://www.foundit.in/job/senior-php-developer-onsite-bangalore-tsi-transworld-systems-inc-bengaluru-bangalore-70142242",
+    "verifiedUrl": "https://www.foundit.in/job/senior-php-developer-onsite-bangalore-tsi-transworld-systems-inc-bengaluru-bangalore-70142242",
+    "application_url": "https://www.foundit.in/job/senior-php-developer-onsite-bangalore-tsi-transworld-systems-inc-bengaluru-bangalore-70142242",
+    "official_application_url": "https://www.foundit.in/job/senior-php-developer-onsite-bangalore-tsi-transworld-systems-inc-bengaluru-bangalore-70142242",
+    "applyUrl": "https://www.foundit.in/job/senior-php-developer-onsite-bangalore-tsi-transworld-systems-inc-bengaluru-bangalore-70142242",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (Foundit HTTP 403). Direct link preserved.",
+    "match_score": 89,
+    "matchScore": 89,
+    "matchTier": "Very Good Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "The Senior PHP/Laravel Developer designs, develops, and optimizes scalable ... jobs in Bengaluru / Bangalore. Senior PHP Developer - Onsite Bangalore.",
+    "fitReason": "Good Match (85%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru / Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Onsite Bangalore with 5 Team,\n\nI am writing to express my strong interest in the Senior PHP Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "MySQL",
+      "REST API"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 9
+  },
+  {
     "job_id": "job-linkedin-56f0c7ec0c",
     "id": "job-linkedin-56f0c7ec0c",
     "job_title": "SENIOR TECHNICAL LEAD - PHP",
@@ -513,7 +569,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-linkedin-315e3d038b",
@@ -569,7 +625,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-linkedin-e736358f21",
@@ -625,7 +681,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-linkedin-6c909103ac",
@@ -681,7 +737,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-linkedin-42cd5508b6",
@@ -737,7 +793,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-linkedin-61f573abb5",
@@ -793,7 +849,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-linkedin-de768ba1f2",
@@ -849,7 +905,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-naukri-7cd68994f7",
@@ -905,7 +961,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-linkedin-624543e203",
@@ -961,7 +1017,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-linkedin-036ca06021",
@@ -975,11 +1031,11 @@
     "location": "Chennai",
     "portal": "LinkedIn",
     "source": "LinkedIn",
-    "posting_date": "2026-11-10T00:00:00.000Z",
-    "postedDate": "2026-11-10T00:00:00.000Z",
-    "posting_age_days": 26,
+    "posting_date": "2026-11-10T09:42:51.000Z",
+    "postedDate": "2026-11-10T09:42:51.000Z",
+    "posting_age_days": 25,
     "is_within_30_days": true,
-    "freshness_label": "26d ago",
+    "freshness_label": "25d ago",
     "first_discovered_date": "2026-12-05",
     "last_checked_date": "2026-12-06",
     "job_detail_url": "https://in.linkedin.com/jobs/view/senior-laravel-php-developer-at-mindzmap-digital-solutions-4489449085",
@@ -1017,7 +1073,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-naukri-ba16e4dc94",
@@ -1067,62 +1123,6 @@
     "unmatchedSkills": [
       "CodeIgniter",
       "MySQL",
-      "REST API"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-hirist-0097416ef7",
-    "id": "job-hirist-0097416ef7",
-    "job_title": "PHP Developer - MySQL/jQuery",
-    "title": "PHP Developer - MySQL/jQuery",
-    "company": "Volody",
-    "company_name": "Volody",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Chennai / Bangalore",
-    "portal": "Hirist",
-    "source": "Hirist",
-    "posting_date": "2026-11-06T00:00:00.000Z",
-    "postedDate": "2026-11-06T00:00:00.000Z",
-    "posting_age_days": 30,
-    "is_within_30_days": true,
-    "freshness_label": "30d ago",
-    "first_discovered_date": "2026-12-04",
-    "last_checked_date": "2026-12-06",
-    "job_detail_url": "https://www.hirist.com/j/volody-php-developer-mysqljquery-2-5-yrs-1620890?ref=red_old",
-    "direct_job_post_url": "https://www.hirist.com/j/volody-php-developer-mysqljquery-2-5-yrs-1620890?ref=red_old",
-    "verifiedUrl": "https://www.hirist.com/j/volody-php-developer-mysqljquery-2-5-yrs-1620890?ref=red_old",
-    "application_url": "https://www.hirist.com/j/volody-php-developer-mysqljquery-2-5-yrs-1620890?ref=red_old",
-    "official_application_url": "https://www.hirist.com/j/volody-php-developer-mysqljquery-2-5-yrs-1620890?ref=red_old",
-    "applyUrl": "https://www.hirist.com/j/volody-php-developer-mysqljquery-2-5-yrs-1620890?ref=red_old",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_REDIRECT",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Hirist vacancy page.",
-    "match_score": 83,
-    "matchScore": 83,
-    "matchTier": "Good Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "PHPLaravelSymfonyCodeIgniter+2. Posted 2 weeks ago. Posted 2 weeks ago ... Hyderabad/Chennai/Bangalore. JavaSpring BootMicroservices ArchitectureAWS ...",
-    "fitReason": "Good Match (75%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Volody Team,\n\nI am writing to express my strong interest in the PHP Developer - MySQL/jQuery position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "MySQL"
-    ],
-    "unmatchedSkills": [
-      "Laravel",
-      "CodeIgniter",
       "REST API"
     ],
     "status": "pending",
