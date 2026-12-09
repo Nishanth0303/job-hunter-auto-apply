@@ -576,6 +576,62 @@
     "rank": 10
   },
   {
+    "job_id": "job-hirist-b8533cb19a",
+    "id": "job-hirist-b8533cb19a",
+    "job_title": "Backend Developer",
+    "title": "Backend Developer",
+    "company": "Backend Developer",
+    "company_name": "Backend Developer",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore",
+    "portal": "Hirist",
+    "source": "Hirist",
+    "posting_date": "2026-12-08T17:18:41.477Z",
+    "postedDate": "2026-12-08T17:18:41.477Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-12-09",
+    "last_checked_date": "2026-12-09",
+    "job_detail_url": "https://www.hirist.com/j/backend-developer-php-laravel-1658958?jobPos=2",
+    "direct_job_post_url": "https://www.hirist.com/j/backend-developer-php-laravel-1658958?jobPos=2",
+    "verifiedUrl": "https://www.hirist.com/j/backend-developer-php-laravel-1658958?jobPos=2",
+    "application_url": "https://www.hirist.com/j/backend-developer-php-laravel-1658958?jobPos=2",
+    "official_application_url": "https://www.hirist.com/j/backend-developer-php-laravel-1658958?jobPos=2",
+    "applyUrl": "https://www.hirist.com/j/backend-developer-php-laravel-1658958?jobPos=2",
+    "recruiterPostUrl": "",
+    "url_verification_status": "VERIFIED_REDIRECT",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct Hirist vacancy page.",
+    "match_score": 89,
+    "matchScore": 89,
+    "matchTier": "Very Good Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "Job Description for Backend Developer - PHP/Laravel in Amoli Talents in Bangalore for (5-10) years of experience. Apply Now!",
+    "fitReason": "Good Match (81%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Backend Developer Team,\n\nI am writing to express my strong interest in the Backend Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "MySQL",
+      "REST API"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 11
+  },
+  {
     "job_id": "job-hirist-f88204c5ea",
     "id": "job-hirist-f88204c5ea",
     "job_title": "Senior PHP Developer",
@@ -629,7 +685,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-foundit-a355259823",
@@ -685,7 +741,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-linkedin-6acb4e2994",
@@ -741,7 +797,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-linkedin-56f0c7ec0c",
@@ -797,7 +853,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-linkedin-315e3d038b",
@@ -813,11 +869,11 @@
     "source": "LinkedIn",
     "posting_date": "2026-11-27T16:17:33.000Z",
     "postedDate": "2026-11-27T16:17:33.000Z",
-    "posting_age_days": 10,
+    "posting_age_days": 11,
     "is_within_30_days": true,
-    "freshness_label": "10d ago",
+    "freshness_label": "11d ago",
     "first_discovered_date": "2026-12-01",
-    "last_checked_date": "2026-12-08",
+    "last_checked_date": "2026-12-09",
     "job_detail_url": "https://in.linkedin.com/jobs/view/software-engineer-php-laravel-at-n-able-4494201551",
     "direct_job_post_url": "https://in.linkedin.com/jobs/view/software-engineer-php-laravel-at-n-able-4494201551",
     "verifiedUrl": "https://in.linkedin.com/jobs/view/software-engineer-php-laravel-at-n-able-4494201551",
@@ -853,7 +909,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-linkedin-e736358f21",
@@ -909,7 +965,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-linkedin-6c909103ac",
@@ -965,7 +1021,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-linkedin-42cd5508b6",
@@ -1021,7 +1077,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-linkedin-61f573abb5",
@@ -1064,62 +1120,6 @@
     "fitReason": "Good Match (85%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
     "gaps": "None significant.",
     "coverNote": "Dear Jobs Team,\n\nI am writing to express my strong interest in the Senior PHP developer at TransUnion position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel"
-    ],
-    "unmatchedSkills": [
-      "CodeIgniter",
-      "MySQL",
-      "REST API"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-linkedin-624543e203",
-    "id": "job-linkedin-624543e203",
-    "job_title": "Technical Lead (PHP, Laravel & Adobe Commerce)",
-    "title": "Technical Lead (PHP, Laravel & Adobe Commerce)",
-    "company": "Brave Bison",
-    "company_name": "Brave Bison",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Bengaluru / Bangalore",
-    "portal": "LinkedIn",
-    "source": "LinkedIn",
-    "posting_date": "2026-11-17T11:37:42.000Z",
-    "postedDate": "2026-11-17T11:37:42.000Z",
-    "posting_age_days": 20,
-    "is_within_30_days": true,
-    "freshness_label": "20d ago",
-    "first_discovered_date": "2026-12-01",
-    "last_checked_date": "2026-12-08",
-    "job_detail_url": "https://in.linkedin.com/jobs/view/technical-lead-php-laravel-adobe-commerce-at-brave-bison-4491160278",
-    "direct_job_post_url": "https://in.linkedin.com/jobs/view/technical-lead-php-laravel-adobe-commerce-at-brave-bison-4491160278",
-    "verifiedUrl": "https://in.linkedin.com/jobs/view/technical-lead-php-laravel-adobe-commerce-at-brave-bison-4491160278",
-    "application_url": "https://in.linkedin.com/jobs/view/technical-lead-php-laravel-adobe-commerce-at-brave-bison-4491160278",
-    "official_application_url": "https://in.linkedin.com/jobs/view/technical-lead-php-laravel-adobe-commerce-at-brave-bison-4491160278",
-    "applyUrl": "https://in.linkedin.com/jobs/view/technical-lead-php-laravel-adobe-commerce-at-brave-bison-4491160278",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct LinkedIn vacancy page.",
-    "match_score": 89,
-    "matchScore": 89,
-    "matchTier": "Very Good Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "Apply for Technical Lead (PHP, Laravel & Adobe Commerce) at Brave Bison in Bengaluru, Karnataka, India. Full ... Bangalore Urban, Karnataka, India 6 days ...",
-    "fitReason": "Good Match (85%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru / Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Brave Bison Team,\n\nI am writing to express my strong interest in the Technical Lead (PHP, Laravel & Adobe Commerce) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "PHP",
       "Laravel"
