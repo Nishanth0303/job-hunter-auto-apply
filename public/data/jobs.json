@@ -343,6 +343,63 @@
     "rank": 6
   },
   {
+    "job_id": "job-naukri-6a50ecd1dd",
+    "id": "job-naukri-6a50ecd1dd",
+    "job_title": "PHP and Laravel engineer",
+    "title": "PHP and Laravel engineer",
+    "company": "Brigosha Technologies",
+    "company_name": "Brigosha Technologies",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bengaluru",
+    "portal": "Naukri",
+    "source": "Naukri",
+    "posting_date": "2026-12-15T22:38:47.941Z",
+    "postedDate": "2026-12-15T22:38:47.941Z",
+    "posting_age_days": 5,
+    "is_within_30_days": true,
+    "freshness_label": "5d ago",
+    "first_discovered_date": "2026-12-21",
+    "last_checked_date": "2026-12-21",
+    "job_detail_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "direct_job_post_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "verifiedUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "application_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "official_application_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "applyUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "recruiterPostUrl": "",
+    "url_verification_status": "VERIFIED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "Job Description for PHP and Laravel engineer in Brigosha Technologies in Bengaluru for 1 to 4 years of experience ... Senior PHP Developer (Laravel / CodeIgniter) ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Brigosha Technologies Team,\n\nI am writing to express my strong interest in the PHP and Laravel engineer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter"
+    ],
+    "unmatchedSkills": [
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 7
+  },
+  {
     "job_id": "job-foundit-f54c141a14",
     "id": "job-foundit-f54c141a14",
     "job_title": "Senior PHP Developer with 4",
@@ -398,7 +455,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
+    "rank": 8
   },
   {
     "job_id": "job-linkedin-52a982902d",
@@ -418,7 +475,7 @@
     "is_within_30_days": true,
     "freshness_label": "7d ago",
     "first_discovered_date": "2026-12-07",
-    "last_checked_date": "2026-12-20",
+    "last_checked_date": "2026-12-21",
     "job_detail_url": "https://in.linkedin.com/jobs/view/technical-lead-php-at-happiest-minds-technologies-4501930213",
     "direct_job_post_url": "https://in.linkedin.com/jobs/view/technical-lead-php-at-happiest-minds-technologies-4501930213",
     "verifiedUrl": "https://in.linkedin.com/jobs/view/technical-lead-php-at-happiest-minds-technologies-4501930213",
@@ -456,7 +513,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-naukri-340961cd86",
@@ -513,7 +570,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-naukri-57270c3c20",
@@ -571,7 +628,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-hirist-93a9926233",
@@ -629,7 +686,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-naukri-d88ae6b191",
@@ -686,7 +743,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-hirist-4cefd5b87f",
@@ -707,14 +764,14 @@
     "freshness_label": "15d ago",
     "first_discovered_date": "2026-12-19",
     "last_checked_date": "2026-12-21",
-    "job_detail_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "direct_job_post_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "verifiedUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "official_application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "applyUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
+    "job_detail_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "direct_job_post_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "verifiedUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "official_application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "applyUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
     "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
+    "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
     "is_job_active": "active",
     "verification_notes": "Agent 5: Verified live HTTP 200 direct Hirist vacancy page.",
@@ -744,7 +801,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-naukri-8ea733c871",
@@ -803,7 +860,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-naukri-f41002d709",
@@ -861,7 +918,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-naukri-d28ea36373",
@@ -919,7 +976,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-hirist-76c346e4cc",
@@ -977,7 +1034,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-naukri-dbc7f7959f",
@@ -1035,7 +1092,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-naukri-102f02fa7c",
@@ -1088,63 +1145,6 @@
       "REST API",
       "Payment Gateway",
       "ERP"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-naukri-19da03d367",
-    "id": "job-naukri-19da03d367",
-    "job_title": "Laravel Developer",
-    "title": "Laravel Developer",
-    "company": "Integrity Technologies And",
-    "company_name": "Integrity Technologies And",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Chennai / Pune",
-    "portal": "Naukri",
-    "source": "Naukri",
-    "posting_date": "2026-11-27T00:00:00.000Z",
-    "postedDate": "2026-11-27T00:00:00.000Z",
-    "posting_age_days": 24,
-    "is_within_30_days": true,
-    "freshness_label": "24d ago",
-    "first_discovered_date": "2026-12-14",
-    "last_checked_date": "2026-12-15",
-    "job_detail_url": "https://www.naukri.com/job-listings-laravel-developer-integrity-technologies-and-services-pune-swargate-1-to-2-years-271126918508",
-    "direct_job_post_url": "https://www.naukri.com/job-listings-laravel-developer-integrity-technologies-and-services-pune-swargate-1-to-2-years-271126918508",
-    "verifiedUrl": "https://www.naukri.com/job-listings-laravel-developer-integrity-technologies-and-services-pune-swargate-1-to-2-years-271126918508",
-    "application_url": "https://www.naukri.com/job-listings-laravel-developer-integrity-technologies-and-services-pune-swargate-1-to-2-years-271126918508",
-    "official_application_url": "https://www.naukri.com/job-listings-laravel-developer-integrity-technologies-and-services-pune-swargate-1-to-2-years-271126918508",
-    "applyUrl": "https://www.naukri.com/job-listings-laravel-developer-integrity-technologies-and-services-pune-swargate-1-to-2-years-271126918508",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "Jobs in Chennai · Jobs in Pune. Companies. Explore categories. Unicorn ... CakePHP · PHP Laravel · Laravel · LAMP · PHP Codeigniter · Codeigniter · Basic · PHP.",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Pune. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Integrity Technologies And Team,\n\nI am writing to express my strong interest in the Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter"
-    ],
-    "unmatchedSkills": [
-      "MySQL",
-      "REST API",
-      "Payment Gateway"
     ],
     "status": "pending",
     "appliedDate": null,
