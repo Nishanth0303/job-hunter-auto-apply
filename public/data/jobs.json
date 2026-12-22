@@ -1,5 +1,62 @@
 [
   {
+    "job_id": "job-linkedin-c954ebbeb1",
+    "id": "job-linkedin-c954ebbeb1",
+    "job_title": "Web App Developer",
+    "title": "Web App Developer",
+    "company": "GreatWorks Technologies",
+    "company_name": "GreatWorks Technologies",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Chennai",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-12-21T16:44:03.541Z",
+    "postedDate": "2026-12-21T16:44:03.541Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-12-22",
+    "last_checked_date": "2026-12-22",
+    "job_detail_url": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
+    "direct_job_post_url": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
+    "verifiedUrl": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
+    "application_url": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
+    "official_application_url": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
+    "applyUrl": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "Application Developer Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/application-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "Apply for Web App Developer at GreatWorks Technologies in Chennai, Tamil Nadu, India ... Experience with modern PHP frameworks like Laravel and CodeIgniter. Hands ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: Application Developer Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear GreatWorks Technologies Team,\n\nI am writing to express my strong interest in the Web App Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/application-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter"
+    ],
+    "unmatchedSkills": [
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 1
+  },
+  {
     "job_id": "job-foundit-a63899d27d",
     "id": "job-foundit-a63899d27d",
     "job_title": "PHP Developer with 0 - 1 Years of Experience",
@@ -13,11 +70,11 @@
     "source": "Foundit",
     "posting_date": "2026-12-20T12:34:59.453Z",
     "postedDate": "2026-12-20T12:34:59.453Z",
-    "posting_age_days": 0,
+    "posting_age_days": 1,
     "is_within_30_days": true,
-    "freshness_label": "Today",
+    "freshness_label": "Yesterday",
     "first_discovered_date": "2026-12-20",
-    "last_checked_date": "2026-12-21",
+    "last_checked_date": "2026-12-22",
     "job_detail_url": "https://www.foundit.in/job/php-developer-jayam-web-solutions-pvt-ltd-chennai-70384849",
     "direct_job_post_url": "https://www.foundit.in/job/php-developer-jayam-web-solutions-pvt-ltd-chennai-70384849",
     "verifiedUrl": "https://www.foundit.in/job/php-developer-jayam-web-solutions-pvt-ltd-chennai-70384849",
@@ -55,7 +112,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 1
+    "rank": 2
   },
   {
     "job_id": "job-cutshort-f9b8050457",
@@ -71,9 +128,9 @@
     "source": "Cutshort",
     "posting_date": "2026-12-18T11:32:15.503Z",
     "postedDate": "2026-12-18T11:32:15.503Z",
-    "posting_age_days": 2,
+    "posting_age_days": 3,
     "is_within_30_days": true,
-    "freshness_label": "2d ago",
+    "freshness_label": "3d ago",
     "first_discovered_date": "2026-12-19",
     "last_checked_date": "2026-12-21",
     "job_detail_url": "https://cutshort.io/job/Fullstack-AI-Engineer-Bengaluru-Bangalore-Codemind-Staffing-Solutions-Iti0S07w",
@@ -112,7 +169,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 2
+    "rank": 3
   },
   {
     "job_id": "job-linkedin-23d9ce7853",
@@ -128,9 +185,9 @@
     "source": "LinkedIn",
     "posting_date": "2026-12-18T21:34:59.453Z",
     "postedDate": "2026-12-18T21:34:59.453Z",
-    "posting_age_days": 2,
+    "posting_age_days": 3,
     "is_within_30_days": true,
-    "freshness_label": "2d ago",
+    "freshness_label": "3d ago",
     "first_discovered_date": "2026-12-20",
     "last_checked_date": "2026-12-22",
     "job_detail_url": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
@@ -169,7 +226,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 3
+    "rank": 4
   },
   {
     "job_id": "job-foundit-b2b5fc66a1",
@@ -185,9 +242,9 @@
     "source": "Foundit",
     "posting_date": "2026-12-17T14:59:05.378Z",
     "postedDate": "2026-12-17T14:59:05.378Z",
-    "posting_age_days": 3,
+    "posting_age_days": 4,
     "is_within_30_days": true,
-    "freshness_label": "3d ago",
+    "freshness_label": "4d ago",
     "first_discovered_date": "2026-12-19",
     "last_checked_date": "2026-12-19",
     "job_detail_url": "https://www.foundit.in/job/php-engineer-remote-crewlia-india-70337603",
@@ -226,7 +283,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 4
+    "rank": 5
   },
   {
     "job_id": "job-naukri-07665dc5c3",
@@ -242,9 +299,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-17T15:13:56.371Z",
     "postedDate": "2026-12-17T15:13:56.371Z",
-    "posting_age_days": 3,
+    "posting_age_days": 4,
     "is_within_30_days": true,
-    "freshness_label": "3d ago",
+    "freshness_label": "4d ago",
     "first_discovered_date": "2026-12-21",
     "last_checked_date": "2026-12-21",
     "job_detail_url": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
@@ -283,7 +340,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 5
+    "rank": 6
   },
   {
     "job_id": "job-instahyre-d32b1d4ed7",
@@ -299,9 +356,9 @@
     "source": "Instahyre",
     "posting_date": "2026-12-15T19:32:07.998Z",
     "postedDate": "2026-12-15T19:32:07.998Z",
-    "posting_age_days": 5,
+    "posting_age_days": 6,
     "is_within_30_days": true,
-    "freshness_label": "5d ago",
+    "freshness_label": "6d ago",
     "first_discovered_date": "2026-12-16",
     "last_checked_date": "2026-12-21",
     "job_detail_url": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
@@ -340,7 +397,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 6
+    "rank": 7
   },
   {
     "job_id": "job-naukri-6a50ecd1dd",
@@ -356,11 +413,11 @@
     "source": "Naukri",
     "posting_date": "2026-12-15T22:38:47.941Z",
     "postedDate": "2026-12-15T22:38:47.941Z",
-    "posting_age_days": 5,
+    "posting_age_days": 6,
     "is_within_30_days": true,
-    "freshness_label": "5d ago",
+    "freshness_label": "6d ago",
     "first_discovered_date": "2026-12-21",
-    "last_checked_date": "2026-12-21",
+    "last_checked_date": "2026-12-22",
     "job_detail_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
     "direct_job_post_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
     "verifiedUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
@@ -397,7 +454,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
+    "rank": 8
   },
   {
     "job_id": "job-foundit-f54c141a14",
@@ -413,9 +470,9 @@
     "source": "Foundit",
     "posting_date": "2026-12-14T09:46:07.532Z",
     "postedDate": "2026-12-14T09:46:07.532Z",
-    "posting_age_days": 6,
+    "posting_age_days": 7,
     "is_within_30_days": true,
-    "freshness_label": "6d ago",
+    "freshness_label": "7d ago",
     "first_discovered_date": "2026-12-17",
     "last_checked_date": "2026-12-19",
     "job_detail_url": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
@@ -455,7 +512,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-linkedin-52a982902d",
@@ -469,11 +526,11 @@
     "location": "Bengaluru",
     "portal": "LinkedIn",
     "source": "LinkedIn",
-    "posting_date": "2026-12-13T21:34:59.453Z",
-    "postedDate": "2026-12-13T21:34:59.453Z",
-    "posting_age_days": 7,
+    "posting_date": "2026-12-13T00:00:00.000Z",
+    "postedDate": "2026-12-13T00:00:00.000Z",
+    "posting_age_days": 9,
     "is_within_30_days": true,
-    "freshness_label": "7d ago",
+    "freshness_label": "9d ago",
     "first_discovered_date": "2026-12-07",
     "last_checked_date": "2026-12-22",
     "job_detail_url": "https://in.linkedin.com/jobs/view/technical-lead-php-at-happiest-minds-technologies-4501930213",
@@ -483,10 +540,10 @@
     "official_application_url": "https://in.linkedin.com/jobs/view/technical-lead-php-at-happiest-minds-technologies-4501930213",
     "applyUrl": "https://in.linkedin.com/jobs/view/technical-lead-php-at-happiest-minds-technologies-4501930213",
     "recruiterPostUrl": "",
-    "url_verification_status": "INDEXED_DIRECT_URL",
+    "url_verification_status": "VERIFIED_DIRECT_URL",
     "is_individual_job_page": true,
     "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct LinkedIn vacancy page.",
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -513,7 +570,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-naukri-340961cd86",
@@ -529,9 +586,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-11T08:32:07.998Z",
     "postedDate": "2026-12-11T08:32:07.998Z",
-    "posting_age_days": 9,
+    "posting_age_days": 10,
     "is_within_30_days": true,
-    "freshness_label": "9d ago",
+    "freshness_label": "10d ago",
     "first_discovered_date": "2026-12-16",
     "last_checked_date": "2026-12-16",
     "job_detail_url": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
@@ -570,7 +627,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-naukri-57270c3c20",
@@ -586,9 +643,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-09T07:33:32.388Z",
     "postedDate": "2026-12-09T07:33:32.388Z",
-    "posting_age_days": 11,
+    "posting_age_days": 12,
     "is_within_30_days": true,
-    "freshness_label": "11d ago",
+    "freshness_label": "12d ago",
     "first_discovered_date": "2026-12-13",
     "last_checked_date": "2026-12-13",
     "job_detail_url": "https://www.naukri.com/job-listings-laravel-developer-iotivity-communications-kolkata-2-to-6-years-091226030920",
@@ -628,7 +685,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-hirist-93a9926233",
@@ -644,9 +701,9 @@
     "source": "Hirist",
     "posting_date": "2026-12-08T15:25:21.834Z",
     "postedDate": "2026-12-08T15:25:21.834Z",
-    "posting_age_days": 12,
+    "posting_age_days": 13,
     "is_within_30_days": true,
-    "freshness_label": "12d ago",
+    "freshness_label": "13d ago",
     "first_discovered_date": "2026-12-01",
     "last_checked_date": "2026-12-15",
     "job_detail_url": "https://www.hirist.com/j/php-developer-laravel-symfony-1681873?jobPos=6",
@@ -686,7 +743,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-naukri-d88ae6b191",
@@ -702,9 +759,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-09T00:00:00.000Z",
     "postedDate": "2026-12-09T00:00:00.000Z",
-    "posting_age_days": 12,
+    "posting_age_days": 13,
     "is_within_30_days": true,
-    "freshness_label": "12d ago",
+    "freshness_label": "13d ago",
     "first_discovered_date": "2026-12-16",
     "last_checked_date": "2026-12-19",
     "job_detail_url": "https://www.naukri.com/job-listings-laravel-developer-mallow-technologies-karur-coimbatore-2-to-4-years-091226006066",
@@ -743,7 +800,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-hirist-4cefd5b87f",
@@ -759,9 +816,9 @@
     "source": "Hirist",
     "posting_date": "2026-12-06T00:00:00.000Z",
     "postedDate": "2026-12-06T00:00:00.000Z",
-    "posting_age_days": 15,
+    "posting_age_days": 16,
     "is_within_30_days": true,
-    "freshness_label": "15d ago",
+    "freshness_label": "16d ago",
     "first_discovered_date": "2026-12-19",
     "last_checked_date": "2026-12-21",
     "job_detail_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
@@ -801,7 +858,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-naukri-8ea733c871",
@@ -817,9 +874,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-02T00:01:47.359Z",
     "postedDate": "2026-12-02T00:01:47.359Z",
-    "posting_age_days": 18,
+    "posting_age_days": 19,
     "is_within_30_days": true,
-    "freshness_label": "18d ago",
+    "freshness_label": "19d ago",
     "first_discovered_date": "2026-12-04",
     "last_checked_date": "2026-12-07",
     "job_detail_url": "https://www.naukri.com/job-listings-software-engineer-full-stack-php-node-mars-web-solution-bengaluru-2-to-3-years-021226500804",
@@ -860,7 +917,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-naukri-f41002d709",
@@ -876,9 +933,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-02T00:00:00.000Z",
     "postedDate": "2026-12-02T00:00:00.000Z",
-    "posting_age_days": 19,
+    "posting_age_days": 20,
     "is_within_30_days": true,
-    "freshness_label": "19d ago",
+    "freshness_label": "20d ago",
     "first_discovered_date": "2026-12-14",
     "last_checked_date": "2026-12-20",
     "job_detail_url": "https://www.naukri.com/job-listings-php-web-developer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-4-years-021226011513",
@@ -918,7 +975,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-naukri-d28ea36373",
@@ -934,9 +991,9 @@
     "source": "Naukri",
     "posting_date": "2026-12-01T00:00:00.000Z",
     "postedDate": "2026-12-01T00:00:00.000Z",
-    "posting_age_days": 20,
+    "posting_age_days": 21,
     "is_within_30_days": true,
-    "freshness_label": "20d ago",
+    "freshness_label": "21d ago",
     "first_discovered_date": "2026-12-15",
     "last_checked_date": "2026-12-20",
     "job_detail_url": "https://www.naukri.com/job-listings-php-lead-sg-india-bengaluru-8-to-12-years-011226020759?xp=16&px=1",
@@ -976,7 +1033,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-hirist-76c346e4cc",
@@ -1034,7 +1091,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-naukri-dbc7f7959f",
@@ -1050,9 +1107,9 @@
     "source": "Naukri",
     "posting_date": "2026-11-27T00:00:00.000Z",
     "postedDate": "2026-11-27T00:00:00.000Z",
-    "posting_age_days": 24,
+    "posting_age_days": 25,
     "is_within_30_days": true,
-    "freshness_label": "24d ago",
+    "freshness_label": "25d ago",
     "first_discovered_date": "2026-12-01",
     "last_checked_date": "2026-12-20",
     "job_detail_url": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
@@ -1077,64 +1134,6 @@
     "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru. Recommended Resume: PHP + React / Full Stack Resume.",
     "gaps": "None significant.",
     "coverNote": "Dear Adwest Digital Team,\n\nI am writing to express my strong interest in the PHP Developers position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter",
-      "MySQL"
-    ],
-    "unmatchedSkills": [
-      "REST API",
-      "Payment Gateway",
-      "ERP"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-naukri-102f02fa7c",
-    "id": "job-naukri-102f02fa7c",
-    "job_title": "Laravel / Vue JS Developer",
-    "title": "Laravel / Vue JS Developer",
-    "company": "Araneux Systems",
-    "company_name": "Araneux Systems",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Chennai",
-    "portal": "Naukri",
-    "source": "Naukri",
-    "posting_date": "2026-11-27T00:00:00.000Z",
-    "postedDate": "2026-11-27T00:00:00.000Z",
-    "posting_age_days": 24,
-    "is_within_30_days": true,
-    "freshness_label": "24d ago",
-    "first_discovered_date": "2026-12-13",
-    "last_checked_date": "2026-12-14",
-    "job_detail_url": "https://www.naukri.com/job-listings-laravel-vue-js-developer-araneux-systems-surat-1-to-3-years-271126920123",
-    "direct_job_post_url": "https://www.naukri.com/job-listings-laravel-vue-js-developer-araneux-systems-surat-1-to-3-years-271126920123",
-    "verifiedUrl": "https://www.naukri.com/job-listings-laravel-vue-js-developer-araneux-systems-surat-1-to-3-years-271126920123",
-    "application_url": "https://www.naukri.com/job-listings-laravel-vue-js-developer-araneux-systems-surat-1-to-3-years-271126920123",
-    "official_application_url": "https://www.naukri.com/job-listings-laravel-vue-js-developer-araneux-systems-surat-1-to-3-years-271126920123",
-    "applyUrl": "https://www.naukri.com/job-listings-laravel-vue-js-developer-araneux-systems-surat-1-to-3-years-271126920123",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "PHP Laravel · Codeigniter · MySQL · PHP Development · Development · PHP · Laravel ... location Chennai(Teynampet). experience 1-4 Yrs. salary 2.5-6.5 Lacs PA.",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Araneux Systems Team,\n\nI am writing to express my strong interest in the Laravel / Vue JS Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "PHP",
       "Laravel",
