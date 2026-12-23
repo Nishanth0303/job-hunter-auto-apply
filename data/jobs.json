@@ -1,5 +1,62 @@
 [
   {
+    "job_id": "job-naukri-8f964888a3",
+    "id": "job-naukri-8f964888a3",
+    "job_title": "PHP Developer (Twig)",
+    "title": "PHP Developer (Twig)",
+    "company": "Naukri Employer",
+    "company_name": "Naukri Employer",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Chennai / Bengaluru",
+    "portal": "Naukri",
+    "source": "Naukri",
+    "posting_date": "2026-12-21T20:40:16.739Z",
+    "postedDate": "2026-12-21T20:40:16.739Z",
+    "posting_age_days": 1,
+    "is_within_30_days": true,
+    "freshness_label": "Yesterday",
+    "first_discovered_date": "2026-12-23",
+    "last_checked_date": "2026-12-23",
+    "job_detail_url": "https://www.naukri.com/job-listings-php-developer-twig-elabs-infotech-pune-chennai-bengaluru-6-to-9-years-211226022890",
+    "direct_job_post_url": "https://www.naukri.com/job-listings-php-developer-twig-elabs-infotech-pune-chennai-bengaluru-6-to-9-years-211226022890",
+    "verifiedUrl": "https://www.naukri.com/job-listings-php-developer-twig-elabs-infotech-pune-chennai-bengaluru-6-to-9-years-211226022890",
+    "application_url": "https://www.naukri.com/job-listings-php-developer-twig-elabs-infotech-pune-chennai-bengaluru-6-to-9-years-211226022890",
+    "official_application_url": "https://www.naukri.com/job-listings-php-developer-twig-elabs-infotech-pune-chennai-bengaluru-6-to-9-years-211226022890",
+    "applyUrl": "https://www.naukri.com/job-listings-php-developer-twig-elabs-infotech-pune-chennai-bengaluru-6-to-9-years-211226022890",
+    "recruiterPostUrl": "",
+    "url_verification_status": "VERIFIED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "... Chennai for 6 to ... Ajax · API · PHP · Integration · Backend · Javascript · Codeigniter framework · Development. New. Aphro ECS logo. PHP/ Laravel Developer.",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Bengaluru. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Naukri Employer Team,\n\nI am writing to express my strong interest in the PHP Developer (Twig) position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter"
+    ],
+    "unmatchedSkills": [
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 1
+  },
+  {
     "job_id": "job-foundit-a63899d27d",
     "id": "job-foundit-a63899d27d",
     "job_title": "PHP Developer with 0 - 1 Years of Experience",
@@ -55,7 +112,64 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 1
+    "rank": 2
+  },
+  {
+    "job_id": "job-foundit-ebd76a0cb5",
+    "id": "job-foundit-ebd76a0cb5",
+    "job_title": "Software Engineer (5+ Years in Full Stack Development",
+    "title": "Software Engineer (5+ Years in Full Stack Development",
+    "company": "Foundit Employer",
+    "company_name": "Foundit Employer",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bengaluru / Bangalore",
+    "portal": "Foundit",
+    "source": "Foundit",
+    "posting_date": "2026-12-19T20:40:16.739Z",
+    "postedDate": "2026-12-19T20:40:16.739Z",
+    "posting_age_days": 3,
+    "is_within_30_days": true,
+    "freshness_label": "3d ago",
+    "first_discovered_date": "2026-12-23",
+    "last_checked_date": "2026-12-23",
+    "job_detail_url": "https://www.foundit.in/job/software-engineer-5-years-in-full-stack-development-with-php-mysql-assurant-bengaluru-bangalore-70372672",
+    "direct_job_post_url": "https://www.foundit.in/job/software-engineer-5-years-in-full-stack-development-with-php-mysql-assurant-bengaluru-bangalore-70372672",
+    "verifiedUrl": "https://www.foundit.in/job/software-engineer-5-years-in-full-stack-development-with-php-mysql-assurant-bengaluru-bangalore-70372672",
+    "application_url": "https://www.foundit.in/job/software-engineer-5-years-in-full-stack-development-with-php-mysql-assurant-bengaluru-bangalore-70372672",
+    "official_application_url": "https://www.foundit.in/job/software-engineer-5-years-in-full-stack-development-with-php-mysql-assurant-bengaluru-bangalore-70372672",
+    "applyUrl": "https://www.foundit.in/job/software-engineer-5-years-in-full-stack-development-with-php-mysql-assurant-bengaluru-bangalore-70372672",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (Foundit HTTP 403). Direct link preserved.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP + React / Full Stack Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "... PHP, MySQL) with 5 - 7 Years of Experience in Bengaluru / Bangalore,India ... Hands-on experience with at least one PHP framework such as Laravel, Symfony, or ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru / Bangalore. Recommended Resume: PHP + React / Full Stack Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Foundit Employer Team,\n\nI am writing to express my strong interest in the Software Engineer (5+ Years in Full Stack Development position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "MySQL"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 3
   },
   {
     "job_id": "job-cutshort-f9b8050457",
@@ -112,7 +226,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 2
+    "rank": 4
   },
   {
     "job_id": "job-linkedin-23d9ce7853",
@@ -169,7 +283,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 3
+    "rank": 5
   },
   {
     "job_id": "job-linkedin-f8ee99e252",
@@ -227,7 +341,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 4
+    "rank": 6
   },
   {
     "job_id": "job-foundit-b2b5fc66a1",
@@ -284,7 +398,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 5
+    "rank": 7
   },
   {
     "job_id": "job-naukri-07665dc5c3",
@@ -341,7 +455,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 6
+    "rank": 8
   },
   {
     "job_id": "job-instahyre-d32b1d4ed7",
@@ -398,64 +512,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
-  },
-  {
-    "job_id": "job-naukri-6a50ecd1dd",
-    "id": "job-naukri-6a50ecd1dd",
-    "job_title": "PHP and Laravel engineer",
-    "title": "PHP and Laravel engineer",
-    "company": "Brigosha Technologies",
-    "company_name": "Brigosha Technologies",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Bengaluru",
-    "portal": "Naukri",
-    "source": "Naukri",
-    "posting_date": "2026-12-15T05:58:15.437Z",
-    "postedDate": "2026-12-15T05:58:15.437Z",
-    "posting_age_days": 7,
-    "is_within_30_days": true,
-    "freshness_label": "7d ago",
-    "first_discovered_date": "2026-12-21",
-    "last_checked_date": "2026-12-23",
-    "job_detail_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
-    "direct_job_post_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
-    "verifiedUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
-    "application_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
-    "official_application_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
-    "applyUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "Job Description for PHP and Laravel engineer in Brigosha Technologies in Bengaluru for 1 to 4 years of experience ... Senior PHP Developer (Laravel / CodeIgniter) ...",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Brigosha Technologies Team,\n\nI am writing to express my strong interest in the PHP and Laravel engineer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter"
-    ],
-    "unmatchedSkills": [
-      "MySQL",
-      "REST API",
-      "Payment Gateway"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-foundit-f54c141a14",
@@ -513,7 +570,64 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
+  },
+  {
+    "job_id": "job-naukri-6a50ecd1dd",
+    "id": "job-naukri-6a50ecd1dd",
+    "job_title": "PHP and Laravel engineer",
+    "title": "PHP and Laravel engineer",
+    "company": "Brigosha Technologies",
+    "company_name": "Brigosha Technologies",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bengaluru",
+    "portal": "Naukri",
+    "source": "Naukri",
+    "posting_date": "2026-12-15T00:00:00.000Z",
+    "postedDate": "2026-12-15T00:00:00.000Z",
+    "posting_age_days": 8,
+    "is_within_30_days": true,
+    "freshness_label": "8d ago",
+    "first_discovered_date": "2026-12-21",
+    "last_checked_date": "2026-12-23",
+    "job_detail_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "direct_job_post_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "verifiedUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "application_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "official_application_url": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "applyUrl": "https://www.naukri.com/job-listings-php-and-laravel-engineer-brigosha-technologies-bengaluru-1-to-4-years-141226502670?xp=12&px=1",
+    "recruiterPostUrl": "",
+    "url_verification_status": "VERIFIED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "Job Description for PHP and Laravel engineer in Brigosha Technologies in Bengaluru for 1 to 4 years of experience ... Senior PHP Developer (Laravel / CodeIgniter) ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Brigosha Technologies Team,\n\nI am writing to express my strong interest in the PHP and Laravel engineer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter"
+    ],
+    "unmatchedSkills": [
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 11
   },
   {
     "job_id": "job-linkedin-52a982902d",
@@ -571,7 +685,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 12
   },
   {
     "job_id": "job-naukri-340961cd86",
@@ -628,7 +742,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 13
   },
   {
     "job_id": "job-naukri-57270c3c20",
@@ -686,7 +800,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 14
   },
   {
     "job_id": "job-hirist-93a9926233",
@@ -744,7 +858,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 15
   },
   {
     "job_id": "job-naukri-d88ae6b191",
@@ -801,7 +915,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 16
   },
   {
     "job_id": "job-hirist-4cefd5b87f",
@@ -822,14 +936,14 @@
     "freshness_label": "17d ago",
     "first_discovered_date": "2026-12-19",
     "last_checked_date": "2026-12-23",
-    "job_detail_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "direct_job_post_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "verifiedUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "official_application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
-    "applyUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291",
+    "job_detail_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "direct_job_post_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "verifiedUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "official_application_url": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
+    "applyUrl": "https://www.hirist.com/j/nvish-php-fullstack-developer-1686291?jobPos=5",
     "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
+    "url_verification_status": "VERIFIED_REDIRECT",
     "is_individual_job_page": true,
     "is_job_active": "active",
     "verification_notes": "Agent 5: Verified live HTTP 200 direct Hirist vacancy page.",
@@ -859,7 +973,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 17
   },
   {
     "job_id": "job-naukri-8ea733c871",
@@ -918,7 +1032,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 18
   },
   {
     "job_id": "job-naukri-f41002d709",
@@ -976,7 +1090,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 19
   },
   {
     "job_id": "job-naukri-d28ea36373",
@@ -1029,122 +1143,6 @@
       "MySQL",
       "REST API",
       "Payment Gateway"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 18
-  },
-  {
-    "job_id": "job-hirist-76c346e4cc",
-    "id": "job-hirist-76c346e4cc",
-    "job_title": "PHP Developer",
-    "title": "PHP Developer",
-    "company": "PHP Developer",
-    "company_name": "PHP Developer",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Bangalore",
-    "portal": "Hirist",
-    "source": "Hirist",
-    "posting_date": "2026-11-30T00:00:00.000Z",
-    "postedDate": "2026-11-30T00:00:00.000Z",
-    "posting_age_days": 23,
-    "is_within_30_days": true,
-    "freshness_label": "23d ago",
-    "first_discovered_date": "2026-12-20",
-    "last_checked_date": "2026-12-22",
-    "job_detail_url": "https://www.hirist.com/j/php-developer-laravelsymfony-1681873",
-    "direct_job_post_url": "https://www.hirist.com/j/php-developer-laravelsymfony-1681873",
-    "verifiedUrl": "https://www.hirist.com/j/php-developer-laravelsymfony-1681873",
-    "application_url": "https://www.hirist.com/j/php-developer-laravelsymfony-1681873",
-    "official_application_url": "https://www.hirist.com/j/php-developer-laravelsymfony-1681873",
-    "applyUrl": "https://www.hirist.com/j/php-developer-laravelsymfony-1681873",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_REDIRECT",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Hirist vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "Job Description for PHP Developer - Laravel/Symfony in The Job Sphere in Bangalore for (2-8) years of experience ... - PHP, Laravel, CodeIgniter, Symfony, MySQL, ...",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear PHP Developer Team,\n\nI am writing to express my strong interest in the PHP Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter",
-      "MySQL"
-    ],
-    "unmatchedSkills": [
-      "REST API",
-      "Payment Gateway",
-      "ERP"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-naukri-dbc7f7959f",
-    "id": "job-naukri-dbc7f7959f",
-    "job_title": "PHP Developers",
-    "title": "PHP Developers",
-    "company": "Adwest Digital",
-    "company_name": "Adwest Digital",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Bengaluru",
-    "portal": "Naukri",
-    "source": "Naukri",
-    "posting_date": "2026-11-27T00:00:00.000Z",
-    "postedDate": "2026-11-27T00:00:00.000Z",
-    "posting_age_days": 26,
-    "is_within_30_days": true,
-    "freshness_label": "26d ago",
-    "first_discovered_date": "2026-12-01",
-    "last_checked_date": "2026-12-20",
-    "job_detail_url": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
-    "direct_job_post_url": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
-    "verifiedUrl": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
-    "application_url": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
-    "official_application_url": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
-    "applyUrl": "https://www.naukri.com/job-listings-php-developers-adwest-digital-bengaluru-1-to-4-years-271126919826",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP + React / Full Stack Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "Experienced Full Stack PHP Developer with expertise in Core PHP, CodeIgniter, Laravel, MySQL, and JavaScript. Design, develop, and maintain web applications ...",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru. Recommended Resume: PHP + React / Full Stack Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Adwest Digital Team,\n\nI am writing to express my strong interest in the PHP Developers position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/full-stack.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter",
-      "MySQL"
-    ],
-    "unmatchedSkills": [
-      "REST API",
-      "Payment Gateway",
-      "ERP"
     ],
     "status": "pending",
     "appliedDate": null,
