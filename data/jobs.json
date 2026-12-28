@@ -1,5 +1,62 @@
 [
   {
+    "job_id": "job-linkedin-555a813658",
+    "id": "job-linkedin-555a813658",
+    "job_title": "Laravel Developer",
+    "title": "Laravel Developer",
+    "company": "Nest Builders Inc",
+    "company_name": "Nest Builders Inc",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Chennai",
+    "portal": "LinkedIn",
+    "source": "LinkedIn",
+    "posting_date": "2026-12-26T22:25:57.129Z",
+    "postedDate": "2026-12-26T22:25:57.129Z",
+    "posting_age_days": 1,
+    "is_within_30_days": true,
+    "freshness_label": "Yesterday",
+    "first_discovered_date": "2026-12-28",
+    "last_checked_date": "2026-12-28",
+    "job_detail_url": "https://in.linkedin.com/jobs/view/laravel-developer-at-nest-builders-inc-4506616101",
+    "direct_job_post_url": "https://in.linkedin.com/jobs/view/laravel-developer-at-nest-builders-inc-4506616101",
+    "verifiedUrl": "https://in.linkedin.com/jobs/view/laravel-developer-at-nest-builders-inc-4506616101",
+    "application_url": "https://in.linkedin.com/jobs/view/laravel-developer-at-nest-builders-inc-4506616101",
+    "official_application_url": "https://in.linkedin.com/jobs/view/laravel-developer-at-nest-builders-inc-4506616101",
+    "applyUrl": "https://in.linkedin.com/jobs/view/laravel-developer-at-nest-builders-inc-4506616101",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "The ideal candidate should have strong knowledge of PHP, Laravel, MySQL and REST ... PHP Web Developers jobs in chennai | PHP Programmer Jobs in Chennai.",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Nest Builders Inc Team,\n\nI am writing to express my strong interest in the Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "MySQL"
+    ],
+    "unmatchedSkills": [
+      "CodeIgniter",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 1
+  },
+  {
     "job_id": "job-naukri-f41002d709",
     "id": "job-naukri-f41002d709",
     "job_title": "PHP Web Developer",
@@ -55,7 +112,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 1
+    "rank": 2
   },
   {
     "job_id": "job-naukri-ebe2c67d76",
@@ -113,7 +170,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 2
+    "rank": 3
   },
   {
     "job_id": "job-foundit-b2b5fc66a1",
@@ -170,7 +227,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 3
+    "rank": 4
   },
   {
     "job_id": "job-naukri-011bf08f92",
@@ -227,7 +284,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 4
+    "rank": 5
   },
   {
     "job_id": "job-naukri-8f964888a3",
@@ -284,7 +341,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 5
+    "rank": 6
   },
   {
     "job_id": "job-linkedin-c954ebbeb1",
@@ -341,7 +398,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 6
+    "rank": 7
   },
   {
     "job_id": "job-naukri-9e5644f36c",
@@ -399,7 +456,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
+    "rank": 8
   },
   {
     "job_id": "job-foundit-a63899d27d",
@@ -457,7 +514,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-linkedin-f8ee99e252",
@@ -515,7 +572,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-foundit-ebd76a0cb5",
@@ -572,7 +629,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-cutshort-f9b8050457",
@@ -629,7 +686,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-linkedin-23d9ce7853",
@@ -686,7 +743,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-naukri-c51e4a6114",
@@ -744,7 +801,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-naukri-07665dc5c3",
@@ -801,7 +858,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-naukri-29ecfed329",
@@ -858,7 +915,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-instahyre-d32b1d4ed7",
@@ -915,7 +972,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-foundit-f54c141a14",
@@ -973,7 +1030,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-naukri-6a50ecd1dd",
@@ -1030,7 +1087,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-linkedin-52a982902d",
@@ -1083,63 +1140,6 @@
       "CodeIgniter",
       "Payment Gateway",
       "ERP"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-naukri-340961cd86",
-    "id": "job-naukri-340961cd86",
-    "job_title": "Php Developer",
-    "title": "Php Developer",
-    "company": "Zettamine Labs",
-    "company_name": "Zettamine Labs",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Chennai / Bengaluru",
-    "portal": "Naukri",
-    "source": "Naukri",
-    "posting_date": "2026-12-11T08:32:07.998Z",
-    "postedDate": "2026-12-11T08:32:07.998Z",
-    "posting_age_days": 16,
-    "is_within_30_days": true,
-    "freshness_label": "16d ago",
-    "first_discovered_date": "2026-12-16",
-    "last_checked_date": "2026-12-16",
-    "job_detail_url": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
-    "direct_job_post_url": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
-    "verifiedUrl": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
-    "application_url": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
-    "official_application_url": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
-    "applyUrl": "https://www.naukri.com/job-listings-php-developer-zettamine-labs-hyderabad-chennai-bengaluru-5-to-8-years-111226012854",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "... Laravel · Angular · Codeigniter. 3 weeks ago. Petras logo. Php Developer. Petras. Petras. location Chennai. experience 5-10 Yrs. Application · Artificial ...",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Bengaluru. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Zettamine Labs Team,\n\nI am writing to express my strong interest in the Php Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter"
-    ],
-    "unmatchedSkills": [
-      "MySQL",
-      "REST API",
-      "Payment Gateway"
     ],
     "status": "pending",
     "appliedDate": null,
