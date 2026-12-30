@@ -1,5 +1,62 @@
 [
   {
+    "job_id": "job-foundit-195910ed52",
+    "id": "job-foundit-195910ed52",
+    "job_title": "PHP with 0 - 1 Years of Experience",
+    "title": "PHP with 0 - 1 Years of Experience",
+    "company": "Infosys Limited in",
+    "company_name": "Infosys Limited in",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bengaluru / Bangalore",
+    "portal": "Foundit",
+    "source": "Foundit",
+    "posting_date": "2026-12-30T12:37:13.863Z",
+    "postedDate": "2026-12-30T12:37:13.863Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-12-30",
+    "last_checked_date": "2026-12-30",
+    "job_detail_url": "https://www.foundit.in/job/php-infosys-limited-bengaluru-bangalore-70510376",
+    "direct_job_post_url": "https://www.foundit.in/job/php-infosys-limited-bengaluru-bangalore-70510376",
+    "verifiedUrl": "https://www.foundit.in/job/php-infosys-limited-bengaluru-bangalore-70510376",
+    "application_url": "https://www.foundit.in/job/php-infosys-limited-bengaluru-bangalore-70510376",
+    "official_application_url": "https://www.foundit.in/job/php-infosys-limited-bengaluru-bangalore-70510376",
+    "applyUrl": "https://www.foundit.in/job/php-infosys-limited-bengaluru-bangalore-70510376",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (Foundit HTTP 403). Direct link preserved.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "... PHP with 0 - 1 Years of Experience in Bengaluru / Bangalore,India. Explore ... PHP and PHP frameworks such as Laravel Symfony or CodeIgniter; Develop ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru / Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear Infosys Limited in Team,\n\nI am writing to express my strong interest in the PHP with 0 - 1 Years of Experience position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter"
+    ],
+    "unmatchedSkills": [
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 1
+  },
+  {
     "job_id": "job-linkedin-555a813658",
     "id": "job-linkedin-555a813658",
     "job_title": "Laravel Developer",
@@ -54,7 +111,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 1
+    "rank": 2
   },
   {
     "job_id": "job-naukri-f41002d709",
@@ -112,7 +169,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 2
+    "rank": 3
   },
   {
     "job_id": "job-naukri-ebe2c67d76",
@@ -170,7 +227,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 3
+    "rank": 4
   },
   {
     "job_id": "job-instahyre-f3e42c0fa9",
@@ -227,7 +284,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 4
+    "rank": 5
   },
   {
     "job_id": "job-foundit-b2b5fc66a1",
@@ -284,7 +341,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 5
+    "rank": 6
   },
   {
     "job_id": "job-naukri-011bf08f92",
@@ -341,7 +398,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 6
+    "rank": 7
   },
   {
     "job_id": "job-naukri-8f964888a3",
@@ -398,7 +455,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
+    "rank": 8
   },
   {
     "job_id": "job-naukri-9e5644f36c",
@@ -456,7 +513,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-foundit-a63899d27d",
@@ -514,7 +571,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-linkedin-c954ebbeb1",
@@ -571,7 +628,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-linkedin-f8ee99e252",
@@ -599,10 +656,10 @@
     "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-5%2B-years-in-full-stack-development-with-php-mysql-at-assurant-4504101494",
     "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-5%2B-years-in-full-stack-development-with-php-mysql-at-assurant-4504101494",
     "recruiterPostUrl": "",
-    "url_verification_status": "INDEXED_DIRECT_URL",
+    "url_verification_status": "VERIFIED_DIRECT_URL",
     "is_individual_job_page": true,
     "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct LinkedIn vacancy page.",
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -629,7 +686,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-foundit-ebd76a0cb5",
@@ -686,7 +743,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-cutshort-f9b8050457",
@@ -743,7 +800,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-linkedin-23d9ce7853",
@@ -800,7 +857,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-naukri-c51e4a6114",
@@ -858,7 +915,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-linkedin-52a982902d",
@@ -916,7 +973,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-naukri-07665dc5c3",
@@ -973,7 +1030,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-naukri-29ecfed329",
@@ -1030,90 +1087,33 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
-  },
-  {
-    "job_id": "job-instahyre-d32b1d4ed7",
-    "id": "job-instahyre-d32b1d4ed7",
-    "job_title": "Senior Laravel Developer",
-    "title": "Senior Laravel Developer",
-    "company": "FynTune Solution",
-    "company_name": "FynTune Solution",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Chennai / Bangalore",
-    "portal": "Instahyre",
-    "source": "Instahyre",
-    "posting_date": "2026-12-15T19:32:07.998Z",
-    "postedDate": "2026-12-15T19:32:07.998Z",
-    "posting_age_days": 14,
-    "is_within_30_days": true,
-    "freshness_label": "14d ago",
-    "first_discovered_date": "2026-12-16",
-    "last_checked_date": "2026-12-21",
-    "job_detail_url": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
-    "direct_job_post_url": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
-    "verifiedUrl": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
-    "application_url": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
-    "official_application_url": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
-    "applyUrl": "https://www.instahyre.com/job-453809-senior-laravel-developer-at-fyntune-solution-navi-mumbai",
-    "recruiterPostUrl": "",
-    "url_verification_status": "INDEXED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (Instahyre HTTP 403). Direct link preserved.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "... Laravel, PHP, REST, RESTful, etc. Apply today and get your dream job at ... Bangalore, Chennai · Employer logo Senior Java Developer Infrrd Bangalore.",
-    "fitReason": "Excellent Match (95%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai / Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear FynTune Solution Team,\n\nI am writing to express my strong interest in the Senior Laravel Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "REST API"
-    ],
-    "unmatchedSkills": [
-      "CodeIgniter",
-      "MySQL",
-      "Payment Gateway"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
     "rank": 19
   },
   {
-    "job_id": "job-foundit-f54c141a14",
-    "id": "job-foundit-f54c141a14",
-    "job_title": "Senior PHP Developer with 4",
-    "title": "Senior PHP Developer with 4",
-    "company": "aarushi infotech",
-    "company_name": "aarushi infotech",
+    "job_id": "job-foundit-79181327dc",
+    "id": "job-foundit-79181327dc",
+    "job_title": "PHP Developer",
+    "title": "PHP Developer",
+    "company": "Foundit Employer",
+    "company_name": "Foundit Employer",
     "companyWebsite": "",
     "companyDetails": "",
-    "location": "Chennai",
+    "location": "Bangalore / Hyderabad",
     "portal": "Foundit",
     "source": "Foundit",
-    "posting_date": "2026-12-14T09:46:07.532Z",
-    "postedDate": "2026-12-14T09:46:07.532Z",
-    "posting_age_days": 15,
+    "posting_date": "2026-12-17T00:00:00.000Z",
+    "postedDate": "2026-12-17T00:00:00.000Z",
+    "posting_age_days": 13,
     "is_within_30_days": true,
-    "freshness_label": "15d ago",
-    "first_discovered_date": "2026-12-17",
-    "last_checked_date": "2026-12-19",
-    "job_detail_url": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
-    "direct_job_post_url": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
-    "verifiedUrl": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
-    "application_url": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
-    "official_application_url": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
-    "applyUrl": "https://www.foundit.in/job/senior-php-developer-aarushi-infotech-chennai-70284462",
+    "freshness_label": "13d ago",
+    "first_discovered_date": "2026-12-30",
+    "last_checked_date": "2026-12-30",
+    "job_detail_url": "https://www.foundit.in/job/php-developer-5exceptions-software-solutions-pvt-ltd-bhopal-69717302",
+    "direct_job_post_url": "https://www.foundit.in/job/php-developer-5exceptions-software-solutions-pvt-ltd-bhopal-69717302",
+    "verifiedUrl": "https://www.foundit.in/job/php-developer-5exceptions-software-solutions-pvt-ltd-bhopal-69717302",
+    "application_url": "https://www.foundit.in/job/php-developer-5exceptions-software-solutions-pvt-ltd-bhopal-69717302",
+    "official_application_url": "https://www.foundit.in/job/php-developer-5exceptions-software-solutions-pvt-ltd-bhopal-69717302",
+    "applyUrl": "https://www.foundit.in/job/php-developer-5exceptions-software-solutions-pvt-ltd-bhopal-69717302",
     "recruiterPostUrl": "",
     "url_verification_status": "INDEXED_DIRECT_URL",
     "is_individual_job_page": true,
@@ -1122,24 +1122,23 @@
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "matchedResume": "Application Developer Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/application-dev.html",
     "salary": "Competitive",
     "experience": "4–6 Years Exp",
-    "description": "Familiarity with PHP frameworks like Laravel or CodeIgniter. Exposure to RESTful APIs. Experience with version control tools like Git. Qualification.",
-    "fitReason": "Excellent Match (95%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "description": "Key Responsibilities: - Develop and maintain high-quality web applications using PHP, Laravel, and CodeIgniter. ... Jobs in Bangalore · Jobs in Hyderabad.",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Hyderabad. Recommended Resume: Application Developer Resume.",
     "gaps": "None significant.",
-    "coverNote": "Dear aarushi infotech Team,\n\nI am writing to express my strong interest in the Senior PHP Developer with 4 position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "coverNote": "Dear Foundit Employer Team,\n\nI am writing to express my strong interest in the PHP Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/application-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
     "matchedSkills": [
       "PHP",
       "Laravel",
-      "CodeIgniter",
-      "REST API"
+      "CodeIgniter"
     ],
     "unmatchedSkills": [
       "MySQL",
-      "Payment Gateway",
-      "ERP"
+      "REST API",
+      "Payment Gateway"
     ],
     "status": "pending",
     "appliedDate": null,
