@@ -114,6 +114,63 @@
     "rank": 2
   },
   {
+    "job_id": "job-foundit-d6d3cb3bdf",
+    "id": "job-foundit-d6d3cb3bdf",
+    "job_title": "Laravel with 3 - 5 Years of Experience",
+    "title": "Laravel with 3 - 5 Years of Experience",
+    "company": "broadsy",
+    "company_name": "broadsy",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Bangalore / Hyderabad",
+    "portal": "Foundit",
+    "source": "Foundit",
+    "posting_date": "2026-12-31T12:23:37.659Z",
+    "postedDate": "2026-12-31T12:23:37.659Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2026-12-31",
+    "last_checked_date": "2026-12-31",
+    "job_detail_url": "https://www.foundit.in/job/laravel-broadsy-technologies-pvt-ltd-odoo-erp-web-mobile-apps-ahmedabad-70517286",
+    "direct_job_post_url": "https://www.foundit.in/job/laravel-broadsy-technologies-pvt-ltd-odoo-erp-web-mobile-apps-ahmedabad-70517286",
+    "verifiedUrl": "https://www.foundit.in/job/laravel-broadsy-technologies-pvt-ltd-odoo-erp-web-mobile-apps-ahmedabad-70517286",
+    "application_url": "https://www.foundit.in/job/laravel-broadsy-technologies-pvt-ltd-odoo-erp-web-mobile-apps-ahmedabad-70517286",
+    "official_application_url": "https://www.foundit.in/job/laravel-broadsy-technologies-pvt-ltd-odoo-erp-web-mobile-apps-ahmedabad-70517286",
+    "applyUrl": "https://www.foundit.in/job/laravel-broadsy-technologies-pvt-ltd-odoo-erp-web-mobile-apps-ahmedabad-70517286",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (Foundit HTTP 403). Direct link preserved.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "Trainer PHP MVC Developer (Laravel / Zend / CodeIgniter / Symfony)ExcelPTP ... Jobs in Bangalore · Jobs in Hyderabad · Jobs in Kolkata · Jobs in Delhi · Jobs in ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bangalore / Hyderabad. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear broadsy Team,\n\nI am writing to express my strong interest in the Laravel with 3 - 5 Years of Experience position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter"
+    ],
+    "unmatchedSkills": [
+      "MySQL",
+      "REST API",
+      "Payment Gateway"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 3
+  },
+  {
     "job_id": "job-foundit-ccf63e33fc",
     "id": "job-foundit-ccf63e33fc",
     "job_title": "PHP Web Developer with 0",
@@ -168,7 +225,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 3
+    "rank": 4
   },
   {
     "job_id": "job-linkedin-555a813658",
@@ -225,7 +282,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 4
+    "rank": 5
   },
   {
     "job_id": "job-naukri-f41002d709",
@@ -283,7 +340,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 5
+    "rank": 6
   },
   {
     "job_id": "job-naukri-ebe2c67d76",
@@ -341,7 +398,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 6
+    "rank": 7
   },
   {
     "job_id": "job-instahyre-f3e42c0fa9",
@@ -398,7 +455,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
+    "rank": 8
   },
   {
     "job_id": "job-foundit-b2b5fc66a1",
@@ -455,7 +512,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-naukri-011bf08f92",
@@ -512,7 +569,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-naukri-8f964888a3",
@@ -569,7 +626,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-naukri-9e5644f36c",
@@ -627,7 +684,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-foundit-a63899d27d",
@@ -685,7 +742,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-linkedin-c954ebbeb1",
@@ -742,7 +799,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-linkedin-f8ee99e252",
@@ -800,7 +857,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-foundit-ebd76a0cb5",
@@ -857,7 +914,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-cutshort-f9b8050457",
@@ -914,7 +971,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-linkedin-23d9ce7853",
@@ -971,7 +1028,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-naukri-c51e4a6114",
@@ -1029,7 +1086,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-linkedin-52a982902d",
@@ -1082,63 +1139,6 @@
       "CodeIgniter",
       "Payment Gateway",
       "ERP"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-naukri-07665dc5c3",
-    "id": "job-naukri-07665dc5c3",
-    "job_title": "3 month contract-PHP Sencha ExtJS-Remote openings",
-    "title": "3 month contract-PHP Sencha ExtJS-Remote openings",
-    "company": "Naukri Employer",
-    "company_name": "Naukri Employer",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Bengaluru / Bangalore",
-    "portal": "Naukri",
-    "source": "Naukri",
-    "posting_date": "2026-12-17T15:13:56.371Z",
-    "postedDate": "2026-12-17T15:13:56.371Z",
-    "posting_age_days": 13,
-    "is_within_30_days": true,
-    "freshness_label": "13d ago",
-    "first_discovered_date": "2026-12-21",
-    "last_checked_date": "2026-12-21",
-    "job_detail_url": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
-    "direct_job_post_url": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
-    "verifiedUrl": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
-    "application_url": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
-    "official_application_url": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
-    "applyUrl": "https://www.naukri.com/job-listings-3-month-contract-php-sencha-extjs-remote-openings-v2soft-bengaluru-10-to-17-years-171226013598?xp=19&px=1",
-    "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct Naukri vacancy page.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "... Bengaluru, Karnataka 560070, , , BANGALORE, Karnataka, India. Reviews. View ... Codeigniter · Symfony · Core · Laravel · Leadership · Core PHP · PHP Laravel · PHP.",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Bengaluru / Bangalore. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Naukri Employer Team,\n\nI am writing to express my strong interest in the 3 month contract-PHP Sencha ExtJS-Remote openings position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 [Protected]\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter"
-    ],
-    "unmatchedSkills": [
-      "MySQL",
-      "REST API",
-      "Payment Gateway"
     ],
     "status": "pending",
     "appliedDate": null,
