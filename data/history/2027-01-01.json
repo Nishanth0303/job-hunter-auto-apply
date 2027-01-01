@@ -114,6 +114,64 @@
     "rank": 2
   },
   {
+    "job_id": "job-foundit-2b08153a1b",
+    "id": "job-foundit-2b08153a1b",
+    "job_title": "PHP Developer with 4 - 9 Years of Experience",
+    "title": "PHP Developer with 4 - 9 Years of Experience",
+    "company": "wise",
+    "company_name": "wise",
+    "companyWebsite": "",
+    "companyDetails": "",
+    "location": "Chennai",
+    "portal": "Foundit",
+    "source": "Foundit",
+    "posting_date": "2027-01-01T11:35:21.667Z",
+    "postedDate": "2027-01-01T11:35:21.667Z",
+    "posting_age_days": 0,
+    "is_within_30_days": true,
+    "freshness_label": "Today",
+    "first_discovered_date": "2027-01-01",
+    "last_checked_date": "2027-01-01",
+    "job_detail_url": "https://www.foundit.in/job/php-developer-wise-equation-solutions-inc-india-70524619",
+    "direct_job_post_url": "https://www.foundit.in/job/php-developer-wise-equation-solutions-inc-india-70524619",
+    "verifiedUrl": "https://www.foundit.in/job/php-developer-wise-equation-solutions-inc-india-70524619",
+    "application_url": "https://www.foundit.in/job/php-developer-wise-equation-solutions-inc-india-70524619",
+    "official_application_url": "https://www.foundit.in/job/php-developer-wise-equation-solutions-inc-india-70524619",
+    "applyUrl": "https://www.foundit.in/job/php-developer-wise-equation-solutions-inc-india-70524619",
+    "recruiterPostUrl": "",
+    "url_verification_status": "INDEXED_DIRECT_URL",
+    "is_individual_job_page": true,
+    "is_job_active": "active",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (Foundit HTTP 403). Direct link preserved.",
+    "match_score": 99,
+    "matchScore": 99,
+    "matchTier": "Excellent Match",
+    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
+    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
+    "salary": "Competitive",
+    "experience": "4–6 Years Exp",
+    "description": "Work with PHP frameworks such as Laravel and CodeIgniter. Develop and ... Chennai, India. Skills: Core Php, jQuery, Javascript, MySQL, AJAX, Oop ...",
+    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
+    "gaps": "None significant.",
+    "coverNote": "Dear wise Team,\n\nI am writing to express my strong interest in the PHP Developer with 4 - 9 Years of Experience position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
+    "matchedSkills": [
+      "PHP",
+      "Laravel",
+      "CodeIgniter",
+      "MySQL"
+    ],
+    "unmatchedSkills": [
+      "REST API",
+      "Payment Gateway",
+      "ERP"
+    ],
+    "status": "pending",
+    "appliedDate": null,
+    "skipReason": null,
+    "rejectReason": null,
+    "rank": 3
+  },
+  {
     "job_id": "job-foundit-195910ed52",
     "id": "job-foundit-195910ed52",
     "job_title": "PHP with 0 - 1 Years of Experience",
@@ -168,7 +226,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 3
+    "rank": 4
   },
   {
     "job_id": "job-linkedin-d553993dd8",
@@ -182,11 +240,11 @@
     "location": "Bengaluru East",
     "portal": "LinkedIn",
     "source": "LinkedIn",
-    "posting_date": "2026-12-30T10:27:56.000Z",
-    "postedDate": "2026-12-30T10:27:56.000Z",
-    "posting_age_days": 1,
+    "posting_date": "2026-12-29T23:35:21.667Z",
+    "postedDate": "2026-12-29T23:35:21.667Z",
+    "posting_age_days": 2,
     "is_within_30_days": true,
-    "freshness_label": "Yesterday",
+    "freshness_label": "2d ago",
     "first_discovered_date": "2026-12-31",
     "last_checked_date": "2027-01-01",
     "job_detail_url": "https://in.linkedin.com/jobs/view/php-at-infosys-4506510716",
@@ -196,10 +254,10 @@
     "official_application_url": "https://in.linkedin.com/jobs/view/php-at-infosys-4506510716",
     "applyUrl": "https://in.linkedin.com/jobs/view/php-at-infosys-4506510716",
     "recruiterPostUrl": "",
-    "url_verification_status": "VERIFIED_DIRECT_URL",
+    "url_verification_status": "INDEXED_DIRECT_URL",
     "is_individual_job_page": true,
     "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified live HTTP 200 direct LinkedIn vacancy page.",
+    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -225,7 +283,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 4
+    "rank": 5
   },
   {
     "job_id": "job-foundit-ccf63e33fc",
@@ -282,7 +340,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 5
+    "rank": 6
   },
   {
     "job_id": "job-instahyre-f7413f6848",
@@ -339,7 +397,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 6
+    "rank": 7
   },
   {
     "job_id": "job-linkedin-555a813658",
@@ -396,7 +454,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 7
+    "rank": 8
   },
   {
     "job_id": "job-naukri-f41002d709",
@@ -454,7 +512,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 8
+    "rank": 9
   },
   {
     "job_id": "job-naukri-ebe2c67d76",
@@ -512,7 +570,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 9
+    "rank": 10
   },
   {
     "job_id": "job-instahyre-f3e42c0fa9",
@@ -569,7 +627,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 10
+    "rank": 11
   },
   {
     "job_id": "job-foundit-b2b5fc66a1",
@@ -626,7 +684,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 11
+    "rank": 12
   },
   {
     "job_id": "job-naukri-011bf08f92",
@@ -683,7 +741,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 12
+    "rank": 13
   },
   {
     "job_id": "job-naukri-8f964888a3",
@@ -740,7 +798,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 13
+    "rank": 14
   },
   {
     "job_id": "job-naukri-9e5644f36c",
@@ -798,7 +856,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 14
+    "rank": 15
   },
   {
     "job_id": "job-foundit-a63899d27d",
@@ -856,7 +914,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 15
+    "rank": 16
   },
   {
     "job_id": "job-linkedin-c954ebbeb1",
@@ -876,7 +934,7 @@
     "is_within_30_days": true,
     "freshness_label": "11d ago",
     "first_discovered_date": "2026-12-22",
-    "last_checked_date": "2026-12-31",
+    "last_checked_date": "2027-01-01",
     "job_detail_url": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
     "direct_job_post_url": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
     "verifiedUrl": "https://in.linkedin.com/jobs/view/web-app-developer-at-greatworks-technologies-4504567577",
@@ -913,7 +971,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 16
+    "rank": 17
   },
   {
     "job_id": "job-linkedin-f8ee99e252",
@@ -941,10 +999,10 @@
     "official_application_url": "https://in.linkedin.com/jobs/view/software-engineer-5%2B-years-in-full-stack-development-with-php-mysql-at-assurant-4504101494",
     "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-5%2B-years-in-full-stack-development-with-php-mysql-at-assurant-4504101494",
     "recruiterPostUrl": "",
-    "url_verification_status": "INDEXED_DIRECT_URL",
+    "url_verification_status": "VERIFIED_DIRECT_URL",
     "is_individual_job_page": true,
     "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
+    "verification_notes": "Agent 5: Verified live HTTP 200 direct LinkedIn vacancy page.",
     "match_score": 99,
     "matchScore": 99,
     "matchTier": "Excellent Match",
@@ -971,7 +1029,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 17
+    "rank": 18
   },
   {
     "job_id": "job-foundit-ebd76a0cb5",
@@ -1028,7 +1086,7 @@
     "appliedDate": null,
     "skipReason": null,
     "rejectReason": null,
-    "rank": 18
+    "rank": 19
   },
   {
     "job_id": "job-cutshort-f9b8050457",
@@ -1080,63 +1138,6 @@
       "CodeIgniter",
       "MySQL",
       "REST API"
-    ],
-    "status": "pending",
-    "appliedDate": null,
-    "skipReason": null,
-    "rejectReason": null,
-    "rank": 19
-  },
-  {
-    "job_id": "job-linkedin-23d9ce7853",
-    "id": "job-linkedin-23d9ce7853",
-    "job_title": "PHP Developer",
-    "title": "PHP Developer",
-    "company": "Jayam Web Solutions Pvt Ltd",
-    "company_name": "Jayam Web Solutions Pvt Ltd",
-    "companyWebsite": "",
-    "companyDetails": "",
-    "location": "Chennai",
-    "portal": "LinkedIn",
-    "source": "LinkedIn",
-    "posting_date": "2026-12-18T21:34:59.453Z",
-    "postedDate": "2026-12-18T21:34:59.453Z",
-    "posting_age_days": 13,
-    "is_within_30_days": true,
-    "freshness_label": "13d ago",
-    "first_discovered_date": "2026-12-20",
-    "last_checked_date": "2026-12-22",
-    "job_detail_url": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
-    "direct_job_post_url": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
-    "verifiedUrl": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
-    "application_url": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
-    "official_application_url": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
-    "applyUrl": "https://in.linkedin.com/jobs/view/php-developer-at-jayam-web-solutions-pvt-ltd-4503352177",
-    "recruiterPostUrl": "",
-    "url_verification_status": "INDEXED_DIRECT_URL",
-    "is_individual_job_page": true,
-    "is_job_active": "active",
-    "verification_notes": "Agent 5: Verified single-vacancy URL from Serper (LinkedIn HTTP 429). Direct link preserved.",
-    "match_score": 99,
-    "matchScore": 99,
-    "matchTier": "Excellent Match",
-    "matchedResume": "PHP / Laravel / CodeIgniter Resume",
-    "portfolioUrl": "https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html",
-    "salary": "Competitive",
-    "experience": "4–6 Years Exp",
-    "description": "Work with PHP frameworks such as CodeIgniter and Laravel. Write clean ... PHP Web Developers jobs in chennai | PHP Programmer Jobs in Chennai.",
-    "fitReason": "Very Good Match (91%): Perfectly matches your 5 years in PHP, Laravel 10, CodeIgniter, MySQL and REST API architecture. Tailored for Chennai. Recommended Resume: PHP / Laravel / CodeIgniter Resume.",
-    "gaps": "None significant.",
-    "coverNote": "Dear Jayam Web Solutions Pvt Ltd Team,\n\nI am writing to express my strong interest in the PHP Developer position. With 5 years of dedicated backend engineering experience across PHP, Laravel 10, CodeIgniter, and MySQL, I have architected and deployed mission-critical ERP, CRM, and billing solutions at Icore Software Technologies and Rk Creators.\n\nMy core competencies include database schema optimization, secure RESTful API development, payment gateway integrations, and high-performance web architecture.\n\nPortfolio: https://nishanth0303.github.io/Nishanth-portfolio/php-dev.html\nLinkedIn: https://linkedin.com/in/rnishanth2004\n\nBest regards,\nNishanth R\nPhone: +91 8220607076\nEmail: r.nishanth2004@gmail.com\nCoimbatore, Tamil Nadu",
-    "matchedSkills": [
-      "PHP",
-      "Laravel",
-      "CodeIgniter"
-    ],
-    "unmatchedSkills": [
-      "MySQL",
-      "REST API",
-      "Payment Gateway"
     ],
     "status": "pending",
     "appliedDate": null,
